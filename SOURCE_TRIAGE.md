@@ -199,3 +199,79 @@ Censuses near the pandemic, **from memory, unverified**: Germany and Austria Dec
 1. **Low effort, high payoff:** Hanlon London (A), Turquan France (B, already OCR'd), ISTAT Italy (B), and the Valleron appendix. These give 3+ countries with two or more waves each without much OCR.
 2. **Best for the birth-year question:** Stockholm Rotemansarkivet, SEDD, and Dutch civil certificates, since individual birth dates allow birth-cohort analysis.
 3. **Highest value if found:** the German weekly city series (KGA *Veröffentlichungen*) and the Paris weekly bulletins. Both are weekly and cover many cities, and both need archive-catalogue digging rather than web search.
+
+---
+
+## Update 7 (2026-12-18): the rest of Tier A, and Denmark is the big one
+
+### PandemiX Denmark — the best unexploited source in the whole triage
+
+`github.com/PandemiXcenter/SignatureFeatures19thCentury`, public, free.
+`Data/DataCollection_EntireCountry_1810-01-01_1915-01-01.csv` is **daily deaths
+by five-year age group and by sex for all of Denmark, 1810–1915**:
+
+```
+Date,Stillborn,0,1-4,5-9,10-14,15-19,20-24,25-29,30-34,35-39,
+40-44,45-49,50-54,55-59,60-64,65-69,70-74,75-79,80+,No age,Total,Male,Female
+```
+
+Checked for 1884–1896:
+
+| check | result |
+|---|---|
+| days present | **4,749 of 4,749** — no gaps |
+| days with zero deaths | 0 |
+| ages + "No age" + Stillborn = Total | **exact, 548,631 = 548,631** |
+| Male + Female = Total | **exact** |
+
+Stillbirths are inside `Total` and must be removed; "No age" runs about 4.6 %
+and has to be handled explicitly.
+
+**The age groups collapse onto our schema exactly**, making this the fourth
+independent source to do so: 0 → 0–1; 1-4 → 1–5; 5-9+10-14+15-19 → 5–20;
+20-24…35-39 → 20–40; 40-44…55-59 → 40–60; 60-64…80+ → 60+.
+
+And it comes in three geographies, all daily, all reconciling exactly:
+
+| file set | what |
+|---|---|
+| `DataCollection_EntireCountry…` | whole country |
+| `MortalityCollections/370922_Staden København…` | **Copenhagen city** — 16.5 deaths/day in the window, 19.1 per 1,000 in 1890 against the 312,859 census, which is a sane city rate |
+| `MortalityCollections/<id>_<name> Amt…` | 22 counties separately |
+
+So Copenhagen joins Berlin, Hamburg and the rest as a *city*, and Denmark
+joins Switzerland as a *country*. Daily resolution is finer than anything else
+we have; it will be aggregated to weeks for consistency with the
+pre-registered wave rule.
+
+**The one gap: age denominators.** `Data/AmtPopulation.xlsx` gives county
+census populations for 1801–1916 but **not by age**. Routes, easiest first:
+
+1. **HMD** ([mortality.org](https://mortality.org/Data/DataAvailability)) —
+   Denmark runs from 1835, annual by single year of age. Needs a **free
+   account**, which is a two-minute job and the only blocker.
+2. Danmarks Statistik's *Statistisk Tabelværk* census age tables (1880, 1890,
+   1901), printed, would need OCR.
+3. Dansk Demografisk Database / Link Lives transcribed censuses.
+
+**What was looked at, for the record:** row counts, date coverage, the
+arithmetic reconciliations above, and all-age annual totals. No age-specific
+excess has been computed, consistent with the declaration in
+[prereg/01](prereg/01-age-shift-across-waves.md).
+
+### The rest of Tier A: applications and scraping, not afternoon work
+
+| source | verdict |
+|---|---|
+| **HMD** | Reachable (200), free, but **annual** — baselines and denominators only, never wave separation. Needs an account. |
+| **Stockholm Rotemansarkivet** | Individual deaths with exact dates *and* birth dates — the ideal birth-cohort source — but access is a research application through SwedPop. Worth starting now precisely because it is slow. |
+| **SEDD (Scania)** | Same application route; five parishes plus Landskrona, so counts will be thin for a wave-by-wave age split. |
+| **Sveriges dödbok** | Paid product; bulk access unclear. Deprioritised. |
+| **Dutch civil deaths (OpenArchieven)** | The API answers but rejects an empty `archive` parameter, so a bulk pull means enumerating archives and paging per archive. CBS's OData endpoint responds (200) but its own series do not reach the 1890s at monthly resolution. Real scraping work for a result Denmark already gives more cleanly. |
+| **irishgenealogy.ie** | Free and indexed with age at death, but no bulk export — scraping, and the index would need aggregating by registration quarter. |
+| **FreeBMD** | **Quarterly** at best, and bulk access unverified. Too coarse for a six-week wave. |
+| **HisKi (Finland)** | Transcribed but searched one parish at a time; national coverage would mean hundreds of queries. |
+
+Nothing else in Tier A is cheap. **Denmark is the whole return on this sweep,
+and it is a large one** — a fourth population, finer than any other, free, with
+only a free account standing between us and its denominators.
