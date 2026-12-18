@@ -167,3 +167,52 @@ W4 looks like a genuinely different wave rather than a measurement artifact.
 The cause series also show the influenza signal plainly: the `RESPIRATORY` category runs
 +62% in W1 but +244% to +314% in W2, W3 and W5, and `OLD_AGE` climbs steadily across the
 waves (18%, 31%, 26%, 21%, 39%) — consistent with the shift towards elderly deaths.
+
+## Denominators from HMD, and what the cross-check says (2026-12-18)
+
+Pulled period exposure-to-risk (person-years, single year of age) for DNK,
+CHE, GBRTENW and NLD, collapsed to the six pre-registered bands for 1884–1896.
+Cited in [DATA_SOURCES.md](DATA_SOURCES.md); not committed, per their licence.
+
+Sanity check, 1890 totals: Denmark 2,180,472 person-years against a census
+population near 2.17 M. Switzerland 2,961,736; England & Wales 28,824,022;
+Netherlands 4,533,400. All as expected.
+
+### National denominators are NOT a substitute for city ones
+
+Comparing Staub's own 15-city Swiss age distribution with HMD's Swiss national
+one for 1890:
+
+| band | 15 cities | Switzerland |
+|---|---|---|
+| 0–1 | 2.02 % | 2.43 % |
+| 1–4 | 7.63 % | 8.73 % |
+| 5–19 | 28.12 % | 30.55 % |
+| **20–39** | **34.79 %** | **28.81 %** |
+| 40–59 | 20.51 % | 20.24 % |
+| **60+** | **6.93 %** | **9.24 %** |
+
+Classic urban age structure: cities are stuffed with young working migrants
+and short of the elderly. The 60+ share is a **third lower** in the cities
+than nationally. So HMD is the denominator for *national* populations
+(Denmark) and a sanity check elsewhere — it must not be substituted for a
+city's own age structure, or every city's 60+ rate would be biased downward
+by roughly a third.
+
+### H5 is now settled, and more strongly than expected
+
+H5 says population ageing is too small to explain a rising 60+ share of
+excess. The 60+ share of population over 1890–1895 did not merely rise slowly
+— in every national series it **fell**:
+
+| | relative change in 60+ population share, 1890→1895 |
+|---|---|
+| Denmark | −2.00 % |
+| Switzerland | −1.23 % |
+| England & Wales | −2.86 % |
+| Netherlands | −1.67 % |
+| London (our LCC-derived figure) | +2.43 % |
+
+Against a **+81 %** relative rise in the 60+ share of wave excess in London
+(~31 % → ~56 %). Demographic drift is an order of magnitude too small and,
+nationally, points the wrong way.

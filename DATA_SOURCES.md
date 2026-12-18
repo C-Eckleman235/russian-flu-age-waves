@@ -1,0 +1,83 @@
+# Data sources and attribution
+
+Every source below is cited as its provider asks. **No third-party data is
+redistributed in this repository.** Everything we download lives in
+`Downloaded Sources/`, which is gitignored; the scripts fetch or read it from
+the paths and URLs recorded here, so the analysis reproduces without us
+re-hosting anyone else's work.
+
+---
+
+## Human Mortality Database — age denominators
+
+**Licence: CC BY 4.0. Attribution required; redistribution of the data files
+is not what they want, so we link and cite rather than commit them.**
+
+> HMD. Human Mortality Database. Max Planck Institute for Demographic Research
+> (Germany), University of California, Berkeley (USA), and French Institute for
+> Demographic Studies (France). Available at
+> [www.mortality.org](https://www.mortality.org).
+
+Downloaded 2026-12-18. Series used: `Exposures_1x1.txt` (period exposure to
+risk, person-years, by single year of age), for
+
+| code | country | HMD coverage |
+|---|---|---|
+| `DNK` | Denmark | 1835–2025 |
+| `CHE` | Switzerland | 1876–2025 |
+| `GBRTENW` | England & Wales, total population | 1841–2022 |
+| `NLD` | Netherlands | 1850–2024 |
+
+Collapsed to the six pre-registered bands for 1884–1896 and kept locally as
+`Downloaded Sources/hmd/exposures_bands_1884_1896.csv`. Requires a free
+account; the files are at
+`https://www.mortality.org/File/GetDocument/hmd.v6/<CODE>/STATS/Exposures_1x1.txt`.
+
+## Hanlon — weekly London mortality
+
+> Hanlon WW (2023). *Weekly Mortality by Cause of Death in London, 1870–1939*.
+> UK Data Service. [10.5255/UKDA-SN-855064](https://reshare.ukdataservice.ac.uk/855064/)
+
+Open access, no registration required.
+
+## Suter, Devos, Matthes and Staub — Switzerland
+
+> Suter J, Devos I, Matthes KL, Staub K. The health and demographic impacts of
+> the "Russian flu" pandemic in Switzerland in 1889/1890 and in the years
+> thereafter. *Epidemiology and Infection.* 2024;152:e174.
+> [doi:10.1017/S0950268824001651](https://doi.org/10.1017/S0950268824001651)
+
+Data and R code: [github.com/kasparstaub/RussianfluSwitzerland](https://github.com/kasparstaub/RussianfluSwitzerland).
+The repository was private at publication and was made public on request in
+December 2026.
+
+## PandemiX Center — Denmark
+
+> PandemiX Center, Roskilde University.
+> [github.com/PandemiXCenter/SignatureFeatures19thCentury](https://github.com/PandemiXCenter/SignatureFeatures19thCentury)
+
+Accompanies:
+
+> Pedersen RK, Ingholt MM, Van Wijhe M, Andreasen V, Simonsen L. Identifying
+> signature features of epidemic diseases from 19th century all-cause mortality
+> data. *Am J Epidemiol.* 2025;194(2):460–468.
+> [doi:10.1093/aje/kwae187](https://doi.org/10.1093/aje/kwae187)
+
+See [prereg/deviations.md](prereg/deviations.md) D1 for what their published
+results mean for the blindness of our Danish tests.
+
+## Bayerische Staatsbibliothek — the German weekly and monthly tables
+
+> *Veröffentlichungen des Kaiserlichen Gesundheitsamtes*, digitised by the
+> Bayerische Staatsbibliothek, [digitale-sammlungen.de](https://www.digitale-sammlungen.de/).
+
+Public domain scans, served over IIIF. Page images are fetched on demand by
+the OCR harness and are not committed; **our own OCR output is**, in
+`ocr_harness/runs/`, since that is work we did.
+
+## London County Council Medical Officer of Health — London denominators
+
+> *Annual Report of the Medical Officer of Health, London County Council*,
+> 1900. [wellcomelibrary.org/moh/report/b18252497](https://wellcomelibrary.org/moh/report/b18252497)
+
+Freely available and fully transcribed by the Wellcome Library.
