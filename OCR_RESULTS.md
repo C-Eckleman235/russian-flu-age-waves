@@ -351,3 +351,57 @@ digit errors: a missing annual row invalidates all eight of its column checks
 at once (München and Hamburg on `1888_bsb11465141_298`, 17 each), and Nürnberg
 on `1891_bsb11465148_186` is a block where neither annualisation convention
 fits well (cv 2.2% and 3.3%), so the recovered denominator is itself suspect.
+
+## Weekly OCR complete for the pandemic window (2026-12-18)
+
+The Kaggle retarget run finished: `DONE 78/78 pages`. Worth noting that
+`kaggle kernels status` kept reporting RUNNING for some time afterwards —
+it covers notebook rendering and output commit too, so **status is not a
+reliable completion signal; the log is**.
+
+Two T4s, ~146 s/page per worker, ~73 s/page effective. Free.
+
+76 of the 78 retargeted pages carry a real table (**97.4 %**), against the
+100 % precision the stub-header verifier predicted — so the verifier is very
+slightly optimistic, not wrong. The run was heavily weighted to 1893–94
+(51 of 78), exactly the years the old caption-based targeting had missed.
+
+**555 unique weekly pages now OCR'd**: 237 German-cities tables, 311
+foreign-cities tables.
+
+### Season coverage, Nov–Apr, 26 weeks
+
+| year | German | foreign |
+|---|---|---|
+| 1889 | 24 | 24 |
+| 1890 | **25** | **25** |
+| 1891 | 23 | 22 |
+| 1892 | 25 | **26** |
+| 1893 | 22 | 24 |
+| 1894 | 22 | **25** |
+| 1895 | 2 | 8 |
+
+1889–1894 is essentially complete for both series. 1895 is thin because the
+Modal run stopped at 172 of 296 German pages when the spending cap hit; those
+124 pages are the backlog.
+
+### Three measurement bugs found while checking this, all mine
+
+Each made coverage look worse than it is, and each is worth remembering
+because they are the generic failure modes of parsing a printed series:
+
+1. **The two series date themselves differently.** The German table prints
+   `"7. Woche vom 16. bis 22. Februar 1890."`; the foreign one **drops the
+   ordinal** — `"Woche vom 16. bis 22. Februar 1890."` A regex requiring the
+   week number scored every foreign page as undated. Fixed by deriving the
+   week from the *end date*, which both print.
+2. **"März" did not parse**, because the OCR renders the umlaut as a
+   replacement character and a naive three-letter prefix map misses it. This
+   silently deleted **weeks 9–13 of every year in both series** — a gap so
+   regular it was obviously systematic rather than real. Fixed by stripping
+   to ASCII before matching.
+3. **Scanning only the first 9,000 characters** of a page lost all of 1894
+   foreign, where the caption sits past 15,000. Fixed by scanning the page.
+
+The lesson that generalises: **a gap that repeats on the same weeks every year
+is a parser bug, not an archive gap.** Reproduce with `weekly_coverage.py`.
