@@ -48,4 +48,4 @@ Same protocol as the Dollars per Vote project, reusing its scripts.
 
 | ID | Name | Tag | Commit | SHA-256 of file | Frozen (UTC) |
 |---|---|---|---|---|---|
-| — | — | — | — | — | — |
+| 01 | age-shift-across-waves | `prereg-age-shift-across-waves-v1` | `9846d2f261` | `28c9ba710ea263fee880a71885688a1ee7cecd2586778dd078355cbdbf79f770` | 2026-12-18T17:36:34Z |
