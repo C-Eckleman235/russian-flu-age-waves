@@ -405,3 +405,67 @@ because they are the generic failure modes of parsing a printed series:
 
 The lesson that generalises: **a gap that repeats on the same weeks every year
 is a parser bug, not an archive gap.** Reproduce with `weekly_coverage.py`.
+
+## The weekly parser (2026-12-18)
+
+`ocr_harness/weekly_parse.py`. The weekly tables are shaped differently from
+the monthly ones — one row per city rather than one block per city, and no age
+breakdown beyond "0 bis 1 Jahr alt":
+
+```
+Namen der Staedte | Einwohner | Lebendgeborene | Totgeborene |
+Gestorbene: im Ganzen, davon 0 bis 1 Jahr | auf 1000 Einw.: Woche, Vorjahre |
+12 Todes-Ursachen
+```
+
+**11,970 city-week rows across 85 cities.**
+
+| check | n | pass |
+|---|---|---|
+| rate: deaths / pop × 52 000 = printed rate | 11,595 | **96.7 %** |
+| under-1 ≤ total deaths | 11,382 | **99.7 %** |
+| twelve cause columns sum to total deaths | 4,117 | 66.0 % |
+
+The causes check is the one that does not work yet. The cause block's column
+count differs between the German and foreign series and ends in a further
+"im Ganzen / Kinder bis 1 Jahr" sub-block that my slice does not model. Causes
+are a secondary control for diagnostic drift, not an input to the age
+question, so this is logged rather than fixed now. **Everything the analysis
+needs — population, births, deaths, under-1 deaths — is covered by the two
+checks that do pass.**
+
+### Four bugs, each the kind that corrupts a series quietly
+
+**1. Two different cities were being merged.** The series carries both
+*Frankfurt a. M.* and *Frankfurt a. O.*, and the OCR renders the second as
+"a. D." about 40 % of the time. A prefix-matching rule folded them into one
+city with 299 rows where its neighbours had 206. Now they are kept apart by an
+explicit rule that runs before any other matching, and an unrecognised label is
+**dropped rather than guessed**.
+
+**2. My hand-written city list was missing a third of the German cities** —
+Dortmund, Lübeck, Mannheim, Bochum, Duisburg, Charlottenburg, Karlsruhe and
+more, each appearing ~150 times. Replaced by `cities.json`, **derived from the
+corpus**: every row label seen 30+ times, with OCR variants merged by hand.
+Rows parsed went from 7,308 to 11,970 and cities from 58 to 85.
+
+**3. About 20 % of rows carry a cut-off note** — "Brünn bis 15. Februar" —
+marking a row that does **not** cover the full nominal week. This fragmented
+those cities into one label per date, and would have biased their counts
+downward if read as full weeks. Now stripped into a `partial_note` field so
+such rows can be excluded or adjusted deliberately.
+
+**4. The deaths total and the under-1 count are sometimes merged into one
+cell.** Dresden printing 127 deaths of which 5 under 1 comes back as `1275`.
+This hit whole cities systematically — Bremen 77 % of rows, Dresden 76 %,
+Freiburg 76 % — which is what gave it away: random OCR noise does not pick
+favourites.
+
+It is repairable without guessing, by the same principle as the monthly
+column mapping: **the printed rate pins the true total, so try every split
+point and keep the one that reproduces the rate.** 679 rows repaired, all 679
+now pass, and the under-1 count falls out for free. Rate check 90.9 % → 96.7 %.
+
+The recurring lesson, now three times over: *a failure concentrated on
+particular cities or particular weeks is a parser bug; the printed
+redundancies are strong enough to repair it, not merely to detect it.*
