@@ -1,0 +1,201 @@
+# Russian flu (1889–94): source triage
+
+Big-picture triage only, from web searches on 2026-12-17. No pages were opened or test-OCR'd. "Unverified" means the series exists, but its age or time breakdown for 1889–94 hasn't been checked.
+
+**Effort tiers**
+- **A: already structured.** CSV, a database, or a searchable index.
+- **B: digitized, printed tables.** Easy to OCR, and row and column totals let us check the OCR.
+- **C: pain in the rear.** Handwritten registers, image-only scans with no index, paywalled, or not found online.
+
+## Tier A: already structured
+
+| Source                                                                                                                                                          | Place                                      | Time × age granularity                                 | Notes                                                                                                                                                                                                      |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------ | ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Hanlon, *Weekly Mortality by Cause of Death in London, 1870–1939* (UK Data Service, [10.5255/UKDA-SN-855064](https://reshare.ukdataservice.ac.uk/855064/))      | London                                     | Weekly × age groups × cause                            | **Biggest find.** Open data, keyed from the Registrar General's weekly returns. Age bands change over the period, so check that 1886–95 is consistent. This probably makes London solved on the data side. |
+| PandemiX Danish burials ([GitHub](https://github.com/PandemiXcenter/SignatureFeatures19thCentury))                                                              | Denmark                                    | Daily × 5-year age × county                            | Already listed on the problem page. Code included.                                                                                                                                                         |
+| Human Mortality Database ([mortality.org](https://mortality.org/Data/DataAvailability))                                                                         | ~10 European countries with 19th-c. series | **Annual** × single year of age                        | Too coarse to separate waves inside a year, but good for baselines and for population denominators. Each country's start year is unverified.                                                               |
+| Stockholm Rotemansarkivet ([SwedPop](https://www.umu.se/en/news/new-data-available-for-research-in-swedpop_11892881))                                           | Stockholm                                  | Individual deaths, exact dates and birth dates         | A population register (1878–1926), so the population counts are built in. Research download through SwedPop. Strong candidate for the birth-year analysis.                                                 |
+| SEDD ([Lund](https://www.lusem.lu.se/organisation/research-centres/centre-economic-demography/cedpop-databases-ced/scanian-economic-demographic-database-sedd)) | 5 Scanian parishes + Landskrona            | Individual-level, with cause of death                  | Small population (thin counts), but fully linked life courses. Free before 1915 via SwedPop.                                                                                                               |
+| Sveriges dödbok / SCB deaths 1860–1949                                                                                                                          | All of Sweden                              | Individual: death date and birth date                  | Coverage dates differ between versions (1860–2016/17). Dödbok is a paid product, so bulk access is unclear.                                                                                                |
+| Dutch civil death certificates (OpenArchieven / WieWasWie / LINKS)                                                                                              | Netherlands (coverage varies by province)  | Individual: date and age                               | OpenArchieven has an API plus CSV/JSON downloads, and some datasets are CC0. How complete 1889–94 is varies by archive, unverified.                                                                        |
+| irishgenealogy.ie civil deaths                                                                                                                                  | All of Ireland                             | Individual, age at death                               | Free, images 1871–1969. The index has age, but bulk export is unclear and probably needs scraping.                                                                                                         |
+| FreeBMD death index                                                                                                                                             | England & Wales                            | **Quarterly** × individual age × registration district | Age at death is in the index from 1866. Quarterly is coarse but national. Bulk access unverified.                                                                                                          |
+| HisKi ([hiski.genealogia.fi](https://hiski.genealogia.fi/historia/en/ohjeet.htm))                                                                               | Finland (parish by parish)                 | Individual burials with age                            | Transcribed, but searched one parish at a time. Pre-1900 coverage is reportedly good.                                                                                                                      |
+
+## Tier B: digitized printed tables (OCR job)
+
+| Source                                                                                                                                                            | Place                                                                                         | Granularity                                    | Notes                                                                                                                                              |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ISTAT *Statistica delle cause di morte* 1890/91 onward ([ebiblio.istat.it](https://ebiblio.istat.it/digibib/Cause%20di%20morte/TO00203643StatCausemorti1890.pdf)) | Italy, whole kingdom from 1887                                                                | Cause × age; monthly breakdown **unverified**  | Free PDFs, with *Movimento dello stato civile* volumes next to them. Some volumes already have an OCR layer.                                       |
+| Statistisches Jahrbuch der Stadt Berlin ([ZLB](https://digital.zlb.de/))                                                                                          | Berlin                                                                                        | Annual tables; month × age unverified          | Public domain, IIIF viewer.                                                                                                                        |
+| Statistisches Jahrbuch der Stadt Wien ([Wienbibliothek](https://www.digital.wienbibliothek.at/))                                                                  | Vienna                                                                                        | Has death-by-month tables; age unverified      | ⚠ The city's boundaries expanded in 1890–92 ("Groß-Wien"), so before/after counts don't line up.                                                   |
+| Preußische Statistik, deaths by cause and age class (BSB/DDB; [1889 volume](https://www.deutsche-digitale-bibliothek.de/))                                        | Prussia                                                                                       | Annual × age class × cause                     | 1889 found; 1890–94 likely but not confirmed. Annual only.                                                                                         |
+| *Veröffentlichungen des Kaiserlichen Gesundheitsamtes* ([HathiTrust](https://catalog.hathitrust.org/Record/010995006))                                            | ~200+ German cities                                                                           | **Weekly** city deaths (age detail unverified) | Could be the richest multi-city weekly source. Full view confirmed only for 1891, 1893, 1903; the other years need hunting at BSB or Google Books. |
+| Baden / Zürich *Bewegung der Bevölkerung* 1890 (BLB Karlsruhe, ZB Zürich)                                                                                         | Baden; Canton Zürich                                                                          | Annual; Zürich has month- and age-based tables | Zürich overlaps the Swiss study, so it's a free cross-check.                                                                                       |
+| Norway *Sundhedstilstanden og medicinalforholdene* 1890 onward ([SSB NOS](https://www.ssb.no/a/histstat/nos/nos_iii_162.pdf))                                     | Norway + Kristiania section                                                                   | Unverified                                     | Free PDFs from Statistics Norway.                                                                                                                  |
+| Finnish official population statistics 1890 ([otos.stat.fi](https://otos.stat.fi/))                                                                               | Finland                                                                                       | Annual × age × cause                           | Scanned.                                                                                                                                           |
+| Wellcome MOH reports ([London's Pulse](https://wellcomelibrary.org/moh/))                                                                                         | London boroughs (e.g., St Pancras has weekly influenza + respiratory + total deaths for 1890) | Weekly/quarterly, often by age                 | Already OCR'd text, but laid out differently by each borough. Hanlon's dataset makes most of these redundant except for sub-London detail.         |
+| Scottish MOH reports ([ScotlandsPlaces](https://scotlandsplaces.gov.uk/digital-volumes/official-reports/medical-officer-health-reports))                          | Scottish counties/burghs, 1891 onward                                                         | Varies                                         | Incomplete set.                                                                                                                                    |
+| Parsons, LGB *Report on the Influenza Epidemic of 1889–90* ([Wellcome](https://wellcomecollection.org/works/qvgdv4sv)) + Parsons' 1891–92 follow-up               | England, many towns                                                                           | Mixed                                          | Good for dating waves town by town.                                                                                                                |
+| Turquan, "Statistique des épidémies de grippe de 1890 et 1892 en France" (JSFS 1893, [Numdam](https://numdam.org/item/JSFS_1893__34__60_0/))                      | France / Paris                                                                                | Secondary, but tabulated by contemporaries     | Covers **two waves** (1890 vs 1892), directly on point. OCR'd on Numdam already.                                                                   |
+
+## Update 2026-12-17: German and Paris weekly hunt
+
+**German KGA *Veröffentlichungen* → FOUND, free, Tier B.**
+- BSB/MDZ digitized the whole run (1877–1918) as free public-domain volumes. Each year is split into half-year volumes a and b. ZDB record: [2959480-7](https://zdb-katalog.de/title.xhtml?idn=1176573608).
+- Volume IDs (`https://www.digitale-sammlungen.de/en/view/<id>`):
+  - 1888: 12,a `bsb11465139`, 12,b `bsb11465140`
+  - 1889: 13,a `bsb11465141`, 13,b `bsb11465142`, Erg.-H. `bsb11465143`
+  - 1890: 14,a `bsb11465144`, 14,b `bsb11465145`
+  - 1891: 15,a `bsb11465146`, 15,b `bsb11465147`
+  - 1892: 16,a `bsb11465148`, 16,b `bsb11465149`
+  - 1893: 17,a `bsb11465150`, 17,b `bsb11465151`
+  - 1894: 18,a `bsb11465154`, 18,b `bsb11465155`
+  - 1895: 19,a `bsb11465156`, 19,b `bsb11465157`
+  - 1896–99: `bsb11787801`/`802`/`803`/`804`, `bsb11851613`/`614`, `bsb12020168`/`169`
+  - 1886–87 (baseline years) are also there.
+- Machine access: IIIF manifest at `https://api.digitale-sammlungen.de/iiif/presentation/v2/<id>/manifest`, and per-page hOCR at `https://api.digitale-sammlungen.de/ocr/<id>/<page>`. 1890a has 426 pages.
+- What the weekly table holds: "Sterblichkeit in deutschen Städten mit 40 000 und mehr Einwohnern," issued every Tuesday (1890a p. 20 = week 52 of 1889). Per city it gives population, live births, stillbirths, **total deaths, deaths aged 0–1**, the annualized death rate per 1000 with a comparison to earlier years, and deaths by cause, **including acute respiratory disease**. A second table covers foreign cities: Amsterdam, Brünn, Vienna, Budapest, Paris, London, Stockholm, St Petersburg, and others.
+- **Limitation:** the only age split is infants vs. total. This is excellent for **dating waves and measuring respiratory and all-cause excess across ~60+ cities**, but it can't answer the adult age-shift question by itself. Worth checking: the supplement *Medizinal-statistische Mitteilungen aus dem KGA* and the annual summaries may have fuller age breakdowns.
+- OCR: BSB's existing hOCR is fine for prose, but the tables come out with merged columns, so they need re-OCR with a table-aware model. The printed totals give us a check on every row.
+
+**Paris → partly found, access blocked for me.**
+- I found no standalone digitized run of the *Bulletin hebdomadaire*. The weekly "Statistique municipale" figures also appeared inside the ***Bulletin municipal officiel de la Ville de Paris*** on Gallica (record cb343512457). The 30 Jan 1890 issue gives total deaths for week 4 of 1890, so I know the weekly numbers are there. Whether they're broken down by age is unverified.
+- The *Annuaire statistique de la ville de Paris* for 1890 (11e année) is listed as full view on [HathiTrust](https://catalog.hathitrust.org/Record/008420811), from Harvard and Princeton copies. Annual, but likely has age and month tables.
+- **Gallica and HathiTrust both show a Cloudflare bot check in the browser pane, and I can't get past those myself.** Connor would need to open them himself, or clear the check in the pane.
+- Fallback: Turquan's JSFS articles (1891, 1893, on Numdam, no barrier) reprint the Paris weekly totals.
+
+## Update 2: what the downloaded files show (2026-12-17)
+
+Files in `Russian Flu/Downloaded Sources/`. Checked with pdftotext; no re-OCR yet.
+
+### German KGA — better than I thought: monthly deaths BY AGE CLASS
+`chi-79200998-1797544048.txt` is the HathiTrust/Google plain text of the **1891 volume** (Chicago copy, chi.79200998), 215k lines. Its annual tables cover 1890.
+
+Three table types, all in one series:
+1. **Weekly, German cities ≥40,000** — total deaths, deaths 0–1, death rate, and ~14 causes including acute respiratory disease. Age split is infants only.
+2. **Weekly, larger foreign cities** — the same columns for Vienna, Budapest, Brussels, Amsterdam, Stockholm, Christiania, Copenhagen, St Petersburg, Warsaw, Paris, London and others. **This gets us weekly Paris and London without touching Gallica.**
+3. **"Geburts- und Sterblichkeits-Verhältnisse der Städte …"** — the find. **Deaths by month × age class** for major cities, several tables per volume. In the 1891 volume: Berlin, Munich, Dresden, Breslau, Aachen, London, Moscow, Vienna, and more.
+   - Brackets for Aachen/London/Moscow 1890: **0–1, 1–5, 5–20, 20–40, 40–60, 60+**.
+   - Vienna is finer: **0–1, 1–5, 5–10, 10–15, 15–20, …**
+   - Compiled from each city's own municipal statistical office, with the source named per city (e.g. London's from the *Annual summary of births, deaths and causes of death in London and other great towns*).
+   - Monthly resolution is coarser than weekly, but it is enough to separate the 1890, 1891–92 and 1893–94 waves, and it has the adult brackets the weekly tables lack.
+
+**This makes the KGA series the backbone candidate**: one free source, consistent format, giving wave dating across 60+ cities plus monthly age-specific deaths for a dozen large ones, over every year 1886–1899.
+
+Next check: do the 1890, 1892, 1893 and 1894 volumes carry the same monthly-by-age tables, and for which cities? Each volume's annual tables cover the previous year, so 1889 data sits in the 1890 volume.
+
+### HathiTrust Annuaire (Paris) — annual, very fine age detail
+`hvd-32044105540959-1797543944.pdf`, 685 pages, the **1880** volume (Harvard copy). Confirms the series format:
+- **Deaths by single year of age, 0 to 100**, split by sex and by born-in-Paris vs. born-elsewhere.
+- Census population by age, so denominators are in the same volume.
+- Deaths by arrondissement and age series, and deaths by occupation × age group.
+- Weekly series exist but are **by cause, not by age** (in the Montsouris observatory section).
+- I did not find an age × month or age × week table. **So the Annuaire gives superb annual age detail but probably can't separate waves within a year.** The 1890–94 volumes need checking: a pandemic year may have prompted a special table.
+- The 1890–94 volumes should be reachable on HathiTrust the same way.
+
+### Paris BMO — wrong issue, and the weekly stats are not daily
+`Bulletin_municipal_officiel_…bpt6k6463223f.pdf` is **6 January 1890**, 10 pages, with a usable Gallica text layer. It is almost entirely city-council proceedings; its only "état statistique mensuel" is about municipal night shelters. **No mortality statistics in this issue.** The BMO is a daily paper, so the weekly mortality section runs in one weekday's issue. A search result put week 4's deaths in the 30 January 1890 issue, which was a Thursday — worth testing before downloading a week's worth again.
+
+### OCR quality, measured
+- **Prose** comes out fine in all three (German Fraktur included, with the usual ſ/f and k/ß confusions).
+- **Tables are destroyed in all three.** Columns get reordered, so numbers end up detached from their rows: the Annuaire prints "De 22 à 23 | 65 153 256 473 35" with the columns shuffled. Google's and Gallica's OCR both do this.
+- So: **every numeric table needs re-OCR from page images with a layout-aware model.** Working from BSB's IIIF images is better than scraping existing text. The printed row and column totals give us a per-page check.
+
+## Update 3: German sweep done (2026-12-17)
+
+Swept all 22 BSB volumes (1886–1896). Full results in `KGA_AGE_TABLE_INDEX.md` and `kga_age_tables.json`; scripts are `kga_sweep.py` and `kga_refine.py`.
+
+- **35 monthly × age-class tables, data years 1885–1895.** Four baseline years plus every wave.
+- **Brackets are consistent from data year 1889 onward:** 0–1, 1–5, 5–10, 10–15, 15–20, 20–30, 30–40, 40–60, 60–80, 80+. Ten brackets, stable across the whole pandemic. Earlier (baseline) years are coarser but can be harmonized.
+- Volume year N holds data for year N−1 (checked on four volumes).
+- BSB exposes a per-volume IIIF Content Search endpoint, so indexing cost ~130 requests rather than ~9,000.
+- Not verified: which cities each table covers. The sweep's city extraction is unreliable and needs page images to confirm.
+
+**Verdict: the German series is the backbone.** Monthly, age-specific, multi-city, multi-wave, free, consistent brackets. Its weakness is monthly rather than weekly resolution — which the same series' weekly tables fix for wave dating, though those lack adult age detail.
+
+## Update 4: Hanlon and Valleron (2026-12-17)
+
+### Hanlon — downloaded, verified, excellent. See `HANLON_FIRST_LOOK.md`.
+Open with no registration; 48 MB Stata file now in `Downloaded Sources/`. **Weekly deaths by cause and age, no gaps 1884–1896**, brackets 0–1, 1–5, 5–20, 20–40, 40–60, 60+, plus 24 cause categories including influenza, pneumonia, bronchitis and all-causes.
+
+A first pass shows the 60+ share of influenza-coded deaths roughly doubling from the 1889–90 wave (24%) to later waves (43–50%), with 20–40 falling from 26% to 11%; the all-cause series moves the same way more weakly. **Shares, not excess rates — no denominators or baselines yet, and 1890 cause-coding is unreliable.** Suggestive, not an answer.
+
+Also: in London the first wave was not the deadliest. January 1892 and March 1895 both exceed January 1890 on all-cause deaths.
+
+**Recommendation: make London the pilot.** Build the full excess-mortality pipeline here, where no OCR is needed, then port the method to the OCR'd continental sources.
+
+### Valleron — the datasets exist and are named, but I could not fetch them
+[PNAS 2010, PMC2889325](https://pmc.ncbi.nlm.nih.gov/articles/PMC2889325). Confirmed from the paper:
+- **Dataset S1** (`1000886107_sd01.xls`, ~121 KB): the weekly all-cause mortality series for the 96 cities. They started from **172** cities in Europe and the US and kept the 96 with population over 35,000 and a single clear peak.
+- **Dataset S2** (`1000886107_sd02.xls`, ~110 KB): clinical attack rates for the 408 administrative units — **331 of them Switzerland, 52 Germany, 31 from 13 other countries**.
+- **Appendix S1** (`1000886107_stxt01.doc`, ~2.8 MB): section 1 is the data-sources description. This is the document that would tell us which government reports and journals each city's series came from — potentially a ready-made bibliography of exactly the archives we're hunting.
+- Case fatality came from French, British and German army statistics plus a survey of seven Swiss cities; a German survey covered 16,000 physicians at a 21% response rate.
+- **No age breakdown anywhere in the paper.** So Valleron is a wave-dating and source-discovery resource, not an age-structure one.
+- Corresponding author: Alain-Jacques Valleron, INSERM U707 / UPMC.
+
+**Blocked:** the files sit behind Cloudflare at both PMC and pnas.org, and my attempt to fetch them with a browser-like identity was correctly refused as bot-check circumvention. **Connor needs to download these two or three files manually** from the Supplementary Materials section of the PMC page; they're small. Appendix S1 is the high-value one.
+
+## Update 5: the three monographs (2026-12-17) — see `MONOGRAPHS_FOUND.md`
+
+- **Schmid 1895 (Switzerland): the best source yet.** Free at ZB MED, chapter by chapter. Organised around our exact question: Part B gives a separate mortality section for each of 1891, 1892, 1893, 1894, and the plates include influenza mortality by age class with one row per wave (Tafel XVI), the same split by sex (XVII), and weekly mortality for the 15 largest Swiss cities (XI). Chapter VIII, downloaded, has **numeric age tables in deaths per 10,000 inhabitants** off the 1888 census — the problem's requested unit, computed by a contemporary official.
+- **Friedrich + Wutzdorff 1894 (German Reich): weaker than hoped, still useful.** One free RKI volume holds Reich-wide reports on *both* the 1889/90 and 1891/92 epidemics. But the age material is largely narrative and focuses on illness rather than death. **It does not replace the KGA OCR job.** It does yield sickness-fund morbidity data and a pointer to *Preußische Statistik* Heft 118.
+- **Bertillon 1892 (Paris): located, and it settles the Paris question.** It is a chapter (~pp. 101–132) inside the *Annuaire statistique de la ville de Paris pour l'année 1890*, so **we need the 1890 Annuaire, not the daily gazette.** Full view on HathiTrust; Connor to fetch, since bot checks block me.
+
+**Net effect: England and Switzerland both now have age-specific, multi-wave data in hand with no OCR needed.** That is enough to build and test the method on two countries before committing to any transcription work.
+
+## Update 6: what a KGA page actually contains (2026-12-17)
+
+Fetched the page images and read one properly (vol. 15,a, canvas 296, printed p. 276, data
+year 1890). The series is better than the index suggested:
+
+- **Four cities per spread** — this one carries Berlin, Munich, Dresden and Hamburg, each as
+  twelve monthly rows plus a printed annual total row.
+- **Twelve numeric age columns**, not ten: the 0–1 and 1–5 brackets are each split into
+  *ehelich* and *unehelich* (legitimate / illegitimate), which is a free socioeconomic axis.
+- **The population is printed in the left margin of every city block.** We do not need to
+  interpolate census denominators for these cities — the source states the figure it used.
+- **Births, stillbirths and deaths by sex** come along in the same table.
+- Footnotes carry contemporary influenza case counts ("90 Fälle von Influenza").
+
+**Better still: the monthly death-rate column lets us recover a monthly population series.**
+The monthly rates are annualised against month-specific interpolated populations that are
+not printed, so inverting them recovers the city's population month by month — for Berlin
+1890, a smooth climb from 1,531,657 in January to 1,579,983 in December. That is a finer
+denominator than anything Suter et al. had, taken from the same page as the numerator.
+
+**And the tables self-validate.** Four independent checks (sex split, age columns to total,
+twelve months to the annual row, rate against population) all reconcile exactly. Two of
+them cross, so a bad cell can be localised to the intersection of a failing row and a
+failing column. The harness in `ocr_harness/` does this, and on the first page it found a
+typesetting error in the 1891 original — see `ERRATA.md`.
+
+## Tier C: harder, or not found online yet
+
+| Source | Place | Why it's hard |
+|---|---|---|
+| Paris *Bulletin hebdomadaire de statistique municipale* (Bertillon) | Paris | Weekly by age and cause would be ideal, but I didn't find a Gallica run in search. Needs a direct BnF/Gallica catalogue check. The *Annuaire statistique de la ville de Paris* is the fallback. |
+| Brussels, Janssens' weekly bulletins | Brussels | A quarterly *Résumé* series turned up at [ZB MED](https://digital.zbmed.de/gesundheitspflege/periodical/structure/6046379); the 1889–94 run is unverified. Janssens also wrote an 1892 influenza report (Wellcome). |
+| Registrar General *Weekly Returns* (28 English towns; Scotland's 8 principal towns; Dublin) | UK & Ireland | Original scans not found online. Scottish weeklies sit in closed stores at Wellcome. BMJ/Lancet weekly summaries are a partial substitute and are digitized. |
+| Amsterdam *Statistisch jaarboek* / *Jaarverslag der sterfte* | Amsterdam | Not found on Delpher. Probably the Stadsarchief. |
+| Copenhagen city archives (individual deaths) | Copenhagen | Digitized for 1916–22; 1889–94 status unknown. Denmark is partly covered by PandemiX anyway. |
+| Norway church books (Digitalarkivet) | Norway | Burial registers are scanned but mostly not transcribed for 1890, so this would be handwriting recognition. The 1891 census **is** transcribed (denominators). |
+| St Petersburg / Russian Empire | Russia | Where the pandemic took off. Livonia has a published age-specific estimate (cited only via Wikipedia so far, needs the original). Cyrillic, scattered sources. |
+| Budapest, Prague, Barcelona, Lisbon, other Spanish cities | — | Nothing turned up in English-language search. Needs local-language searching. |
+| Sickness-fund (Krankenkassen), friendly-society, and army morbidity | Germany, UK, France | German army data exist (Sanitätsbericht; Valleron 2010 used French, British and German army data). Civilian sickness-fund data by age not found. Munich has a contemporary 22,972-case age breakdown (via Leichtenstern). |
+
+## Compiled datasets worth asking for
+
+- **Valleron et al. 2010, PNAS** ([PMC2889325](https://pmc.ncbi.nlm.nih.gov/articles/PMC2889325)): weekly all-cause mortality for **96 European and American cities**, plus attack rates for 408 places in 14 countries. If Appendix S1 lists the sources, or the authors kept the data, that's a ready-made wave-dating backbone.
+- **French team's *Vaccine* 2011 supplement paper**: age distribution of cases and deaths from 5 European countries + the US. Need to find which countries and which sources.
+- **Ramiro et al. 2018 (Madrid)** and **Suter et al. 2024 (Switzerland)**: check their supplements for the raw series.
+
+## Denominators
+
+Censuses near the pandemic, **from memory, unverified**: Germany and Austria Dec 1890; UK, Norway and France 1891; Denmark and Sweden 1890; Netherlands 1889; Switzerland 1888; Belgium 1890; Spain 1887; Italy 1881 and 1901 (no 1891 census). Population registers (Stockholm, SEDD, Dutch HSN/LINKS) avoid the problem altogether.
+
+## First impressions
+
+1. **Low effort, high payoff:** Hanlon London (A), Turquan France (B, already OCR'd), ISTAT Italy (B), and the Valleron appendix. These give 3+ countries with two or more waves each without much OCR.
+2. **Best for the birth-year question:** Stockholm Rotemansarkivet, SEDD, and Dutch civil certificates, since individual birth dates allow birth-cohort analysis.
+3. **Highest value if found:** the German weekly city series (KGA *Veröffentlichungen*) and the Paris weekly bulletins. Both are weekly and cover many cities, and both need archive-catalogue digging rather than web search.

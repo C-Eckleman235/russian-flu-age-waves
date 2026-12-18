@@ -1,0 +1,19 @@
+# Downloaded sources are other people's files: large, and in several cases
+# licensed (Hanlon's dataset requires citing two papers; Staub's repo is his).
+# They are reproducible from the URLs recorded in SOURCE_TRIAGE.md.
+Downloaded Sources/
+
+# A byte-for-byte duplicate of runs/weekly_foreign, as Kaggle returned it.
+ocr_harness/runs/kaggle_dl/
+ocr_harness/runs/paddle/
+
+# Model outputs that any reader can regenerate
+__pycache__/
+*.pyc
+*.bak
+nohup.out
+verify*.log
+
+# Private correspondence: a draft email and a third party's address.
+# Kept out of a repo that is meant to become public.
+EMAIL_DRAFT_STAUB.md

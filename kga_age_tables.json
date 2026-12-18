@@ -1,0 +1,2142 @@
+[
+ {
+  "vol": "10,b",
+  "year": 1886,
+  "bsb": "bsb11465136",
+  "all": [
+   {
+    "page": 264,
+    "cities": [],
+    "brackets": [
+     "0-1",
+     "1+",
+     "2-5",
+     "6-10",
+     "11-20",
+     "21-30",
+     "31-40",
+     "41-60"
+    ],
+    "months_found": 11,
+    "years": [
+     "1885"
+    ]
+   },
+   {
+    "page": 300,
+    "cities": [],
+    "brackets": [],
+    "months_found": 6,
+    "years": []
+   },
+   {
+    "page": 301,
+    "cities": [],
+    "brackets": [],
+    "months_found": 7,
+    "years": []
+   },
+   {
+    "page": 316,
+    "cities": [],
+    "brackets": [
+     "0-1",
+     "1+",
+     "2-5",
+     "6-15",
+     "16-20",
+     "21-30",
+     "31-40",
+     "41-60"
+    ],
+    "months_found": 11,
+    "years": [
+     "1885"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 264,
+    "cities": [],
+    "brackets": [
+     "0-1",
+     "1+",
+     "2-5",
+     "6-10",
+     "11-20",
+     "21-30",
+     "31-40",
+     "41-60"
+    ],
+    "months_found": 11,
+    "years": [
+     "1885"
+    ]
+   },
+   {
+    "page": 316,
+    "cities": [],
+    "brackets": [
+     "0-1",
+     "1+",
+     "2-5",
+     "6-15",
+     "16-20",
+     "21-30",
+     "31-40",
+     "41-60"
+    ],
+    "months_found": 11,
+    "years": [
+     "1885"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "11,a",
+  "year": 1887,
+  "bsb": "bsb11465137",
+  "all": [
+   {
+    "page": 49,
+    "cities": [],
+    "brackets": [],
+    "months_found": 4,
+    "years": []
+   },
+   {
+    "page": 52,
+    "cities": [],
+    "brackets": [],
+    "months_found": 5,
+    "years": [
+     "1878",
+     "1880",
+     "1883",
+     "1884"
+    ]
+   },
+   {
+    "page": 53,
+    "cities": [],
+    "brackets": [],
+    "months_found": 2,
+    "years": [
+     "1878",
+     "1880",
+     "1882",
+     "1883",
+     "1884"
+    ]
+   },
+   {
+    "page": 94,
+    "cities": [],
+    "brackets": [],
+    "months_found": 4,
+    "years": [
+     "1885"
+    ]
+   },
+   {
+    "page": 176,
+    "cities": [],
+    "brackets": [
+     "1-3",
+     "3-6"
+    ],
+    "months_found": 7,
+    "years": [
+     "1883",
+     "1884",
+     "1885"
+    ]
+   },
+   {
+    "page": 190,
+    "cities": [
+     "München",
+     "Amte",
+     "Todt"
+    ],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1886"
+    ]
+   },
+   {
+    "page": 346,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1886"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 190,
+    "cities": [
+     "München",
+     "Amte",
+     "Todt"
+    ],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1886"
+    ]
+   },
+   {
+    "page": 346,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1886"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "11,b",
+  "year": 1887,
+  "bsb": "bsb11465138",
+  "all": [
+   {
+    "page": 112,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1886"
+    ]
+   },
+   {
+    "page": 120,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1886"
+    ]
+   },
+   {
+    "page": 137,
+    "cities": [],
+    "brackets": [],
+    "months_found": 4,
+    "years": []
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 112,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1886"
+    ]
+   },
+   {
+    "page": 120,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1886"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "12,a",
+  "year": 1888,
+  "bsb": "bsb11465139",
+  "all": [
+   {
+    "page": 262,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1887"
+    ]
+   },
+   {
+    "page": 346,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1887"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 262,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1887"
+    ]
+   },
+   {
+    "page": 346,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1887"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "12,b",
+  "year": 1888,
+  "bsb": "bsb11465140",
+  "all": [
+   {
+    "page": 40,
+    "cities": [
+     "Aachen",
+     "Elberfeld",
+     "Geburten",
+     "Todesfälle",
+     "Gestorbenen",
+     "Verhältnißzahl",
+     "Einwohner",
+     "Januar",
+     "Februar",
+     "März",
+     "April"
+    ],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1887"
+    ]
+   },
+   {
+    "page": 54,
+    "cities": [],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1887"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 40,
+    "cities": [
+     "Aachen",
+     "Elberfeld",
+     "Geburten",
+     "Todesfälle",
+     "Gestorbenen",
+     "Verhältnißzahl",
+     "Einwohner",
+     "Januar",
+     "Februar",
+     "März",
+     "April"
+    ],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1887"
+    ]
+   },
+   {
+    "page": 54,
+    "cities": [],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1887"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "13,a",
+  "year": 1889,
+  "bsb": "bsb11465141",
+  "all": [
+   {
+    "page": 25,
+    "cities": [],
+    "brackets": [
+     "5-15",
+     "15-60"
+    ],
+    "months_found": 7,
+    "years": [
+     "1886",
+     "1888"
+    ]
+   },
+   {
+    "page": 288,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "1-3"
+    ],
+    "months_found": 5,
+    "years": [
+     "1883",
+     "1886"
+    ]
+   },
+   {
+    "page": 298,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1888"
+    ]
+   },
+   {
+    "page": 334,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1888"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 298,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1888"
+    ]
+   },
+   {
+    "page": 334,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1888"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "13,b",
+  "year": 1889,
+  "bsb": "bsb11465142",
+  "all": [
+   {
+    "page": 9,
+    "cities": [],
+    "brackets": [
+     "1-5"
+    ],
+    "months_found": 11,
+    "years": [
+     "1886",
+     "1887"
+    ]
+   },
+   {
+    "page": 72,
+    "cities": [],
+    "brackets": [],
+    "months_found": 11,
+    "years": [
+     "1888"
+    ]
+   },
+   {
+    "page": 194,
+    "cities": [
+     "Aachen",
+     "Amte",
+     "Dresden"
+    ],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1888"
+    ]
+   },
+   {
+    "page": 216,
+    "cities": [
+     "Aachen",
+     "Amte",
+     "Dresden"
+    ],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1888"
+    ]
+   },
+   {
+    "page": 219,
+    "cities": [],
+    "brackets": [],
+    "months_found": 4,
+    "years": []
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 194,
+    "cities": [
+     "Aachen",
+     "Amte",
+     "Dresden"
+    ],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1888"
+    ]
+   },
+   {
+    "page": 216,
+    "cities": [
+     "Aachen",
+     "Amte",
+     "Dresden"
+    ],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1888"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "14,a",
+  "year": 1890,
+  "bsb": "bsb11465144",
+  "all": [
+   {
+    "page": 186,
+    "cities": [],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1889"
+    ]
+   },
+   {
+    "page": 330,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1889"
+    ]
+   },
+   {
+    "page": 406,
+    "cities": [
+     "Aachen",
+     "Elberfeld",
+     "Tabellen",
+     "Todesfälle",
+     "Gestorbenen",
+     "Januar",
+     "Februar",
+     "März",
+     "April",
+     "Mai",
+     "Juni"
+    ],
+    "brackets": [
+     "1-5",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1889"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 186,
+    "cities": [],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1889"
+    ]
+   },
+   {
+    "page": 330,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "5-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1889"
+    ]
+   },
+   {
+    "page": 406,
+    "cities": [
+     "Aachen",
+     "Elberfeld",
+     "Tabellen",
+     "Todesfälle",
+     "Gestorbenen",
+     "Januar",
+     "Februar",
+     "März",
+     "April",
+     "Mai",
+     "Juni"
+    ],
+    "brackets": [
+     "1-5",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1889"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "14,b",
+  "year": 1890,
+  "bsb": "bsb11465145",
+  "all": [
+   {
+    "page": 160,
+    "cities": [],
+    "brackets": [
+     "5-15",
+     "11-5",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1889"
+    ]
+   },
+   {
+    "page": 248,
+    "cities": [],
+    "brackets": [
+     "10-20",
+     "20-30",
+     "30-40",
+     "40-50",
+     "50-80"
+    ],
+    "months_found": 10,
+    "years": []
+   },
+   {
+    "page": 264,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1889"
+    ]
+   },
+   {
+    "page": 300,
+    "cities": [],
+    "brackets": [],
+    "months_found": 6,
+    "years": [
+     "1889"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 160,
+    "cities": [],
+    "brackets": [
+     "5-15",
+     "11-5",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1889"
+    ]
+   },
+   {
+    "page": 248,
+    "cities": [],
+    "brackets": [
+     "10-20",
+     "20-30",
+     "30-40",
+     "40-50",
+     "50-80"
+    ],
+    "months_found": 10,
+    "years": []
+   }
+  ]
+ },
+ {
+  "vol": "15,a",
+  "year": 1891,
+  "bsb": "bsb11465146",
+  "all": [
+   {
+    "page": 26,
+    "cities": [],
+    "brackets": [],
+    "months_found": 7,
+    "years": [
+     "1889"
+    ]
+   },
+   {
+    "page": 296,
+    "cities": [
+     "Berlin",
+     "München",
+     "Dresden",
+     "Todesfälle",
+     "Gestorbenen",
+     "Todt"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1890"
+    ]
+   },
+   {
+    "page": 314,
+    "cities": [
+     "Elberfeld",
+     "Todes",
+     "Boden",
+     "Masern",
+     "Nötheln",
+     "Scharlach",
+     "Diphtherie",
+     "Croup",
+     "Keuchhusten",
+     "Unterleibstyphus",
+     "Ruhr",
+     "Kindbettsieber",
+     "Akuter",
+     "Gelent",
+     "Gehirnschlagsluß",
+     "Lungenschwind",
+     "Akute",
+     "Erkran",
+     "Athmungsorg",
+     "Magen"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1890"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 296,
+    "cities": [
+     "Berlin",
+     "München",
+     "Dresden",
+     "Todesfälle",
+     "Gestorbenen",
+     "Todt"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1890"
+    ]
+   },
+   {
+    "page": 314,
+    "cities": [
+     "Elberfeld",
+     "Todes",
+     "Boden",
+     "Masern",
+     "Nötheln",
+     "Scharlach",
+     "Diphtherie",
+     "Croup",
+     "Keuchhusten",
+     "Unterleibstyphus",
+     "Ruhr",
+     "Kindbettsieber",
+     "Akuter",
+     "Gelent",
+     "Gehirnschlagsluß",
+     "Lungenschwind",
+     "Akute",
+     "Erkran",
+     "Athmungsorg",
+     "Magen"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1890"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "15,b",
+  "year": 1891,
+  "bsb": "bsb11465147",
+  "all": [
+   {
+    "page": 56,
+    "cities": [
+     "Aachen",
+     "Tabelle",
+     "Annual",
+     "London",
+     "Burceau",
+     "Bewegung",
+     "Bevölkerung",
+     "Moskaus"
+    ],
+    "brackets": [
+     "60+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1890"
+    ]
+   },
+   {
+    "page": 388,
+    "cities": [],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1889",
+     "1890"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 388,
+    "cities": [],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1889",
+     "1890"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "16,a",
+  "year": 1892,
+  "bsb": "bsb11465148",
+  "all": [
+   {
+    "page": 186,
+    "cities": [
+     "Berlin",
+     "Dresden",
+     "Königlichen"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1891"
+    ]
+   },
+   {
+    "page": 206,
+    "cities": [
+     "Breslau",
+     "München",
+     "Einw",
+     "Gestorbenen",
+     "Januar"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1891"
+    ]
+   },
+   {
+    "page": 256,
+    "cities": [],
+    "brackets": [
+     "15-60"
+    ],
+    "months_found": 3,
+    "years": []
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 186,
+    "cities": [
+     "Berlin",
+     "Dresden",
+     "Königlichen"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1891"
+    ]
+   },
+   {
+    "page": 206,
+    "cities": [
+     "Breslau",
+     "München",
+     "Einw",
+     "Gestorbenen",
+     "Januar"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1891"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "16,b",
+  "year": 1892,
+  "bsb": "bsb11465149",
+  "all": [
+   {
+    "page": 250,
+    "cities": [],
+    "brackets": [
+     "1-5"
+    ],
+    "months_found": 2,
+    "years": []
+   },
+   {
+    "page": 422,
+    "cities": [],
+    "brackets": [],
+    "months_found": 11,
+    "years": [
+     "1878",
+     "1886",
+     "1887",
+     "1888"
+    ]
+   },
+   {
+    "page": 472,
+    "cities": [
+     "Köln"
+    ],
+    "brackets": [],
+    "months_found": 11,
+    "years": [
+     "1891"
+    ]
+   }
+  ],
+  "monthly_age_tables": []
+ },
+ {
+  "vol": "17,a",
+  "year": 1893,
+  "bsb": "bsb11465150",
+  "all": [
+   {
+    "page": 326,
+    "cities": [
+     "Berlin",
+     "München",
+     "Todt"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1892"
+    ]
+   },
+   {
+    "page": 522,
+    "cities": [
+     "Breslau",
+     "Leipzig",
+     "Königl",
+     "Geburten"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1892"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 326,
+    "cities": [
+     "Berlin",
+     "München",
+     "Todt"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1892"
+    ]
+   },
+   {
+    "page": 522,
+    "cities": [
+     "Breslau",
+     "Leipzig",
+     "Königl",
+     "Geburten"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1892"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "17,b",
+  "year": 1893,
+  "bsb": "bsb11465151",
+  "all": [
+   {
+    "page": 8,
+    "cities": [
+     "Aachen",
+     "Ant",
+     "Frankfurt",
+     "Büreau",
+     "Köln",
+     "Tabellen",
+     "Veröffentlichungen",
+     "Einschl",
+     "Falles",
+     "Flecktyphus",
+     "Desgl",
+     "Jälle",
+     "Influenza",
+     "Fälle",
+     "Gentekstarre",
+     "Wochenschluß",
+     "Petersburg",
+     "Erkrankungen",
+     "Fleck",
+     "Moskau",
+     "New",
+     "York"
+    ],
+    "brackets": [
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1892"
+    ]
+   }
+  ],
+  "monthly_age_tables": []
+ },
+ {
+  "vol": "18,a",
+  "year": 1894,
+  "bsb": "bsb11465154",
+  "all": [
+   {
+    "page": 171,
+    "cities": [
+     "Abfertigung",
+     "Berlin",
+     "Februar",
+     "Der",
+     "Reichskanzler",
+     "Graf",
+     "Posadowsky",
+     "Mecklenburg",
+     "Schwerin",
+     "Verordnung",
+     "Ord",
+     "Medizinalbezirke",
+     "Vom",
+     "Dezember",
+     "Reg",
+     "Friedrich",
+     "Franz",
+     "Wir",
+     "Berathung",
+     "Unseren",
+     "Ständen",
+     "Zur",
+     "Ordnung"
+    ],
+    "brackets": [
+     "1-5"
+    ],
+    "months_found": 6,
+    "years": [
+     "1890"
+    ]
+   },
+   {
+    "page": 214,
+    "cities": [
+     "Berlin",
+     "München",
+     "Gestorbenen",
+     "Todt"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80"
+    ],
+    "months_found": 11,
+    "years": [
+     "1893"
+    ]
+   },
+   {
+    "page": 332,
+    "cities": [
+     "Breslau",
+     "Leipzig",
+     "Büreau"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1893"
+    ]
+   },
+   {
+    "page": 432,
+    "cities": [
+     "Aachen",
+     "Elberfeld",
+     "Einw",
+     "Januar",
+     "Februar",
+     "Einwohner",
+     "März",
+     "April",
+     "Mai",
+     "Juni",
+     "Juli",
+     "August"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1893"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 214,
+    "cities": [
+     "Berlin",
+     "München",
+     "Gestorbenen",
+     "Todt"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80"
+    ],
+    "months_found": 11,
+    "years": [
+     "1893"
+    ]
+   },
+   {
+    "page": 332,
+    "cities": [
+     "Breslau",
+     "Leipzig",
+     "Büreau"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1893"
+    ]
+   },
+   {
+    "page": 432,
+    "cities": [
+     "Aachen",
+     "Elberfeld",
+     "Einw",
+     "Januar",
+     "Februar",
+     "Einwohner",
+     "März",
+     "April",
+     "Mai",
+     "Juni",
+     "Juli",
+     "August"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1893"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "19,a",
+  "year": 1895,
+  "bsb": "bsb11465156",
+  "all": [
+   {
+    "page": 222,
+    "cities": [
+     "Berlin",
+     "München",
+     "Einwohner",
+     "Januar",
+     "Februar",
+     "Mär"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1894"
+    ]
+   },
+   {
+    "page": 281,
+    "cities": [],
+    "brackets": [
+     "1-19",
+     "40-59"
+    ],
+    "months_found": 8,
+    "years": [
+     "1890",
+     "1891"
+    ]
+   },
+   {
+    "page": 338,
+    "cities": [
+     "Breslau",
+     "Frankfurt",
+     "Einw",
+     "Gestorbenen",
+     "Januar",
+     "Februar",
+     "Köln",
+     "Königl",
+     "Bezirksarzt",
+     "Medizinalrath",
+     "Merkel",
+     "Nürnberg"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1894"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 222,
+    "cities": [
+     "Berlin",
+     "München",
+     "Einwohner",
+     "Januar",
+     "Februar",
+     "Mär"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1894"
+    ]
+   },
+   {
+    "page": 338,
+    "cities": [
+     "Breslau",
+     "Frankfurt",
+     "Einw",
+     "Gestorbenen",
+     "Januar",
+     "Februar",
+     "Köln",
+     "Königl",
+     "Bezirksarzt",
+     "Medizinalrath",
+     "Merkel",
+     "Nürnberg"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1894"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "19,b",
+  "year": 1895,
+  "bsb": "bsb11465157",
+  "all": [
+   {
+    "page": 64,
+    "cities": [
+     "Aachen",
+     "Elberfeld",
+     "Gestorbenen",
+     "Einw",
+     "Januar",
+     "Februar",
+     "Einwohner",
+     "März",
+     "April",
+     "Mai",
+     "Juni"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1891",
+     "1894"
+    ]
+   },
+   {
+    "page": 285,
+    "cities": [],
+    "brackets": [
+     "0-1"
+    ],
+    "months_found": 4,
+    "years": []
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 64,
+    "cities": [
+     "Aachen",
+     "Elberfeld",
+     "Gestorbenen",
+     "Einw",
+     "Januar",
+     "Februar",
+     "Einwohner",
+     "März",
+     "April",
+     "Mai",
+     "Juni"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1891",
+     "1894"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "20,a",
+  "year": 1896,
+  "bsb": "bsb11787801",
+  "all": [
+   {
+    "page": 84,
+    "cities": [],
+    "brackets": [
+     "15-40",
+     "40-60"
+    ],
+    "months_found": 4,
+    "years": []
+   },
+   {
+    "page": 324,
+    "cities": [],
+    "brackets": [],
+    "months_found": 6,
+    "years": [
+     "1891",
+     "1892"
+    ]
+   },
+   {
+    "page": 325,
+    "cities": [],
+    "brackets": [],
+    "months_found": 6,
+    "years": []
+   },
+   {
+    "page": 382,
+    "cities": [
+     "Berlin",
+     "Leipzig",
+     "Königl",
+     "Bezirks"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1895"
+    ]
+   },
+   {
+    "page": 538,
+    "cities": [
+     "Breslau",
+     "Frankfurt",
+     "Todt",
+     "Elberfeld"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1895"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 382,
+    "cities": [
+     "Berlin",
+     "Leipzig",
+     "Königl",
+     "Bezirks"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1895"
+    ]
+   },
+   {
+    "page": 538,
+    "cities": [
+     "Breslau",
+     "Frankfurt",
+     "Todt",
+     "Elberfeld"
+    ],
+    "brackets": [
+     "0-1",
+     "1-5",
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1895"
+    ]
+   }
+  ]
+ },
+ {
+  "vol": "20,b",
+  "year": 1896,
+  "bsb": "bsb11787802",
+  "all": [
+   {
+    "page": 320,
+    "cities": [],
+    "brackets": [
+     "1-5",
+     "1-20",
+     "20-40",
+     "40-60",
+     "60+"
+    ],
+    "months_found": 4,
+    "years": []
+   },
+   {
+    "page": 351,
+    "cities": [
+     "Aachen",
+     "Köln",
+     "Departement",
+     "Wiener",
+     "Magistrats"
+    ],
+    "brackets": [
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1895"
+    ]
+   }
+  ],
+  "monthly_age_tables": [
+   {
+    "page": 351,
+    "cities": [
+     "Aachen",
+     "Köln",
+     "Departement",
+     "Wiener",
+     "Magistrats"
+    ],
+    "brackets": [
+     "5-10",
+     "10-15",
+     "15-20",
+     "20-30",
+     "30-40",
+     "40-60",
+     "60-80",
+     "80+"
+    ],
+    "months_found": 11,
+    "years": [
+     "1895"
+    ]
+   }
+  ]
+ }
+]

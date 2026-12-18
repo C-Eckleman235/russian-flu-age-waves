@@ -1,0 +1,9169 @@
+[
+ {
+  "canvas": 40,
+  "week": 52,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 68,
+  "week": 2,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 82,
+  "week": 3,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 96,
+  "week": 4,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 113,
+  "week": null,
+  "months": [
+   2,
+   7,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 127,
+  "week": null,
+  "months": [
+   2,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 128,
+  "week": 6,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 141,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 142,
+  "week": 7,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 155,
+  "week": null,
+  "months": [
+   1,
+   3,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 156,
+  "week": 8,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 173,
+  "week": null,
+  "months": [
+   3,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 174,
+  "week": 9,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 187,
+  "week": null,
+  "months": [
+   2,
+   3,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 188,
+  "week": 10,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 201,
+  "week": null,
+  "months": [
+   2,
+   3,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 202,
+  "week": 11,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 219,
+  "week": null,
+  "months": [
+   4,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 220,
+  "week": 12,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 233,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 234,
+  "week": 13,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 257,
+  "week": null,
+  "months": [
+   3,
+   4,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 258,
+  "week": 14,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 275,
+  "week": null,
+  "months": [
+   4,
+   5,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 276,
+  "week": 15,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 285,
+  "week": null,
+  "months": [
+   1,
+   2,
+   4
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 286,
+  "week": 16,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 295,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 296,
+  "week": 17,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 314,
+  "week": 18,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 331,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 349,
+  "week": null,
+  "months": [
+   1,
+   3,
+   4
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 363,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 391,
+  "week": null,
+  "months": [
+   3,
+   4,
+   6
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 409,
+  "week": null,
+  "months": [
+   3,
+   6,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 21,
+  "week": null,
+  "months": [
+   1,
+   7,
+   9
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 23,
+  "week": null,
+  "months": [
+   8,
+   11,
+   12
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 39,
+  "week": null,
+  "months": [
+   1,
+   4,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 41,
+  "week": null,
+  "months": [
+   8,
+   12
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 53,
+  "week": null,
+  "months": [
+   1,
+   6,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 55,
+  "week": null,
+  "months": [
+   1,
+   8,
+   12
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 67,
+  "week": null,
+  "months": [
+   1,
+   7,
+   9
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 69,
+  "week": null,
+  "months": [
+   1,
+   8,
+   12
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 81,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 83,
+  "week": null,
+  "months": [
+   1,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 95,
+  "week": null,
+  "months": [
+   2,
+   7,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 97,
+  "week": null,
+  "months": [
+   1,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 113,
+  "week": null,
+  "months": [
+   2,
+   7,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 115,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 127,
+  "week": null,
+  "months": [
+   2,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 129,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 143,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 155,
+  "week": null,
+  "months": [
+   1,
+   3,
+   5
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 157,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 173,
+  "week": null,
+  "months": [
+   3,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 175,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 187,
+  "week": null,
+  "months": [
+   2,
+   3,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 189,
+  "week": null,
+  "months": [
+   2,
+   3,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 201,
+  "week": null,
+  "months": [
+   2,
+   3,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 203,
+  "week": null,
+  "months": [
+   3,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 219,
+  "week": null,
+  "months": [
+   4,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 221,
+  "week": null,
+  "months": [
+   3,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 233,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 235,
+  "week": null,
+  "months": [
+   2,
+   3,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 257,
+  "week": null,
+  "months": [
+   3,
+   4,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 259,
+  "week": null,
+  "months": [
+   3,
+   4,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 275,
+  "week": null,
+  "months": [
+   4,
+   5,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 277,
+  "week": null,
+  "months": [
+   3,
+   4,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 285,
+  "week": null,
+  "months": [
+   1,
+   2,
+   4
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 287,
+  "week": null,
+  "months": [
+   3,
+   4,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 295,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 297,
+  "week": null,
+  "months": [
+   4,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 315,
+  "week": null,
+  "months": [
+   4,
+   5,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 331,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 333,
+  "week": null,
+  "months": [
+   4,
+   5,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 349,
+  "week": null,
+  "months": [
+   1,
+   3,
+   4
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 363,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 365,
+  "week": null,
+  "months": [
+   4,
+   5,
+   8
+  ],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 157,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "german"
+ },
+ {
+  "canvas": 181,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "german"
+ },
+ {
+  "canvas": 301,
+  "week": null,
+  "months": [
+   7,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "german"
+ },
+ {
+  "canvas": 313,
+  "week": null,
+  "months": [
+   7,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "german"
+ },
+ {
+  "canvas": 314,
+  "week": 45,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "german"
+ },
+ {
+  "canvas": 325,
+  "week": null,
+  "months": [
+   7,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "german"
+ },
+ {
+  "canvas": 326,
+  "week": 46,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "german"
+ },
+ {
+  "canvas": 338,
+  "week": 47,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "german"
+ },
+ {
+  "canvas": 354,
+  "week": 48,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "german"
+ },
+ {
+  "canvas": 366,
+  "week": 49,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "german"
+ },
+ {
+  "canvas": 400,
+  "week": 50,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "german"
+ },
+ {
+  "canvas": 412,
+  "week": 51,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "german"
+ },
+ {
+  "canvas": 5,
+  "week": null,
+  "months": [
+   3,
+   4,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 105,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 157,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 181,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 285,
+  "week": null,
+  "months": [
+   1,
+   6,
+   7
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 301,
+  "week": null,
+  "months": [
+   7,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 313,
+  "week": null,
+  "months": [
+   7,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 327,
+  "week": null,
+  "months": [
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 339,
+  "week": null,
+  "months": [
+   8,
+   9,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 355,
+  "week": null,
+  "months": [
+   8,
+   11
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 367,
+  "week": null,
+  "months": [
+   8,
+   11,
+   12
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 401,
+  "week": null,
+  "months": [
+   8,
+   10,
+   12
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 413,
+  "week": null,
+  "months": [
+   8,
+   12
+  ],
+  "year": 1889,
+  "id": "bsb11465142",
+  "vol": "13,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 20,
+  "week": 52,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 52,
+  "week": 2,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 68,
+  "week": 3,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 84,
+  "week": 4,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 114,
+  "week": 6,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 126,
+  "week": 7,
+  "months": [
+   2,
+   5,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 138,
+  "week": 8,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 156,
+  "week": 9,
+  "months": [
+   2,
+   3,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 172,
+  "week": 10,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 184,
+  "week": 11,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 200,
+  "week": 12,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 220,
+  "week": 13,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 232,
+  "week": 14,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 244,
+  "week": 15,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 260,
+  "week": 16,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 272,
+  "week": 17,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 292,
+  "week": 18,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 327,
+  "week": null,
+  "months": [
+   4,
+   5,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 343,
+  "week": null,
+  "months": [
+   4,
+   5,
+   6
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 363,
+  "week": null,
+  "months": [
+   3,
+   5,
+   6
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "german"
+ },
+ {
+  "canvas": 19,
+  "week": null,
+  "months": [
+   1,
+   7,
+   8
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 21,
+  "week": null,
+  "months": [
+   8,
+   10,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 31,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 33,
+  "week": null,
+  "months": [
+   1,
+   8,
+   10
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 53,
+  "week": null,
+  "months": [
+   1,
+   8,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 54,
+  "week": null,
+  "months": [
+   8,
+   11,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 67,
+  "week": null,
+  "months": [
+   1,
+   7,
+   9
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 69,
+  "week": null,
+  "months": [
+   1,
+   8,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 83,
+  "week": null,
+  "months": [
+   2,
+   7,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 85,
+  "week": null,
+  "months": [
+   1,
+   8,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 97,
+  "week": null,
+  "months": [
+   2,
+   7,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 99,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 113,
+  "week": null,
+  "months": [
+   2,
+   7,
+   10
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 115,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 125,
+  "week": null,
+  "months": [
+   1,
+   2,
+   6
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 127,
+  "week": null,
+  "months": [
+   2,
+   8,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 137,
+  "week": null,
+  "months": [
+   1,
+   3,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 139,
+  "week": null,
+  "months": [
+   2,
+   8,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 155,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 157,
+  "week": null,
+  "months": [
+   2,
+   3,
+   8
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 171,
+  "week": null,
+  "months": [
+   1,
+   3,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 173,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 185,
+  "week": null,
+  "months": [
+   1,
+   3,
+   8
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 199,
+  "week": null,
+  "months": [
+   2,
+   4,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 201,
+  "week": null,
+  "months": [
+   1,
+   3,
+   8
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 219,
+  "week": null,
+  "months": [
+   1,
+   4,
+   6
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 221,
+  "week": null,
+  "months": [
+   2,
+   3,
+   8
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 231,
+  "week": null,
+  "months": [
+   2,
+   4,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 233,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 243,
+  "week": null,
+  "months": [
+   3,
+   4,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 245,
+  "week": null,
+  "months": [
+   3,
+   4,
+   8
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 261,
+  "week": null,
+  "months": [
+   3,
+   4,
+   8
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 271,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 273,
+  "week": null,
+  "months": [
+   3,
+   4,
+   8
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 291,
+  "week": null,
+  "months": [
+   1,
+   4,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 293,
+  "week": null,
+  "months": [
+   4,
+   5,
+   8
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 307,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 309,
+  "week": null,
+  "months": [
+   4,
+   5,
+   8
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 327,
+  "week": null,
+  "months": [
+   4,
+   5,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 329,
+  "week": null,
+  "months": [
+   4,
+   5,
+   8
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 343,
+  "week": null,
+  "months": [
+   4,
+   5,
+   6
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 363,
+  "week": null,
+  "months": [
+   3,
+   5,
+   6
+  ],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 69,
+  "week": null,
+  "months": [
+   3,
+   4,
+   6
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 85,
+  "week": null,
+  "months": [
+   3,
+   6,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 157,
+  "week": null,
+  "months": [
+   3,
+   6,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 277,
+  "week": null,
+  "months": [
+   7,
+   9,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 297,
+  "week": null,
+  "months": [
+   7,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 313,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 314,
+  "week": 45,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 326,
+  "week": 46,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 337,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 338,
+  "week": 47,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 368,
+  "week": 48,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 408,
+  "week": 50,
+  "months": [
+   5,
+   7,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 423,
+  "week": null,
+  "months": [
+   7,
+   11,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 424,
+  "week": 51,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "german"
+ },
+ {
+  "canvas": 69,
+  "week": null,
+  "months": [
+   3,
+   4,
+   6
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 85,
+  "week": null,
+  "months": [
+   3,
+   6,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 157,
+  "week": null,
+  "months": [
+   3,
+   6,
+   7
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 277,
+  "week": null,
+  "months": [
+   7,
+   9,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 297,
+  "week": null,
+  "months": [
+   7,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 299,
+  "week": null,
+  "months": [
+   8,
+   10,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 313,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 315,
+  "week": null,
+  "months": [
+   8,
+   10,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 327,
+  "week": null,
+  "months": [
+   8,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 337,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 339,
+  "week": null,
+  "months": [
+   8,
+   10,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 367,
+  "week": null,
+  "months": [
+   7,
+   10,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 369,
+  "week": null,
+  "months": [
+   8,
+   10,
+   11
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 389,
+  "week": null,
+  "months": [
+   8,
+   11,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 409,
+  "week": null,
+  "months": [
+   8,
+   11,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 425,
+  "week": null,
+  "months": [
+   8,
+   12
+  ],
+  "year": 1890,
+  "id": "bsb11465145",
+  "vol": "14,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 21,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 22,
+  "week": 52,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 41,
+  "week": null,
+  "months": [
+   1,
+   5,
+   6
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 57,
+  "week": null,
+  "months": [
+   1,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 58,
+  "week": 1,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 73,
+  "week": null,
+  "months": [
+   1,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 74,
+  "week": 2,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 89,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 90,
+  "week": 3,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 109,
+  "week": null,
+  "months": [
+   2,
+   7,
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 110,
+  "week": 4,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 125,
+  "week": null,
+  "months": [
+   2,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 126,
+  "week": 5,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 141,
+  "week": null,
+  "months": [
+   2,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 142,
+  "week": 6,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 155,
+  "week": null,
+  "months": [
+   2,
+   3,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 156,
+  "week": 7,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 171,
+  "week": null,
+  "months": [
+   1,
+   3,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 172,
+  "week": 8,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 191,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 192,
+  "week": 9,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 208,
+  "week": 10,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 219,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 220,
+  "week": 11,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 229,
+  "week": null,
+  "months": [
+   2,
+   4,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 230,
+  "week": 12,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 245,
+  "week": null,
+  "months": [
+   4,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 246,
+  "week": 13,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 259,
+  "week": null,
+  "months": [
+   3,
+   4,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 260,
+  "week": 14,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 273,
+  "week": null,
+  "months": [
+   4,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 274,
+  "week": 15,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 294,
+  "week": 16,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 312,
+  "week": 17,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 21,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 23,
+  "week": null,
+  "months": [
+   8,
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 41,
+  "week": null,
+  "months": [
+   1,
+   5,
+   6
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 43,
+  "week": null,
+  "months": [
+   1,
+   8,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 57,
+  "week": null,
+  "months": [
+   1,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 59,
+  "week": null,
+  "months": [
+   1,
+   8,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 73,
+  "week": null,
+  "months": [
+   1,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 75,
+  "week": null,
+  "months": [
+   1,
+   8,
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 89,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 91,
+  "week": null,
+  "months": [
+   1,
+   8,
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 111,
+  "week": null,
+  "months": [
+   1,
+   8,
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 125,
+  "week": null,
+  "months": [
+   2,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 127,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 143,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 155,
+  "week": null,
+  "months": [
+   2,
+   3,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 157,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 171,
+  "week": null,
+  "months": [
+   1,
+   3,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 173,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 191,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 193,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 207,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 209,
+  "week": null,
+  "months": [
+   2,
+   3,
+   8
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 219,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 221,
+  "week": null,
+  "months": [
+   2,
+   3,
+   8
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 229,
+  "week": null,
+  "months": [
+   2,
+   4,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 231,
+  "week": null,
+  "months": [
+   2,
+   3,
+   8
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 245,
+  "week": null,
+  "months": [
+   4,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 247,
+  "week": null,
+  "months": [
+   3,
+   4,
+   8
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 259,
+  "week": null,
+  "months": [
+   3,
+   4,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 261,
+  "week": null,
+  "months": [
+   3,
+   4,
+   8
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 273,
+  "week": null,
+  "months": [
+   4,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 275,
+  "week": null,
+  "months": [
+   4,
+   8
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 293,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 295,
+  "week": null,
+  "months": [
+   3,
+   4,
+   8
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 313,
+  "week": null,
+  "months": [
+   4,
+   5,
+   8
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 329,
+  "week": null,
+  "months": [
+   4,
+   5,
+   8
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 349,
+  "week": null,
+  "months": [
+   4,
+   5,
+   6
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 379,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 393,
+  "week": null,
+  "months": [
+   3,
+   5,
+   6
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 405,
+  "week": null,
+  "months": [
+   1,
+   2,
+   4
+  ],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 129,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "german"
+ },
+ {
+  "canvas": 317,
+  "week": null,
+  "months": [
+   7,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "german"
+ },
+ {
+  "canvas": 318,
+  "week": 44,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "german"
+ },
+ {
+  "canvas": 334,
+  "week": 45,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "german"
+ },
+ {
+  "canvas": 349,
+  "week": null,
+  "months": [
+   7,
+   10,
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "german"
+ },
+ {
+  "canvas": 350,
+  "week": 46,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "german"
+ },
+ {
+  "canvas": 369,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "german"
+ },
+ {
+  "canvas": 370,
+  "week": 47,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "german"
+ },
+ {
+  "canvas": 401,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "german"
+ },
+ {
+  "canvas": 402,
+  "week": 49,
+  "months": [
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "german"
+ },
+ {
+  "canvas": 417,
+  "week": null,
+  "months": [
+   1,
+   6,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "german"
+ },
+ {
+  "canvas": 418,
+  "week": 50,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "german"
+ },
+ {
+  "canvas": 129,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 249,
+  "week": null,
+  "months": [
+   3,
+   6,
+   7
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 265,
+  "week": null,
+  "months": [
+   4,
+   7,
+   9
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 317,
+  "week": null,
+  "months": [
+   7,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 319,
+  "week": null,
+  "months": [
+   8,
+   10,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 335,
+  "week": null,
+  "months": [
+   8,
+   10,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 349,
+  "week": null,
+  "months": [
+   7,
+   10,
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 351,
+  "week": null,
+  "months": [
+   8,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 369,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 371,
+  "week": null,
+  "months": [
+   8,
+   10,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 372,
+  "week": null,
+  "months": [
+   10,
+   11,
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 387,
+  "week": null,
+  "months": [
+   8,
+   11,
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 401,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 403,
+  "week": null,
+  "months": [
+   8,
+   11,
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 419,
+  "week": null,
+  "months": [
+   8,
+   11,
+   12
+  ],
+  "year": 1891,
+  "id": "bsb11465147",
+  "vol": "15,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 31,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 32,
+  "week": 51,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 51,
+  "week": null,
+  "months": [
+   1,
+   7,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 67,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 68,
+  "week": 1,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 83,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 84,
+  "week": 2,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 99,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 100,
+  "week": 3,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 119,
+  "week": null,
+  "months": [
+   1,
+   2,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 120,
+  "week": 4,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 135,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 151,
+  "week": null,
+  "months": [
+   1,
+   2,
+   6
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 152,
+  "week": 6,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 167,
+  "week": null,
+  "months": [
+   1,
+   3,
+   7
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 168,
+  "week": 7,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 183,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 184,
+  "week": 8,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 203,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 204,
+  "week": 9,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 219,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 220,
+  "week": 10,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 235,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 236,
+  "week": 11,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 249,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 250,
+  "week": 12,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 269,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 270,
+  "week": 13,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 285,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 286,
+  "week": 14,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 302,
+  "week": 15,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 317,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 318,
+  "week": 16,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 334,
+  "week": 17,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 369,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 449,
+  "week": null,
+  "months": [
+   2,
+   5,
+   6
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 31,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 33,
+  "week": null,
+  "months": [
+   8,
+   11,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 51,
+  "week": null,
+  "months": [
+   1,
+   7,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 53,
+  "week": null,
+  "months": [
+   1,
+   8,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 67,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 69,
+  "week": null,
+  "months": [
+   1,
+   8,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 79,
+  "week": null,
+  "months": [
+   1,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 83,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 85,
+  "week": null,
+  "months": [
+   1,
+   8,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 99,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 101,
+  "week": null,
+  "months": [
+   1,
+   8,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 119,
+  "week": null,
+  "months": [
+   1,
+   2,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 121,
+  "week": null,
+  "months": [
+   1,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 135,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 137,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 151,
+  "week": null,
+  "months": [
+   1,
+   2,
+   6
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 153,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 167,
+  "week": null,
+  "months": [
+   1,
+   3,
+   7
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 169,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 183,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 185,
+  "week": null,
+  "months": [
+   1,
+   2,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 203,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 205,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 219,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 221,
+  "week": null,
+  "months": [
+   2,
+   3,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 235,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 237,
+  "week": null,
+  "months": [
+   2,
+   3,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 249,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 251,
+  "week": null,
+  "months": [
+   3,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 262,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 269,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 271,
+  "week": null,
+  "months": [
+   3,
+   4,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 285,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 287,
+  "week": null,
+  "months": [
+   3,
+   4,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 301,
+  "week": null,
+  "months": [
+   3,
+   4,
+   7
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 303,
+  "week": null,
+  "months": [
+   3,
+   4,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 304,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 317,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 319,
+  "week": null,
+  "months": [
+   4,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 333,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 335,
+  "week": null,
+  "months": [
+   4,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 353,
+  "week": null,
+  "months": [
+   4,
+   5,
+   7
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 355,
+  "week": null,
+  "months": [
+   4,
+   5,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 369,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 371,
+  "week": null,
+  "months": [
+   4,
+   5,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 385,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 387,
+  "week": null,
+  "months": [
+   4,
+   5,
+   8
+  ],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 5,
+  "week": null,
+  "months": [
+   6,
+   7,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 45,
+  "week": null,
+  "months": [
+   7,
+   8,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 61,
+  "week": null,
+  "months": [
+   7,
+   8,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 81,
+  "week": null,
+  "months": [
+   7,
+   8,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 101,
+  "week": null,
+  "months": [
+   7,
+   8,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 181,
+  "week": null,
+  "months": [
+   1,
+   4,
+   7
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 445,
+  "week": null,
+  "months": [
+   4,
+   7,
+   10
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 469,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 501,
+  "week": null,
+  "months": [
+   7,
+   11,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 502,
+  "week": 45,
+  "months": [
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 518,
+  "week": 46,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 534,
+  "week": 47,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 566,
+  "week": 49,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 577,
+  "week": null,
+  "months": [
+   7,
+   11,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 578,
+  "week": 50,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "german"
+ },
+ {
+  "canvas": 5,
+  "week": null,
+  "months": [
+   6,
+   7,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 45,
+  "week": null,
+  "months": [
+   7,
+   8,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 61,
+  "week": null,
+  "months": [
+   7,
+   8,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 81,
+  "week": null,
+  "months": [
+   7,
+   8,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 101,
+  "week": null,
+  "months": [
+   7,
+   8,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 181,
+  "week": null,
+  "months": [
+   1,
+   4,
+   7
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 445,
+  "week": null,
+  "months": [
+   4,
+   7,
+   10
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 469,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 471,
+  "week": null,
+  "months": [
+   8,
+   10,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 501,
+  "week": null,
+  "months": [
+   7,
+   11,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 503,
+  "week": null,
+  "months": [
+   8,
+   10,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 517,
+  "week": null,
+  "months": [
+   7,
+   11,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 519,
+  "week": null,
+  "months": [
+   8,
+   10,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 533,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 535,
+  "week": null,
+  "months": [
+   8,
+   10,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 553,
+  "week": null,
+  "months": [
+   7,
+   9,
+   11
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 555,
+  "week": null,
+  "months": [
+   8,
+   11,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 567,
+  "week": null,
+  "months": [
+   8,
+   11,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 577,
+  "week": null,
+  "months": [
+   7,
+   11,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 579,
+  "week": null,
+  "months": [
+   8,
+   11,
+   12
+  ],
+  "year": 1892,
+  "id": "bsb11465149",
+  "vol": "16,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 28,
+  "week": 51,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 44,
+  "week": 52,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 59,
+  "week": null,
+  "months": [
+   1,
+   7,
+   8
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 60,
+  "week": 1,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 71,
+  "week": null,
+  "months": [
+   1,
+   7,
+   10
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 72,
+  "week": 2,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 87,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 88,
+  "week": 3,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 103,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 104,
+  "week": 4,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 119,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 135,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 136,
+  "week": 6,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 151,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 152,
+  "week": 7,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 187,
+  "week": null,
+  "months": [
+   1,
+   3,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 188,
+  "week": 9,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 203,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 204,
+  "week": 10,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 220,
+  "week": 11,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 235,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 236,
+  "week": 12,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 256,
+  "week": 13,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 271,
+  "week": null,
+  "months": [
+   3,
+   4,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 272,
+  "week": 14,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 287,
+  "week": null,
+  "months": [
+   3,
+   4,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 288,
+  "week": 15,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 304,
+  "week": 16,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 323,
+  "week": null,
+  "months": [
+   4,
+   5,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 324,
+  "week": 17,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 340,
+  "week": 18,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 355,
+  "week": null,
+  "months": [
+   1,
+   4,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 375,
+  "week": null,
+  "months": [
+   4,
+   5,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 395,
+  "week": null,
+  "months": [
+   1,
+   4,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 419,
+  "week": null,
+  "months": [
+   1,
+   2,
+   6
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 435,
+  "week": null,
+  "months": [
+   4,
+   5,
+   6
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 487,
+  "week": null,
+  "months": [
+   6,
+   7,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "german"
+ },
+ {
+  "canvas": 27,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 29,
+  "week": null,
+  "months": [
+   8,
+   11,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 43,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 45,
+  "week": null,
+  "months": [
+   8,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 59,
+  "week": null,
+  "months": [
+   1,
+   7,
+   8
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 61,
+  "week": null,
+  "months": [
+   1,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 71,
+  "week": null,
+  "months": [
+   1,
+   7,
+   10
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 73,
+  "week": null,
+  "months": [
+   1,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 87,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 89,
+  "week": null,
+  "months": [
+   1,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 103,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 105,
+  "week": null,
+  "months": [
+   1
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 119,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 121,
+  "week": null,
+  "months": [
+   1,
+   2
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 135,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 137,
+  "week": null,
+  "months": [
+   1,
+   2
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 151,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 153,
+  "week": null,
+  "months": [
+   2
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 167,
+  "week": null,
+  "months": [
+   1,
+   3,
+   6
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 169,
+  "week": null,
+  "months": [
+   1,
+   2
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 187,
+  "week": null,
+  "months": [
+   1,
+   3,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 189,
+  "week": null,
+  "months": [
+   2,
+   3
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 203,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 205,
+  "week": null,
+  "months": [
+   2,
+   3
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 219,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 221,
+  "week": null,
+  "months": [
+   2,
+   3
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 235,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 237,
+  "week": null,
+  "months": [
+   3
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 255,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 257,
+  "week": null,
+  "months": [
+   3,
+   4
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 271,
+  "week": null,
+  "months": [
+   3,
+   4,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 273,
+  "week": null,
+  "months": [
+   3,
+   4
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 287,
+  "week": null,
+  "months": [
+   3,
+   4,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 289,
+  "week": null,
+  "months": [
+   3,
+   4
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 305,
+  "week": null,
+  "months": [
+   4
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 325,
+  "week": null,
+  "months": [
+   4
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 339,
+  "week": null,
+  "months": [
+   4,
+   5,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 341,
+  "week": null,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 357,
+  "week": null,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 377,
+  "week": null,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 397,
+  "week": null,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1893,
+  "id": "bsb11465150",
+  "vol": "17,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 101,
+  "week": null,
+  "months": [
+   7,
+   8,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 125,
+  "week": null,
+  "months": [
+   7,
+   8,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 201,
+  "week": null,
+  "months": [
+   4,
+   7,
+   9
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 225,
+  "week": null,
+  "months": [
+   7,
+   9,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 249,
+  "week": null,
+  "months": [
+   1,
+   4,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 297,
+  "week": null,
+  "months": [
+   4,
+   5,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 393,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 414,
+  "week": 45,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 429,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 430,
+  "week": 46,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 446,
+  "week": 47,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 465,
+  "week": null,
+  "months": [
+   7,
+   11,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 481,
+  "week": null,
+  "months": [
+   7,
+   10,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 482,
+  "week": 49,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 497,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 498,
+  "week": 50,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "german"
+ },
+ {
+  "canvas": 57,
+  "week": null,
+  "months": [
+   2,
+   4,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 77,
+  "week": null,
+  "months": [
+   7,
+   8,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 201,
+  "week": null,
+  "months": [
+   4,
+   7,
+   9
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 225,
+  "week": null,
+  "months": [
+   7,
+   9,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 249,
+  "week": null,
+  "months": [
+   1,
+   4,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 297,
+  "week": null,
+  "months": [
+   4,
+   5,
+   7
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 393,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 395,
+  "week": null,
+  "months": [
+   10,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 415,
+  "week": null,
+  "months": [
+   10,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 431,
+  "week": null,
+  "months": [
+   10,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 447,
+  "week": null,
+  "months": [
+   10,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 465,
+  "week": null,
+  "months": [
+   7,
+   11,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 467,
+  "week": null,
+  "months": [
+   11,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 481,
+  "week": null,
+  "months": [
+   7,
+   10,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 483,
+  "week": null,
+  "months": [
+   11,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 497,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 499,
+  "week": null,
+  "months": [
+   11,
+   12
+  ],
+  "year": 1893,
+  "id": "bsb11465151",
+  "vol": "17,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 25,
+  "week": null,
+  "months": [
+   1,
+   7,
+   8
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 42,
+  "week": 51,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 45,
+  "week": null,
+  "months": [
+   1,
+   7,
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 58,
+  "week": 52,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 61,
+  "week": null,
+  "months": [
+   1,
+   5,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 73,
+  "week": null,
+  "months": [
+   1,
+   7,
+   10
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 86,
+  "week": 2,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 89,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 102,
+  "week": 3,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 105,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 118,
+  "week": 4,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 121,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 137,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 150,
+  "week": 6,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 153,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 166,
+  "week": 7,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 169,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 186,
+  "week": 8,
+  "months": [
+   2,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 189,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 202,
+  "week": 9,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 205,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 218,
+  "week": 10,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 221,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 234,
+  "week": 11,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 237,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 250,
+  "week": 12,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 253,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 266,
+  "week": 13,
+  "months": [
+   3,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 282,
+  "week": 14,
+  "months": [
+   4,
+   5,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 285,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 298,
+  "week": 15,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 318,
+  "week": 16,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 321,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 334,
+  "week": 17,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 350,
+  "week": 18,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 353,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 369,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 401,
+  "week": null,
+  "months": [
+   1,
+   4,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ },
+ {
+  "canvas": 25,
+  "week": null,
+  "months": [
+   1,
+   7,
+   8
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 43,
+  "week": null,
+  "months": [
+   11,
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 45,
+  "week": null,
+  "months": [
+   1,
+   7,
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 59,
+  "week": null,
+  "months": [
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 61,
+  "week": null,
+  "months": [
+   1,
+   5,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 71,
+  "week": null,
+  "months": [
+   1,
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 73,
+  "week": null,
+  "months": [
+   1,
+   7,
+   10
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 87,
+  "week": null,
+  "months": [
+   1,
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 89,
+  "week": null,
+  "months": [
+   1,
+   7,
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 103,
+  "week": null,
+  "months": [
+   1,
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 105,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 119,
+  "week": null,
+  "months": [
+   1
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 121,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 135,
+  "week": null,
+  "months": [
+   1,
+   2
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 137,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 151,
+  "week": null,
+  "months": [
+   1,
+   2
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 153,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 167,
+  "week": null,
+  "months": [
+   1,
+   2
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 169,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 187,
+  "week": null,
+  "months": [
+   2
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 189,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 203,
+  "week": null,
+  "months": [
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 205,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 219,
+  "week": null,
+  "months": [
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 221,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 235,
+  "week": null,
+  "months": [
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 237,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 251,
+  "week": null,
+  "months": [
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 253,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 267,
+  "week": null,
+  "months": [
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 283,
+  "week": null,
+  "months": [
+   3,
+   4
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 285,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 299,
+  "week": null,
+  "months": [
+   3,
+   4
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 301,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 319,
+  "week": null,
+  "months": [
+   3,
+   4
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 321,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 335,
+  "week": null,
+  "months": [
+   3,
+   4
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 337,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 351,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 367,
+  "week": null,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 383,
+  "week": null,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 401,
+  "week": null,
+  "months": [
+   1,
+   4,
+   5
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 415,
+  "week": null,
+  "months": [
+   4,
+   5,
+   6
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 435,
+  "week": null,
+  "months": [
+   4,
+   5,
+   6
+  ],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 5,
+  "week": null,
+  "months": [
+   4,
+   5,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "german"
+ },
+ {
+  "canvas": 41,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "german"
+ },
+ {
+  "canvas": 206,
+  "week": 34,
+  "months": [
+   5,
+   8,
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "german"
+ },
+ {
+  "canvas": 233,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "german"
+ },
+ {
+  "canvas": 350,
+  "week": 41,
+  "months": [
+   5,
+   10,
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "german"
+ },
+ {
+  "canvas": 405,
+  "week": null,
+  "months": [
+   7,
+   9,
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "german"
+ },
+ {
+  "canvas": 418,
+  "week": 45,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "german"
+ },
+ {
+  "canvas": 421,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "german"
+ },
+ {
+  "canvas": 434,
+  "week": 46,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "german"
+ },
+ {
+  "canvas": 437,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "german"
+ },
+ {
+  "canvas": 454,
+  "week": 47,
+  "months": [
+   5,
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "german"
+ },
+ {
+  "canvas": 490,
+  "week": 49,
+  "months": [
+   5,
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "german"
+ },
+ {
+  "canvas": 493,
+  "week": null,
+  "months": [
+   1,
+   4,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "german"
+ },
+ {
+  "canvas": 25,
+  "week": null,
+  "months": [
+   3,
+   5,
+   6
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 41,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 145,
+  "week": null,
+  "months": [
+   2,
+   7,
+   8
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 209,
+  "week": null,
+  "months": [
+   4,
+   7,
+   8
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 233,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 403,
+  "week": null,
+  "months": [
+   10,
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 405,
+  "week": null,
+  "months": [
+   7,
+   9,
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 419,
+  "week": null,
+  "months": [
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 421,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 435,
+  "week": null,
+  "months": [
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 437,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 455,
+  "week": null,
+  "months": [
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 457,
+  "week": null,
+  "months": [
+   7,
+   11,
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 471,
+  "week": null,
+  "months": [
+   11,
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 473,
+  "week": null,
+  "months": [
+   7,
+   9,
+   11
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 491,
+  "week": null,
+  "months": [
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 493,
+  "week": null,
+  "months": [
+   1,
+   4,
+   7
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 503,
+  "week": null,
+  "months": [
+   12
+  ],
+  "year": 1894,
+  "id": "bsb11465155",
+  "vol": "18,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 25,
+  "week": null,
+  "months": [
+   1,
+   3,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "german"
+ },
+ {
+  "canvas": 41,
+  "week": null,
+  "months": [
+   1,
+   4,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "german"
+ },
+ {
+  "canvas": 73,
+  "week": null,
+  "months": [
+   1,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "german"
+ },
+ {
+  "canvas": 86,
+  "week": 2,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "german"
+ },
+ {
+  "canvas": 102,
+  "week": 3,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "german"
+ },
+ {
+  "canvas": 327,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "german"
+ },
+ {
+  "canvas": 343,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "german"
+ },
+ {
+  "canvas": 375,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "german"
+ },
+ {
+  "canvas": 391,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "german"
+ },
+ {
+  "canvas": 403,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "german"
+ },
+ {
+  "canvas": 25,
+  "week": null,
+  "months": [
+   1,
+   3,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 39,
+  "week": null,
+  "months": [
+   12
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 41,
+  "week": null,
+  "months": [
+   1,
+   4,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 55,
+  "week": null,
+  "months": [
+   12
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 57,
+  "week": null,
+  "months": [
+   1,
+   7,
+   12
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 71,
+  "week": null,
+  "months": [
+   12
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 73,
+  "week": null,
+  "months": [
+   1,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 87,
+  "week": null,
+  "months": [
+   1,
+   12
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 89,
+  "week": null,
+  "months": [
+   1,
+   7,
+   8
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 103,
+  "week": null,
+  "months": [
+   1
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 105,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 123,
+  "week": null,
+  "months": [
+   1,
+   12
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 125,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 139,
+  "week": null,
+  "months": [
+   1,
+   2,
+   12
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 141,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 155,
+  "week": null,
+  "months": [
+   1,
+   2,
+   12
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 157,
+  "week": null,
+  "months": [
+   1,
+   2,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 171,
+  "week": null,
+  "months": [
+   1,
+   2
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 187,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 188,
+  "week": null,
+  "months": [
+   1,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 205,
+  "week": null,
+  "months": [
+   1,
+   2
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 207,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 225,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 241,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 243,
+  "week": null,
+  "months": [
+   2,
+   3,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 257,
+  "week": null,
+  "months": [
+   2,
+   3
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 259,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 275,
+  "week": null,
+  "months": [
+   1,
+   5,
+   8
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 277,
+  "week": null,
+  "months": [
+   2,
+   3
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 279,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 293,
+  "week": null,
+  "months": [
+   2,
+   3
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 295,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 296,
+  "week": null,
+  "months": [
+   3,
+   4,
+   9
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 309,
+  "week": null,
+  "months": [
+   2,
+   3,
+   4
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 311,
+  "week": null,
+  "months": [
+   1,
+   2,
+   3
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 325,
+  "week": null,
+  "months": [
+   3,
+   4
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 327,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 341,
+  "week": null,
+  "months": [
+   3,
+   4
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 355,
+  "week": null,
+  "months": [
+   2,
+   3,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 357,
+  "week": null,
+  "months": [
+   4
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 359,
+  "week": null,
+  "months": [
+   1,
+   3,
+   4
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 373,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 375,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 389,
+  "week": null,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 391,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 401,
+  "week": null,
+  "months": [
+   4,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 469,
+  "week": null,
+  "months": [
+   3,
+   5,
+   6
+  ],
+  "year": 1895,
+  "id": "bsb11465156",
+  "vol": "19,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 17,
+  "week": null,
+  "months": [
+   1,
+   3,
+   4
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 19,
+  "week": null,
+  "months": [
+   3,
+   6
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 21,
+  "week": null,
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 35,
+  "week": null,
+  "months": [
+   4,
+   6
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 37,
+  "week": null,
+  "months": [
+   1,
+   3,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 51,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 53,
+  "week": null,
+  "months": [
+   4,
+   5,
+   6
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 67,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 83,
+  "week": null,
+  "months": [
+   4,
+   6,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 125,
+  "week": null,
+  "months": [
+   1,
+   2,
+   4
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 129,
+  "week": null,
+  "months": [
+   2,
+   6,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 221,
+  "week": null,
+  "months": [
+   3,
+   6,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 237,
+  "week": null,
+  "months": [
+   4,
+   7,
+   8
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 289,
+  "week": null,
+  "months": [
+   2,
+   3,
+   5
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 293,
+  "week": null,
+  "months": [
+   3,
+   6,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 361,
+  "week": null,
+  "months": [
+   3,
+   5,
+   7
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 379,
+  "week": null,
+  "months": [
+   10,
+   11
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 411,
+  "week": null,
+  "months": [
+   11
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 427,
+  "week": null,
+  "months": [
+   11
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 429,
+  "week": null,
+  "months": [
+   2,
+   7,
+   8
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 449,
+  "week": null,
+  "months": [
+   4,
+   5,
+   8
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 451,
+  "week": null,
+  "months": [
+   11
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 453,
+  "week": null,
+  "months": [
+   7,
+   10,
+   11
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 471,
+  "week": null,
+  "months": [
+   11
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 473,
+  "week": null,
+  "months": [
+   7,
+   12
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 491,
+  "week": null,
+  "months": [
+   12
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 503,
+  "week": null,
+  "months": [
+   12
+  ],
+  "year": 1895,
+  "id": "bsb11465157",
+  "vol": "19,b",
+  "series": "foreign"
+ },
+ {
+  "canvas": 17,
+  "week": null,
+  "months": [],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "german"
+ },
+ {
+  "canvas": 17,
+  "week": null,
+  "months": [],
+  "year": 1889,
+  "id": "bsb11465141",
+  "vol": "13,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 16,
+  "week": null,
+  "months": [],
+  "year": 1890,
+  "id": "bsb11465144",
+  "vol": "14,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 18,
+  "week": null,
+  "months": [],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "german"
+ },
+ {
+  "canvas": 18,
+  "week": null,
+  "months": [],
+  "year": 1891,
+  "id": "bsb11465146",
+  "vol": "15,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 26,
+  "week": null,
+  "months": [],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "german"
+ },
+ {
+  "canvas": 26,
+  "week": null,
+  "months": [],
+  "year": 1892,
+  "id": "bsb11465148",
+  "vol": "16,a",
+  "series": "foreign"
+ },
+ {
+  "canvas": 21,
+  "week": null,
+  "months": [],
+  "year": 1894,
+  "id": "bsb11465154",
+  "vol": "18,a",
+  "series": "german"
+ }
+]
