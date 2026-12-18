@@ -302,3 +302,44 @@ What they *do* establish is that Denmark's Dec 1891 – Feb 1892 episode was
 elderly-concentrated (cluster F, all counties). That anticipates H1 and H3 for
 that one wave, and is disclosed in [prereg/deviations.md](prereg/deviations.md)
 entry D1 rather than quietly absorbed.
+
+### The Netherlands and Finland: the Dutch answer was already in hand
+
+Scripted access to both national routes is blocked, and in neither case by
+something worth defeating:
+
+- **OpenArchieven (NL)** requires an email address on every request
+  (`{"error_code":22,"error_description":"Missing required email"}`). That is
+  a decision for Connor, not something to supply on his behalf — and even
+  granted, it means reconstructing aggregate counts from millions of
+  individual certificates with per-archive completeness unknown.
+- **HisKi (FI)** sits behind a Cloudflare bot challenge. Not bypassed.
+- **Delpher** and **Doria** both return 403 to automated fetches. Delpher is
+  readable in a browser; a first search for a Dutch monthly-by-age series
+  returned nothing.
+- **Statistics Denmark** StatBank's historical table `HISB3` begins **1901**,
+  so it cannot supply our denominators.
+
+**But the German KGA foreign table already covers Amsterdam weekly**, and 24
+other cities besides. Counting distinct city cells across the OCR'd foreign
+pages, with the number of pages each appears on:
+
+| | |
+|---|---|
+| 200+ pages | London, Paris, Copenhagen |
+| 170–200 | Trieste, Lemberg, Stockholm, Prague, Brünn, **St Petersburg**, Vienna, Krakow, Christiania, Brussels, Lyon, Odessa, **Amsterdam**, Budapest, Warsaw, Dublin, Rome |
+| 50–170 | Liverpool, Edinburgh, Venice, Graz, Glasgow, Manchester, Moscow, New York |
+
+Thirteen countries, weekly, in a source we have already OCR'd. **St Petersburg
+is in there**, which Tier C listed as a hard problem.
+
+**The catch stands:** these give total deaths, deaths **under 1 year**, and
+causes — not the full age schema. They cannot test H1 or H3. What they can
+test is **H2**, which is entirely about infants, and the same table prints
+weekly **live births**, which gives a usable infant denominator. See
+[prereg/deviations.md](prereg/deviations.md) D2.
+
+**Verdict on the squeeze:** not worth it for the Netherlands or Finland as
+national series. Amsterdam arrives free; Finland would be the only genuinely
+new population, and it would cost a digitised-volume hunt plus an OCR run for
+one more country when we already have four populations on the full schema.

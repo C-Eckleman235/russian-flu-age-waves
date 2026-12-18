@@ -60,3 +60,43 @@ complement to their work rather than a duplication of it:
   records, so our infant counts may carry the same contamination. This is a
   limitation we inherit, not one we have fixed, and it will be stated with the
   H2 result.
+
+---
+
+## D2 — 2026-12-18: a pre-specified extension of H2 to infant-only cities
+
+**What happened.** Counting the city cells in the already-OCR'd KGA foreign
+weekly tables showed they carry about 25 European cities — London, Paris,
+Copenhagen, Vienna, St Petersburg, Amsterdam, Stockholm, Brussels, Budapest,
+Warsaw, Dublin, Rome, Moscow and others — weekly, across every wave.
+
+These fail inclusion rule 1, which demands deaths by **age group**: the foreign
+table gives total deaths, deaths **under 1 year**, and causes. Two age
+categories, not six. They are therefore correctly excluded from H1 and H3.
+
+**The extension.** H2 concerns infants alone, and "deaths under 1 year" is
+exactly its numerator. The same table prints weekly **live births**, from
+which an infant denominator can be built. So H2 — and only H2 — can be tested
+in roughly 25 cities instead of four.
+
+**Pre-specified now, before any of it is computed:**
+
+- This is **secondary**, reported separately from the primary H2 count over
+  the four full-schema populations. The primary test is unchanged.
+- Inclusion: a city must appear on at least 100 of the OCR'd foreign pages,
+  must have readable under-1 and birth columns, and must pass the same 90 %
+  arithmetic-check floor.
+- Denominator: the infant population approximated as the sum of live births
+  over the preceding 52 weeks, with the approximation stated and its effect
+  on wave-to-wave *ratios* argued to be second-order, since the same
+  approximation applies to both waves being compared.
+- Prediction, same as H2: first-wave infant excess below 20 per 10,000, and at
+  least double that in the highest later wave, in at least two thirds of
+  qualifying cities.
+- If the birth column proves too unreliable to OCR, this extension is dropped
+  entirely and reported as dropped, not replaced with a different denominator.
+
+**Had we seen results?** No. No excess of any kind has been computed from the
+foreign weekly tables. What had been looked at is which city names appear and
+on how many pages, which inclusion rule 1 and the protocol's "what counts as
+touching the data" both permit.
