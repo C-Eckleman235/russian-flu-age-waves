@@ -2,4 +2,61 @@
 
 Each entry: what changed, why, and whether we had seen results when we decided.
 
-_None yet._
+---
+
+## D1 — 2026-12-18: disclosure, not a method change. Denmark's third wave is not a blind test of H1.
+
+**What happened.** After freezing `prereg-age-shift-across-waves-v1`, we
+identified PandemiX's Danish daily series as a candidate population, then
+checked whether its age structure had already been published. It has, in part:
+
+> Pedersen RK, Ingholt MM, Van Wijhe M, Andreasen V, Simonsen L. Identifying
+> signature features of epidemic diseases from 19th century all-cause mortality
+> data. *Am J Epidemiol.* 2025;194(2):460–468.
+> [doi:10.1093/aje/kwae187](https://doi.org/10.1093/aje/kwae187)
+
+They report the December 1891 – February 1892 Danish episode as influenza with
+excess "with the greatest burden among those 60 years or older", their Gaussian
+mixture cluster F, across all counties.
+
+**Why it matters.** H1 and H3 predict exactly that for later waves. So for
+**Denmark's 1891–92 wave specifically**, the direction of the result was in the
+literature before we tested it. It is not an out-of-sample confirmation.
+
+**What changes.** Nothing in the specification, the sample rules, the age
+schema or the thresholds. Denmark stays in, estimated by the frozen method.
+What changes is the *reporting*: Denmark's 1891–92 wave will be labelled as
+**anticipated by prior work** wherever H1 and H3 counts are presented, and the
+two-thirds thresholds will also be reported with Denmark excluded, so a reader
+can see whether the result survives without it.
+
+**Had we seen results?** Not ours. We had seen their published classification
+of that one Danish episode, which is why this entry exists. We had not computed
+any age-specific excess from the Danish data when this was written, and still
+had not when it was committed.
+
+**What remains genuinely out of sample in Denmark**, and why this is a
+complement to their work rather than a duplication of it:
+
+- **They found no first wave.** In their words, "our method did not reveal
+  major excess mortality during the first 2 waves in winter 1889/90 and summer
+  1891." Their unit is a *crisis* passing a z > 3 threshold; ours is excess
+  measured in a pre-specified window whether or not it crosses a threshold. H2,
+  about infants in the first wave, is therefore untouched by their result.
+- **They do not mention 1893–94.** Our W4 is out of sample.
+- **They never compare waves.** Their only cross-episode comparison is that
+  1900 "was comparable to the 1891/92 pandemic."
+- **They report no age-specific rates per population at risk** — only each
+  band's share of excess and percent above baseline. Their single per-100,000
+  figure is all-ages. H1, which is about the *rate* tripling, is not answerable
+  from their output.
+- **Their age bands differ and are coarser**: infants-with-stillbirths, 1–14,
+  15–39, 40–60, 60+. `1–14` merges our 1–5 with most of 5–20, and `15–39`
+  straddles our 5–20/20–40 boundary, so their bands cannot be aligned with
+  London, Germany or Switzerland. Ours can.
+- **They pool stillbirths with age 0** because the parish records do not always
+  distinguish them. The published CSV does carry a separate `Stillborn`
+  column, and we exclude it — but their stated reason is about the *source*
+  records, so our infant counts may carry the same contamination. This is a
+  limitation we inherit, not one we have fixed, and it will be stated with the
+  H2 result.

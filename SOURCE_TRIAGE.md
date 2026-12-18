@@ -275,3 +275,30 @@ excess has been computed, consistent with the declaration in
 Nothing else in Tier A is cheap. **Denmark is the whole return on this sweep,
 and it is a large one** — a fourth population, finer than any other, free, with
 only a free account standing between us and its denominators.
+
+### Does Pedersen et al. (2025) already do this for Denmark? No — it is the complement
+
+[doi:10.1093/aje/kwae187](https://doi.org/10.1093/aje/kwae187). They built the
+dataset and catalogued 418 Danish mortality crises from 1810–1915, clustering
+each crisis's age pattern. Overlap is real but narrow, and the differences are
+the interesting part:
+
+| | Pedersen et al. | ours |
+|---|---|---|
+| unit | a *crisis* passing z > 3 | excess in a pre-specified window |
+| age bands | 0+stillborn, 1–14, 15–39, 40–60, 60+ | 0–1, 1–5, 5–20, 20–40, 40–60, 60+ |
+| metric | share of excess, % above baseline | **rate per 10,000 living** |
+| first wave 1889–90 | **no crisis found** | estimated regardless |
+| 1893–94 | not mentioned | W4 |
+| waves compared? | **no** | that is the question |
+
+Their key sentence: *"Our method did not reveal major excess mortality during
+the first 2 waves in winter 1889/90 and summer 1891."* A crisis detector cannot
+distinguish "mild wave" from "no wave", and a mild first wave is precisely what
+London shows — infants spared, elderly only moderately hit. So their null is
+compatible with our H2 rather than contradicting it.
+
+What they *do* establish is that Denmark's Dec 1891 – Feb 1892 episode was
+elderly-concentrated (cluster F, all counties). That anticipates H1 and H3 for
+that one wave, and is disclosed in [prereg/deviations.md](prereg/deviations.md)
+entry D1 rather than quietly absorbed.
