@@ -1,0 +1,51 @@
+# Preregistration protocol
+
+**Purpose:** to guard against the garden of forking paths, not against fraud.
+Every analysis choice we would otherwise be tempted to make after seeing
+results — specification, sample, outcome, what counts as confirming or
+refuting — gets written down first.
+
+Same protocol as the Dollars per Vote project, reusing its scripts.
+
+## Procedure
+
+1. **Draft** `prereg/<NN>-<name>.md` before computing any outcome in the sample
+   it covers. Downloading, OCRing, parsing and checking coverage are fine.
+   Computing age-specific excess in that sample is not.
+2. **Freeze** with `bash code/freeze_prereg.sh prereg/NN-name.md`, which
+   commits the file, tags it with the SHA-256 in the tag message,
+   OpenTimestamps it (only the hash leaves the machine; it is anchored in the
+   Bitcoin blockchain), writes the `.ots` proof, adds a register row, and
+   pushes.
+3. **Complete the proof** a few hours later with
+   `bash code/upgrade_stamps.sh`.
+4. **Deviate only in writing.** Anything that has to change goes in
+   [deviations.md](deviations.md) *before* the changed analysis runs, with an
+   honest note on whether we had seen results when we decided.
+5. **Report** the preregistered result even when it is boring, alongside any
+   deviation-based result, clearly labelled.
+
+### How anyone can verify a preregistration
+- Drag the `.md` and its `.ots` onto <https://opentimestamps.org>.
+- Or `pip install opentimestamps-client` then `ots verify prereg/NN-name.md.ots`
+  (`ots --no-bitcoin verify …` without a local node).
+- `sha256sum` of the file should match the register and the git tag message.
+- Windows: use `code/ots.sh` in place of bare `ots` — it works around the
+  client's OpenSSL DLL bug.
+
+### What counts as "touching the data"
+- **OK before freezing:** downloading volumes, OCRing pages, parsing tables,
+  scoring them against the printed row and column totals, recovering
+  denominators, checking which cities and years exist.
+- **Not OK before freezing:** computing age-specific excess mortality, or
+  looking at plots of it, in the sample the preregistration covers.
+- **Already seen, and declared:** London 1884–1896 (Hanlon) in full, including
+  age-specific excess by wave. London is the proof of concept and is excluded
+  from every confirmatory test. Switzerland's *published aggregate* figures are
+  also seen, but its age-stratified weekly series has not been analysed.
+
+## Register
+
+| ID | Name | Tag | Commit | SHA-256 of file | Frozen (UTC) |
+|---|---|---|---|---|---|
+| — | — | — | — | — | — |
