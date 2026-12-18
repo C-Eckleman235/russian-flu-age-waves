@@ -96,6 +96,7 @@ class WeekRow:
     causes: list = field(default_factory=list)
     checks: dict = field(default_factory=dict)
     repaired: bool = False
+    cause_offset: int|None = None
 
 def repair_merged_deaths(r):
     """Some rows merge the deaths total and the under-1 count into one cell.
@@ -124,7 +125,7 @@ def _check(r):
     if r.deaths is not None and r.deaths_u1 is not None:
         c["under1"] = r.deaths_u1 <= r.deaths
     cs = [x for x in r.causes if isinstance(x, (int, float))]
-    if r.deaths and len(cs) >= 8:
+    if r.deaths and len(cs) >= 4:
         c["causes"] = abs(sum(cs) - r.deaths) <= max(2, 0.02 * r.deaths)
     return c
 
@@ -136,16 +137,32 @@ def parse_table(seg, series, year):
         city, note = canon_city(cells[0], UNMATCHED)
         if not city: continue
         vals = [num(x) for x in cells[1:]]
+        # The two series differ: the GERMAN table prints two rate columns
+        # (this week, and the same week in prior years); the FOREIGN table
+        # prints only one. So the cause block starts at a different offset,
+        # and reading the foreign layout as German silently eats one cause
+        # column. Rather than hard-code it, let the arithmetic choose: the
+        # cause columns are whichever trailing run sums to the death total.
+        deaths = vals[3] if len(vals) > 3 else None
+        best, rate_prior = None, None
+        for off in (6, 7):                     # 6 = foreign (one rate), 7 = German
+            tail = [v for v in vals[off:] if isinstance(v, (int, float))]
+            if deaths and tail and abs(sum(tail) - deaths) <= max(2, 0.02 * deaths):
+                best = off; break
+        if best is None:
+            best = 7 if (len(vals) > 6 and isinstance(vals[6], float)) else 6
+        if best == 7: rate_prior = vals[6] if len(vals) > 6 else None
         r = WeekRow(city=city, raw_city=cells[0], series=series, year=year,
                     partial_note=note,
                     population=vals[0] if isinstance(vals[0], int) else None,
                     births=vals[1] if len(vals) > 1 else None,
                     stillborn=vals[2] if len(vals) > 2 else None,
-                    deaths=vals[3] if len(vals) > 3 else None,
+                    deaths=deaths,
                     deaths_u1=vals[4] if len(vals) > 4 else None,
                     rate=vals[5] if len(vals) > 5 else None,
-                    rate_prior=vals[6] if len(vals) > 6 else None,
-                    causes=vals[7:19])
+                    rate_prior=rate_prior,
+                    causes=vals[best:])
+        r.cause_offset = best
         repair_merged_deaths(r)
         r.checks = _check(r)
         rows.append(r)

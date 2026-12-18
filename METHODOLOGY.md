@@ -216,3 +216,87 @@ excess. The 60+ share of population over 1890–1895 did not merely rise slowly
 Against a **+81 %** relative rise in the 60+ share of wave excess in London
 (~31 % → ~56 %). Demographic drift is an order of magnitude too small and,
 nationally, points the wrong way.
+
+## Waves dated by the frozen rule (2026-12-18)
+
+`wave_detect.py` implements prereg section 7 exactly: iterative negative-binomial
+fit to **all-age** deaths, runs of ≥3 consecutive weeks above the 95 % upper
+bound, runs <3 weeks apart merged, midpoint required between 1 October and
+31 May, first wave = earliest midpoint on or after 1 Oct 1889. Only waves are
+dated here; **no age-specific excess has been computed**, so no hypothesis has
+been tested yet.
+
+### London (exploratory — excluded from confirmatory tests)
+
+| start | end | wks | excess | % |
+|---|---|---|---|---|
+| 1889-12-10 | 1890-01-22 | 7 | 3,868 | +34 % |
+| 1890-10-15 | 1891-01-22 | 15 | 5,713 | +25 % |
+| 1891-04-16 | 1891-06-11 | 9 | 5,406 | +41 % |
+| 1891-12-24 | 1892-02-05 | 7 | **9,247** | **+79 %** |
+| 1892-12-23 | 1893-01-15 | 4 | 2,326 | +35 % |
+| 1893-10-29 | 1894-01-15 | 12 | 6,710 | +36 % |
+| 1895-02-12 | 1895-03-19 | 6 | 7,013 | +70 % |
+
+These reproduce the W1–W5 windows used in the exploratory London work, which
+had been set by hand from the literature. Recovering them from the data is a
+check on the detector, not a new finding.
+
+### Denmark, national (confirmatory population)
+
+| start | end | wks | excess | % |
+|---|---|---|---|---|
+| **1890-01-04** | **1890-03-15** | **11** | **2,122** | **+23 %** |
+| 1891-01-03 | 1891-01-17 | 3 | 371 | +16 % |
+| 1891-11-21 | 1892-04-02 | 20 | **7,934** | **+49 %** |
+| 1893-01-07 | 1893-01-28 | 4 | 570 | +17 % |
+| 1893-11-11 | 1894-03-03 | 17 | 3,271 | +24 % |
+| 1895-03-30 | 1895-05-11 | 7 | 883 | +14 % |
+
+**Two things worth stating plainly.**
+
+**The 1891–92 wave validates the pipeline against published work.** Pedersen
+et al. put that Danish episode at 6,462 excess deaths; we get 7,934 over a
+somewhat wider window, by a different method, from the same source data. Same
+event, same order of magnitude — reassuring for everything else the pipeline
+produces.
+
+**Denmark has a first wave in early 1890 that Pedersen et al. report as
+absent.** Their words: *"our method did not reveal major excess mortality
+during the first 2 waves in winter 1889/90 and summer 1891."* We find
+**2,122 excess deaths, +23 %, over eleven weeks**.
+
+This is not a contradiction so much as a difference in what is being asked.
+Their unit is a *crisis* — a county-level run crossing z > 3 with at least 50
+excess burials. Ours is excess in a window, measured nationally, with no
+threshold to cross. A wave spread thinly across counties, none of them
+individually extreme, registers as excess but not as a crisis. Their own
+catalogue is consistent with this: only four counties show any 1889–90 crisis,
+and Copenhagen is not among them.
+
+It matters for us because **H2 concerns the first wave**, and Denmark would
+have had no first wave to test had we taken their null at face value. The
+direction of H2 is still untested there.
+
+### Cross-population structure, compared by calendar period as rule 5 requires
+
+| period | London | Denmark |
+|---|---|---|
+| winter 1889–90 | +34 % | +23 % |
+| 1891 (spring / Jan) | +41 % | +16 % |
+| **winter 1891–92** | **+79 %** | **+49 %** |
+| winter 1893–94 | +36 % | +24 % |
+| 1895 | +70 % | +14 % |
+
+Both populations put the largest *relative* excess in winter 1891–92, and both
+have a real 1889–90 wave. The agreement is structural, not assumed: the
+windows were detected independently in each population.
+
+### Blocked for the German cities, and why
+
+The weekly German series currently holds **0–1 off-season weeks per year**,
+because the OCR was scoped to November–April to fit the Modal budget. A
+seasonal baseline cannot be identified from winter-only data, so the detector
+must not be run on those cities until the off-season pages are OCR'd — 159
+pages, free on Kaggle. The season-only scope was right for cost and wrong for
+method; it is a cheap fix, but it is a real prerequisite.
