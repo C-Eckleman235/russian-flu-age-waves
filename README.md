@@ -5,7 +5,7 @@ hit people over 60 far harder than the first. This project wrote down in advance
 expect to see if that held elsewhere, then tested it on newly transcribed records from German
 cities, a published Danish series and 21 other cities in Europe.
 
-**[Read the illustrated write-up](writeup/index.html)** (download the file and open it in a browser),
+**[Read the illustrated write-up](https://c-eckleman235.github.io/russian-flu-age-waves/)**,
 or go straight to the [full results](RESULTS.md).
 
 It takes up an open question from [historyproblems.com](https://historyproblems.com/p/russian-flu).
