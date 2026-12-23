@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The returning flu</title>
-<meta name="claude:search" content="An illustrated explainer about the 1889 Russian flu pandemic for readers who have never heard of it. It asks whether the ages most at risk of dying changed from wave to wave, shows weekly London deaths and excess deaths by age, and explains how the question is being tested in German cities and Denmark. A mauve and black data story, like a magazine science feature.">
+<meta name="claude:search" content="An illustrated explainer about the 1889 Russian flu pandemic for readers who have never heard of it. It asks whether the ages most at risk of dying changed from wave to wave, shows weekly London deaths and excess deaths by age, and reports what happened when the pattern was tested in German cities and Denmark. A mauve and black data story, like a magazine science feature.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Libre+Franklin:wght@400;600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#d9c7e6,#1e1127);--ink:light-dark(#22102c,#efe4f6);--soft:light-dark(#4d3a59,#c3b1cf);--panel:light-dark(#fff,#2c1b38);--line:light-dark(#b79fc8,#4d3860);--red:light-dark(#b8230f,#ff6d55);--deep:#22102c;--sil:light-dark(#22102c,#a98dbd)}
@@ -32,7 +32,7 @@ li{max-width:66ch;margin-bottom:.6em}ul{padding-left:20px}.src li{font-size:15px
 </style></head><body>
 <header class="band top"><div class="in">
 <h1>The pandemic that kept coming back</h1>
-<p class="lede">In the winter of 1889 a new respiratory disease raced around the world by train and steamship. People called it the Russian flu. It returned again and again for about five years, and in London its later waves killed older people at more than three times the rate of the first.</p>
+<p class="lede">In the winter of 1889 a new respiratory disease raced around the world by train and steamship. People called it the Russian flu. It returned again and again for about five years, and in London its later waves killed older people at more than three times the rate of the first. We tested whether that held elsewhere. Mostly, it didn't hold cleanly.</p>
 <svg id="sky" role="img" aria-label="Weekly deaths in London, October 1888 to December 1895, with five waves rising above the expected level"></svg>
 </div></header>
 <div class="band white" style="padding-top:18px"><div class="in">
@@ -64,12 +64,20 @@ li{max-width:66ch;margin-bottom:.6em}ul{padding-left:20px}.src li{font-size:15px
 <section class="band dark"><div class="in">
 <h2>One city can fool you, so we wrote down our predictions first</h2>
 <p>We found the pattern by looking at London, so London can't also prove it. The real test is whether other places show it. Before working out extra deaths by age for any of them, we wrote down what we expected and what would count as being wrong, then had the file publicly timestamped.</p>
+<p>Five places had good enough records: Berlin, Munich, Hamburg, Breslau (now Wrocław in Poland) and Denmark. Hamburg and Breslau showed no clear first wave under our rule, so there was nothing to compare later waves with. That left three.</p>
 <div class="three" id="pred">
-<div><span class="big">Older people</span><p>The over-60s' extra death rate in the worst later wave is more than 1.5 times the first wave's.</p><p class="w">Not tested yet</p></div>
-<div><span class="big">Babies</span><p>Few or no extra infant deaths in the first wave, and at least twice as many in a later one.</p><p class="w">Not tested yet</p></div>
-<div><span class="big">The balance</span><p>Over-60s make up a larger share of all the extra deaths after the first wave.</p><p class="w">Not tested yet</p></div></div>
-<p>Each prediction has to hold in at least two thirds of the places tested. There are up to five: Berlin, Munich, Hamburg, Breslau (now Wrocław in Poland) and Denmark. That is a small number, so even a clean result would mean "seen in several places", and not "true across Europe". Denmark is also a softer test than the rest, because a published study had already described its 1891–92 wave as hard on the old. We will report the answer with and without it.</p>
-<p class="soft">Status on 22 December 2026: the last scanned pages are still being read. Results will go here, whichever way they fall.</p>
+<div><span class="big">Older people</span><p>We predicted the worst later wave would hit over-60s more than 1.5 times as hard as the first, in at least two thirds of places.</p><p class="w">Just passed, 2 of 3, and shaky</p></div>
+<div><span class="big">Babies</span><p>We predicted few or no extra infant deaths in the first wave, then many more later.</p><p class="w">Wrong, 0 of 3</p></div>
+<div><span class="big">The balance</span><p>We predicted over-60s would make up a larger share of the extra deaths after the first wave.</p><p class="w">Not supported: up in all 3, but clear only in Denmark</p></div></div>
+</div></section>
+<section class="band"><div class="in">
+<h2>Denmark looked like London. Munich and Dresden didn't.</h2>
+<p>Extra deaths among over-60s for every 10,000 of them, in the first wave and in the worst later one.</p>
+<div class="ages" id="cmp"></div>
+<p class="cap">Thin lines show the 95% range from the model. London is where the idea came from, so it doesn't count as a test. Dresden is shown for interest and wasn't counted, because its age figures are pooled with two other cities.</p>
+<div class="two" style="margin-top:34px"><div><h3>Why the older-people result is shaky</h3><p>Berlin cleared the bar by a whisker, at 1.6 times. A published study had already described Denmark's 1891–92 wave as hard on the old, so that pass wasn't a surprise. Leave Denmark out, or use fixed calendar dates for the waves, and the prediction no longer passes.</p></div>
+<div><h3>Why the babies result matters</h3><p>London's babies seemed to escape the first wave. In all three test places our best estimate is that babies did die in extra numbers that winter, though Berlin's figure is very uncertain. London's gap may be a London story.</p></div></div>
+<p style="margin-top:20px">So the honest answer is that three places are too few to settle it, and they did not all tell the same story. Without writing the predictions down first, it would have been easy to show you London and Denmark and stop there.</p>
 </div></section>
 
 <section class="band"><div class="in">
@@ -79,13 +87,13 @@ li{max-width:66ch;margin-bottom:.6em}ul{padding-left:20px}.src li{font-size:15px
 <figure><div class="scroll"><img alt="Scanned table rows for Hamburg, January to April 1890, showing births, deaths and deaths by age" src="data:image/jpeg;base64,@@IMG@@"></div>
 <figcaption><p class="sum">January: 369 + 103 + 125 + 16 + 30 + 9 + 25 + 92 + 96 + 206 + 219 + 60 = 1,350 ✓</p><p class="cap">The twelve age columns add up to the printed total of 1,350 deaths. Scan: Bayerische Staatsbibliothek.</p></figcaption></figure>
 <div class="three"><div><h3>The printers slipped too</h3><p>In September 1890 the Berlin table prints 23 where the row and column totals both require 33. The typo has been there since 1891.</p></div>
-<div><h3>Denmark moved its babies</h3><p>On 1 January 1892 about 2,200 Danish deaths a year jump from "age unknown" to "under one". Missed, that would have faked one of our predictions.</p></div>
+<div><h3>Denmark moved its babies</h3><p>On 1 January 1892 about 2,200 Danish deaths a year jump from "age unknown" to "under one". Missed, that would have made Denmark pass the babies prediction, which it really fails.</p></div>
 <div><h3>We checked the method</h3><p>A Swiss team studied this pandemic in 2024. Running their recipe on their data gave us all 1,152 of their published values, exactly.</p></div></div>
 </div></section>
 
 <section class="band white"><div class="in"><div class="two"><div>
 <h2>What this can't tell you</h2>
-<ul><li><b>Why</b> the ages shifted. Immunity, a changing virus and the deaths of the frailest would all leave similar marks.</li><li><b>Which virus</b> it was. Death counts don't carry that information.</li><li><b>About whole countries.</b> Apart from Denmark these are big cities, which had fewer old people than the countryside.</li><li><b>The exact size</b> of each wave. It depends on the model of a normal year. The ranges shown cover chance variation but not that choice.</li></ul></div>
+<ul><li><b>What happened across Europe.</b> Three places is a very small test.</li><li><b>Why</b> the ages shifted. Immunity, a changing virus and the deaths of the frailest would all leave similar marks.</li><li><b>Which virus</b> it was. Death counts don't carry that information.</li><li><b>About whole countries.</b> Apart from Denmark these are big cities, which had fewer old people than the countryside.</li><li><b>The exact size</b> of each wave. It depends on the model of a normal year. The ranges shown cover chance variation but not that choice.</li></ul></div>
 <div class="src"><h2>Where it comes from</h2>
 <ul><li>London deaths: W. Walker Hanlon, <a href="https://reshare.ukdataservice.ac.uk/855064/">Weekly Mortality by Cause of Death in London</a>, 2023.</li>
 <li>London population: London County Council Medical Officer of Health report, 1900, Wellcome Library.</li>
@@ -101,6 +109,8 @@ const D=@@DATA@@,A=@@AGES@@;
 const W=[["1889-11-15","1890-02-28","1889–90"],["1891-03-15","1891-06-15","1891"],["1891-12-01","1892-02-29","1891–92"],["1893-11-15","1894-02-28","1893–94"],["1895-01-15","1895-04-15","1895"]];
 const mx=150;
 document.getElementById("ages").innerHTML=A.map(a=>`<div class="${a.hot?"hot":""}"><h3>${a.n}</h3>${a.v.map((v,i)=>{const l=Math.max(0,v[1]),h=Math.max(0,v[2]);return `<div class="r"><span>${W[i][2]}</span><div class="t"><i style="width:${Math.max(v[0],0)/mx*100}%"></i>${h>0?`<u style="left:${l/mx*100}%;width:${(h-l)/mx*100}%"></u>`:""}</div><b>${v[0]<0?"−":""}${Math.abs(v[0]).toFixed(0)}</b></div>`}).join("")}</div>`).join("");
+const C=[["Denmark",[35,27,44],[222,211,233],"1891–92"],["Berlin",[51,35,67],[82,67,96],"1891"],["Munich",[54,30,74],[56,33,76],"1892"],["Dresden, not counted",[77,42,107],[32,2,59],"1893"],["London, not counted",[34,28,40],[123,118,129],"1895"]];
+document.getElementById("cmp").innerHTML=C.map(c=>`<div><h3>${c[0]}</h3>${[["1889–90",c[1]],[c[3],c[2]]].map(([n,v],i)=>`<div class="r${i?" hot":""}"><span>${n}</span><div class="t"><i style="width:${v[0]/240*100}%"></i><u style="left:${v[1]/240*100}%;width:${(v[2]-v[1])/240*100}%"></u></div><b>${v[0]}</b></div>`).join("")}</div>`).join("");
 const s=document.getElementById("sky"),tip=document.getElementById("tip"),T=D.map(d=>+new Date(d[0]+"T12:00"));let X,Y;
 const draw=()=>{const w=s.clientWidth,h=s.clientHeight,b=26,t0=T[0],t1=T[T.length-1];s.setAttribute("viewBox",`0 0 ${w} ${h}`);
 X=t=>(t-t0)/(t1-t0)*w;Y=v=>h-b-v/4100*(h-b-22);

@@ -81,3 +81,10 @@ the OCR harness and are not committed; **our own OCR output is**, in
 > 1900. [wellcomelibrary.org/moh/report/b18252497](https://wellcomelibrary.org/moh/report/b18252497)
 
 Freely available and fully transcribed by the Wellcome Library.
+
+## 1890 census — ages by city
+
+> *Statistik des Deutschen Reichs*, Neue Folge, vol. 68, p. 134 (census of
+> 1 December 1890). Bayerische Staatsbibliothek, bsb11459457, scan 254.
+
+Keyed by eye into `data/city_age_1890.csv`; every row sums exactly.
