@@ -97,6 +97,7 @@ class WeekRow:
     checks: dict = field(default_factory=dict)
     repaired: bool = False
     cause_offset: int|None = None
+    cause_subset: tuple = ()   # "of which" columns, excluded from the sum
 
 def repair_merged_deaths(r):
     """Some rows merge the deaths total and the under-1 count into one cell.
@@ -124,7 +125,8 @@ def _check(r):
         c["rate"] = abs(want - r.rate) <= max(0.35, 0.02 * r.rate)
     if r.deaths is not None and r.deaths_u1 is not None:
         c["under1"] = r.deaths_u1 <= r.deaths
-    cs = [x for x in r.causes if isinstance(x, (int, float))]
+    cs = [x for i, x in enumerate(r.causes)
+          if isinstance(x, (int, float)) and i not in r.cause_subset]
     if r.deaths and len(cs) >= 4:
         c["causes"] = abs(sum(cs) - r.deaths) <= max(2, 0.02 * r.deaths)
     return c
@@ -166,7 +168,26 @@ def parse_table(seg, series, year):
         repair_merged_deaths(r)
         r.checks = _check(r)
         rows.append(r)
+    _drop_subset_columns(rows)
     return rows
+
+def _drop_subset_columns(rows):
+    """The diarrhoea total is followed by 'of which' columns (Brechdurchfall,
+    infants under 1). Summing them with their own total double-counts, which is
+    invisible in winter and wrecks the check in summer. The layout is a property
+    of the TABLE, so one choice is made per table, by exact agreement with the
+    printed death totals -- never per row, which would fit noise."""
+    use = [r for r in rows if "causes" in r.checks]
+    if len(use) < 10: return
+    opts = [()] + [(i,) for i in range(3, 14)] + [(i, i + 1) for i in range(3, 13)]
+    def score(o):
+        return sum(sum(v for i, v in enumerate(r.causes)
+                       if i not in o and isinstance(v, (int, float))) == r.deaths
+                   for r in use)
+    best = max(opts, key=score)
+    for r in rows:
+        r.cause_subset = best
+        r.checks = _check(r)
 
 def parse_page(path):
     t = json.load(open(path, encoding="utf-8"))
@@ -184,7 +205,8 @@ def parse_page(path):
 if __name__ == "__main__":
     import collections, sys
     agg = collections.Counter(); bycity = collections.Counter(); n = 0
-    for d in ("weekly_german", "weekly_foreign", "weekly_retarget"):
+    for d in ("weekly_german", "weekly_foreign", "weekly_retarget",
+              "weekly_offseason", "weekly_backlog"):
         for f in glob.glob(f"runs/{d}/*.md"):
             for r in parse_page(f):
                 n += 1; bycity[r.city] += 1

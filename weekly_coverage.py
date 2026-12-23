@@ -26,7 +26,8 @@ WEEK = re.compile(r"(?:(\d{1,2})\.\s*)?Woche\s+vom\s+(\d{1,2})\.?\s*(\S{3,9})?\.
 GERMAN  = re.compile(r"deut\w*chen St\w*dten", re.I)
 SEASON  = set(range(1, 18)) | set(range(44, 53))     # Nov-Apr
 
-def scan(dirs=("weekly_german", "weekly_foreign", "weekly_retarget")):
+def scan(dirs=("weekly_german", "weekly_foreign", "weekly_retarget",
+               "weekly_offseason", "weekly_backlog")):
     have = collections.defaultdict(set)
     for d in dirs:
         for f in glob.glob(f"ocr_harness/runs/{d}/*.md"):

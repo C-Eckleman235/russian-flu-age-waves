@@ -469,3 +469,30 @@ now pass, and the under-1 count falls out for free. Rate check 90.9 % → 96.7 %
 The recurring lesson, now three times over: *a failure concentrated on
 particular cities or particular weeks is a parser bug; the printed
 redundancies are strong enough to repair it, not merely to detect it.*
+
+## 2026-12-22: backlog and off-season collected
+
+Backlog 363/363 and off-season 159/159, all readable, now in
+`ocr_harness/runs/weekly_backlog` and `weekly_offseason`.
+Corpus: 28,880 city-week rows, 85 cities (before de-duplication).
+
+| check | n | pass |
+|---|---|---|
+| rate | 28,120 | 97.6% |
+| under-1 <= total | 27,457 | 99.8% |
+| causes sum to total | 26,938 | 92.9% |
+
+**Double-counted cause columns, fixed.** The diarrhoea total is followed by
+"of which" columns that were being added on top of it. Nearly invisible in winter,
+fatal in summer. One column choice is now made per table, by exact agreement
+with the printed totals. Chosen on half of each table's rows and scored on the
+other half, the off-season pass rate went from 44.3% to 91.9%.
+
+**Coverage.** Both series now span the full year for 1889-1893. Thin spots:
+1894 foreign (14 off-season weeks), 1895 both series (German 2 weeks, foreign
+8), and 1886-88 German (partial).
+
+**Known losses.** Fourteen of the 522 new pages yield no rows. Of the eight
+off-season ones, five tables were cut short by the OCR model (re-run needed),
+two lost their caption, and one foreign page is unexplained. The six backlog
+pages have not been looked at.
