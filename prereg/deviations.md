@@ -280,3 +280,13 @@ for the week ending 4 January 1890 (650; the English returns have 398).
 
 **Had we seen results?** No wave dated and no excess computed for any of the 20 cities. We had
 seen the primary results, London's infants, and the raw under-1 counts while checking scans.
+
+**Correction, same day, after the run.** The text above says 20 cities pass; the count is 21
+(22 with London). That was a miscount when writing this entry: the rules, the committed data file and the
+code already gave 21, and all 21 were run.
+
+## Data note, 2026-12-22: five German weekly pages keyed by eye
+
+The five weekly pages lost in the hung run (`ocr_harness/keyed_weekly.py`) were read from the
+scans: 294 rows across five weeks, May–September. 290 of the 291 with figures agree with the printed
+death rate; Stettin, May 1889, is off by 0.1. No pre-registered test uses them.

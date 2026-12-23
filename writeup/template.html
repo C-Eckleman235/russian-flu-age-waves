@@ -29,6 +29,9 @@ figure{margin:28px 0}figure .scroll{overflow-x:auto}figure img{display:block;wid
 .sum{font-variant-numeric:tabular-nums;font-size:18px;font-weight:600;max-width:none}
 #tip{position:fixed;pointer-events:none;background:var(--deep);color:#fff;font-size:14px;line-height:1.4;padding:8px 11px;border-radius:6px;opacity:0;z-index:5}
 li{max-width:66ch;margin-bottom:.6em}ul{padding-left:20px}.src li{font-size:15px}
+.d{display:grid;grid-template-columns:112px 1fr;gap:12px;align-items:center;height:28px;font-size:14px}.d div{position:relative;height:100%;border-left:1px solid var(--soft)}
+.d u{position:absolute;top:50%;height:2px;margin-top:-1px;background:var(--line)}.d i,.key{width:12px;height:12px;border-radius:50%;background:var(--sil)}.d i{position:absolute;top:50%;margin:-6px 0 0 -6px;box-shadow:0 0 0 2px var(--panel)}.key{display:inline-block;vertical-align:-1px}.d i.o,.hotk{background:var(--red)}
+.ax{height:22px}.ax div{border:0}.ax div span{position:absolute;transform:translateX(-50%);color:var(--soft)}
 </style></head><body>
 <header class="band top"><div class="in">
 <h1>The pandemic that kept coming back</h1>
@@ -50,7 +53,7 @@ li{max-width:66ch;margin-bottom:.6em}ul{padding-left:20px}.src li{font-size:15px
 <div class="ages" id="ages"></div>
 <p class="cap">Extra deaths per 10,000 people in each age group. Thin black lines show the 95% range from the model. Waves run in order from winter 1889–90 to spring 1895. No bar means no extra deaths, or slightly fewer than usual.</p>
 <div class="two" style="margin-top:34px"><div><h3>Over-60s got it far worse later</h3><p>Their extra death rate went from 34 in the first wave to 108, 123 and 123 in three of the four that followed.</p></div>
-<div><h3>Babies were missed the first time</h3><p>The first wave shows no measurable extra infant deaths. Every later wave does.</p></div>
+<div><h3>Babies seemed to be missed the first time</h3><p>The first wave shows no clear extra infant deaths, and every later wave does. How clear depends on which years you count as normal.</p></div>
 <div><h3>One wave breaks the pattern</h3><p>In 1893–94 the over-60s did no worse than at the start, while small children were hit hard. Any tidy story has to live with that.</p></div>
 <div><h3>It isn't an ageing city</h3><p>Over-60s were about 6.6% of Londoners in 1890 and 6.7% in 1895, far too small a change to explain this.</p></div></div>
 </div></section>
@@ -76,8 +79,18 @@ li{max-width:66ch;margin-bottom:.6em}ul{padding-left:20px}.src li{font-size:15px
 <div class="ages" id="cmp"></div>
 <p class="cap">Thin lines show the 95% range from the model. London is where the idea came from, so it doesn't count as a test. Dresden is shown for interest and wasn't counted, because its age figures are pooled with two other cities.</p>
 <div class="two" style="margin-top:34px"><div><h3>Why the older-people result is shaky</h3><p>Berlin cleared the bar by a whisker, at 1.6 times. A published study had already described Denmark's 1891–92 wave as hard on the old, so that pass wasn't a surprise. Leave Denmark out, or use fixed calendar dates for the waves, and the prediction no longer passes.</p></div>
-<div><h3>Why the babies result matters</h3><p>London's babies seemed to escape the first wave. In all three test places our best estimate is that babies did die in extra numbers that winter, though Berlin's figure is very uncertain. London's gap may be a London story.</p></div></div>
+<div><h3>Why the babies prediction failed</h3><p>London's babies seemed to escape the first wave. In all three test places our best estimate is that babies did die in extra numbers that winter, though Berlin's figure is very uncertain. Three places is thin, so we tried more.</p></div></div>
 <p style="margin-top:20px">So the honest answer is that three places are too few to settle it, and they did not all tell the same story. Without writing the predictions down first, it would have been easy to show you London and Denmark and stop there.</p>
+</div></section>
+
+<section class="band white"><div class="in">
+<h2>Then we checked babies in 17 more cities</h2>
+<div class="two"><p>The same German journal printed weekly deaths for cities abroad, from Dublin to Warsaw, with babies counted separately. We fixed the rules first again, then ran the same prediction. It failed again: only 6 of 17 cities fit, and it needed two thirds.</p>
+<p>The failure pointed somewhere better. Babies weren't spared in that first winter, but they were hit less hard than everyone else. Their deaths typically rose 23%, against 50% for everyone older. In later waves the two rose almost equally.</p></div>
+<h3 style="margin-top:22px">Rise in deaths during the winter 1889–90 wave</h3>
+<p class="cap"><span class="key"></span> Babies under one &nbsp; <span class="key hotk"></span> Everyone older</p>
+<div id="dots"></div>
+<p class="cap">How far deaths rose above what the season would normally bring. We noticed this only after the planned test failed, so treat it as a lead for someone to test, not a finding.</p>
 </div></section>
 
 <section class="band"><div class="in">
@@ -93,7 +106,7 @@ li{max-width:66ch;margin-bottom:.6em}ul{padding-left:20px}.src li{font-size:15px
 
 <section class="band white"><div class="in"><div class="two"><div>
 <h2>What this can't tell you</h2>
-<ul><li><b>What happened across Europe.</b> Three places is a very small test.</li><li><b>Why</b> the ages shifted. Immunity, a changing virus and the deaths of the frailest would all leave similar marks.</li><li><b>Which virus</b> it was. Death counts don't carry that information.</li><li><b>About whole countries.</b> Apart from Denmark these are big cities, which had fewer old people than the countryside.</li><li><b>The exact size</b> of each wave. It depends on the model of a normal year. The ranges shown cover chance variation but not that choice.</li></ul></div>
+<ul><li><b>What happened across Europe.</b> The full test by age rests on three places. The 17 extra cities only separate babies from everyone else.</li><li><b>Why</b> the ages shifted. Immunity, a changing virus and the deaths of the frailest would all leave similar marks.</li><li><b>Which virus</b> it was. Death counts don't carry that information.</li><li><b>About whole countries.</b> Apart from Denmark these are big cities, which had fewer old people than the countryside.</li><li><b>The exact size</b> of each wave. It depends on the model of a normal year. The ranges shown cover chance variation but not that choice.</li></ul></div>
 <div class="src"><h2>Where it comes from</h2>
 <ul><li>London deaths: W. Walker Hanlon, <a href="https://reshare.ukdataservice.ac.uk/855064/">Weekly Mortality by Cause of Death in London</a>, 2023.</li>
 <li>London population: London County Council Medical Officer of Health report, 1900, Wellcome Library.</li>
@@ -111,6 +124,8 @@ const mx=150;
 document.getElementById("ages").innerHTML=A.map(a=>`<div class="${a.hot?"hot":""}"><h3>${a.n}</h3>${a.v.map((v,i)=>{const l=Math.max(0,v[1]),h=Math.max(0,v[2]);return `<div class="r"><span>${W[i][2]}</span><div class="t"><i style="width:${Math.max(v[0],0)/mx*100}%"></i>${h>0?`<u style="left:${l/mx*100}%;width:${(h-l)/mx*100}%"></u>`:""}</div><b>${v[0]<0?"−":""}${Math.abs(v[0]).toFixed(0)}</b></div>`}).join("")}</div>`).join("");
 const C=[["Denmark",[35,27,44],[222,211,233],"1891–92"],["Berlin",[51,35,67],[82,67,96],"1891"],["Munich",[54,30,74],[56,33,76],"1892"],["Dresden, not counted",[77,42,107],[32,2,59],"1893"],["London, not counted",[34,28,40],[123,118,129],"1895"]];
 document.getElementById("cmp").innerHTML=C.map(c=>`<div><h3>${c[0]}</h3>${[["1889–90",c[1]],[c[3],c[2]]].map(([n,v],i)=>`<div class="r${i?" hot":""}"><span>${n}</span><div class="t"><i style="width:${v[0]/240*100}%"></i><u style="left:${v[1]/240*100}%;width:${(v[2]-v[1])/240*100}%"></u></div><b>${v[0]}</b></div>`).join("")}</div>`).join("");
+const Q=[["Stockholm", 24, 97], ["Paris", 23, 94], ["Brno", 47, 75], ["Amsterdam", 24, 72], ["Kraków", 41, 70], ["Oslo", 21, 54], ["Lyon", 14, 52], ["Budapest", 24, 51], ["St Petersburg", 14, 50], ["Dublin", 7, 49], ["Vienna", 6, 48], ["Liverpool", 13, 38], ["Edinburgh", 23, 34], ["Graz", 33, 34], ["Rome", 26, 18], ["Warsaw", 14, 18], ["Lviv", 23, 5]];
+document.getElementById("dots").innerHTML=Q.map(([n,a,b])=>`<div class="d" title="${n}: babies +${a}%, everyone older +${b}%"><span>${n}</span><div role="img" aria-label="babies up ${a}%, everyone older up ${b}%"><u style="left:${Math.min(a,b)}%;width:${Math.abs(a-b)}%"></u><i style="left:${a}%"></i><i class="o" style="left:${b}%"></i></div></div>`).join("")+`<div class="d ax"><span></span><div>${[0,25,50,75].map(v=>`<span style="left:${v}%">${v?"+":""}${v}%</span>`).join("")}</div></div>`;
 const s=document.getElementById("sky"),tip=document.getElementById("tip"),T=D.map(d=>+new Date(d[0]+"T12:00"));let X,Y;
 const draw=()=>{const w=s.clientWidth,h=s.clientHeight,b=26,t0=T[0],t1=T[T.length-1];s.setAttribute("viewBox",`0 0 ${w} ${h}`);
 X=t=>(t-t0)/(t1-t0)*w;Y=v=>h-b-v/4100*(h-b-22);

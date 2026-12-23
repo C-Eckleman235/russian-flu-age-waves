@@ -1,6 +1,6 @@
 # Confirmatory results (run 2026-12-22)
 
-Frozen protocol: `prereg/01-age-shift-across-waves.md`, deviations D1–D7. Code:
+Frozen protocol: `prereg/01-age-shift-across-waves.md`, deviations D1–D8. Code:
 `confirmatory.py`. Outputs: `data/results_rule.json` (primary),
 `results_fixed.json` (calendar windows), `results_rule_age0.json` (Danish
 infants as "age 0" only). London is exploratory and is not counted here.
@@ -85,6 +85,62 @@ and is non-analysable.
 - D4 mattered. With Danish "age 0" alone, first-wave infants come out at −2 and
   Denmark passes H2. The relabelling on 1 January 1892 would have produced a false pass.
 
-## Not done
+## Infant extension: 21 foreign cities (D2, rules in D8; run 2026-12-22)
 
-The infant-only extension to foreign cities (D2) has not been run.
+Secondary, reported apart from the primary H2 above. Code: `infant_extension.py`;
+outputs `data/results_infants_rule.json`, `results_infants_fixed.json`.
+
+**H2 is refuted here too, by the section 9 clause.** 17 of the 21 cities could be tested.
+**6 of 17** met the prediction (two thirds were needed) and first-wave infant excess was over
+20 per 10,000 in **11 of 17**, more than half.
+
+| City | first wave starts | first wave | highest later wave | H2 |
+|---|---|---|---|---|
+| Amsterdam | 1889-12-18 | +46 (+9 to +80) | +225 (+156 to +279) | not met |
+| Brünn | 1889-12-18 | +161 (+18 to +275) | +288 (+170 to +393) | not met |
+| Budapest | 1889-12-25 | +45 (+14 to +73) | +179 (+127 to +228) | not met |
+| Christiania | 1889-09-18 | −72 (−164 to +11) | +247 (+156 to +322) | met |
+| Dublin | 1890-01-01 | +16 (−36 to +59) | +50 (+11 to +83) | met |
+| Edinburgh | 1889-12-04 | +113 (+50 to +172) | +142 (+89 to +196) | not met |
+| Graz | 1890-01-15 | +131 (+21 to +234) | +166 (+69 to +250) | not met |
+| Krakau | 1889-12-25 | +61 (+8 to +110) | +106 (+28 to +171) | not met |
+| Lemberg | 1889-12-18 | +99 (−9 to +193) | +161 (+69 to +248) | not met |
+| Liverpool | 1889-12-18 | +11 (−15 to +33) | +97 (+52 to +137) | met |
+| Lyon | 1889-12-11 | +18 (−16 to +50) | +180 (+127 to +226) | met |
+| Paris | 1889-09-25 | +0 (−15 to +14) | +38 (+12 to +62) | met |
+| Rom | 1889-11-27 | +34 (+6 to +58) | +127 (+97 to +158) | not met |
+| St Petersburg | 1889-11-27 | +24 (−7 to +55) | +122 (+76 to +162) | not met |
+| Stockholm | 1889-12-11 | +26 (−7 to +56) | +186 (+121 to +244) | not met |
+| Warschau | 1889-10-09 | +52 (−9 to +109) | +243 (+162 to +329) | not met |
+| Wien | 1889-12-11 | +13 (−23 to +48) | +103 (+62 to +142) | met |
+
+Excess deaths under 1 per 10,000 infants, 95% intervals. City names as the journal prints them.
+Not testable: Copenhagen and Manchester (no first wave), Prague and Trieste (births not
+printed early enough to cover it).
+
+**How firm is that?**
+- *The failure to confirm is firm.* On calendar windows 6 of 16 meet it (5 of 15 without Copenhagen).
+- *The "over 20 in more than half" is not.* On calendar windows it is 7 of 16, which would
+  not refute. Only 2 of 17 intervals lie wholly above 20, and 2 wholly below.
+- *Two of the six passes are hollow.* In Paris and Christiania the rule's first wave is a small rise
+  in September–October 1889, before the pandemic arrived. Their real first waves come
+  out at about 38 and 39, so without that quirk it would be 4 of 17. We keep the 6 the rule gives.
+
+### Unplanned: infants against everyone else
+
+Looked at only after the result above, so it is a lead and not a test
+(`infant_exploratory.py`). In the winter 1889–90 wave, deaths under 1 rose by a median
+**23%** over expected and deaths at 1 and over by **50%**; the older group rose more in **15 of 17**
+cities. Across 81 later waves the medians were 28% and 30%, and the older group rose
+more in 48. So infants were not spared in the first wave, but they were hit less hard than
+everyone else, and that gap mostly closed later. The first wave here means the first
+one centred after 1 December 1889, a cut chosen after seeing the dates. In Warsaw it skips a
+longer wave from October 1889 and uses a small one in February–March.
+
+### What this does to the London comparison
+
+London's near-zero first-wave infant figure is less solid than we had written. On the same deaths it
+runs from about 0 to 34 per 10,000 depending on which years and weeks count as normal.
+With the German cities' wide intervals as well, "London differs from Germany" is suggested by
+these data, not shown. London and Denmark look alike for the over-60s, but not clearly for
+infants (Denmark 37, 3 to 70).
