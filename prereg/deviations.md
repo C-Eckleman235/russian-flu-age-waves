@@ -218,3 +218,19 @@ now meets the 90% bar (91.7%), so all five counted populations are in.
 
 **Had we seen results?** No waves had been dated and no excess computed for any
 of these cities when this was written and committed.
+
+## D7 — 2026-12-22: a crash fixed in the frozen code, after Berlin's output had been seen.
+
+**What happened.** On the first real run `confirmatory.py` analysed Berlin and then
+stopped with an error on the next city. Five city-years have no readable
+printed death rates, so no population (Breslau 1887, Hamburg 1887 and 1890, Munich 1889,
+Nuremberg 1887). The code passed those blanks into the interpolation instead of
+interpolating across them.
+
+**What changed.** One line: blank years are dropped before interpolating. This is
+what D6 already specified ("interpolated linearly between years"). No
+threshold, window, model or sample rule changed.
+
+**Had we seen results?** Yes, Berlin's, under both the rule-based and the fixed
+windows, plus the fixed-window wave dates for Munich. Berlin has no blank years, so the fix cannot change
+it, and we checked that its output is identical before and after.

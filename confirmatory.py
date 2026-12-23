@@ -22,7 +22,7 @@ def city_frame(city):
     x["days"] = [calendar.monthrange(t.year, t.month)[1] for t in x.date]
     p = pd.read_csv(os.path.join(HERE, "data", "city_population.csv")); p = p[p.city == city]
     mid = lambda ys: [pd.Timestamp(int(y), 7, 1).value for y in ys]; at = x.date.astype("datetime64[ns]").astype("int64")
-    tot = np.interp(at, mid(p.year), p.population); q = p.dropna(subset=["infants"])
+    r = p.dropna(subset=["population"]); tot = np.interp(at, mid(r.year), r.population); q = p.dropna(subset=["infants"])
     s = pd.read_csv(os.path.join(HERE, "data", "city_age_1890.csv"), comment="#").set_index("city")
     c = s.loc["dresden_leipzig_chemnitz" if city == "Dresden" else city]
     sh = lambda b: (c["m_" + b] + c["f_" + b]) / c.total
