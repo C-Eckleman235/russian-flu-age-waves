@@ -1,0 +1,209 @@
+# Deviations from preregistration
+
+Each entry: what changed, why, and whether we had seen results when we decided.
+
+---
+
+## D1 — 2026-12-18: disclosure, not a method change. Denmark's third wave is not a blind test of H1.
+
+**What happened.** After freezing `prereg-age-shift-across-waves-v1`, we
+identified PandemiX's Danish daily series as a candidate population, then
+checked whether its age structure had already been published. It has, in part:
+
+> Pedersen RK, Ingholt MM, Van Wijhe M, Andreasen V, Simonsen L. Identifying
+> signature features of epidemic diseases from 19th century all-cause mortality
+> data. *Am J Epidemiol.* 2025;194(2):460–468.
+> [doi:10.1093/aje/kwae187](https://doi.org/10.1093/aje/kwae187)
+
+They report the December 1891 – February 1892 Danish episode as influenza with
+excess "with the greatest burden among those 60 years or older", their Gaussian
+mixture cluster F, across all counties.
+
+**Why it matters.** H1 and H3 predict exactly that for later waves. So for
+**Denmark's 1891–92 wave specifically**, the direction of the result was in the
+literature before we tested it. It is not an out-of-sample confirmation.
+
+**What changes.** Nothing in the specification, the sample rules, the age
+schema or the thresholds. Denmark stays in, estimated by the frozen method.
+What changes is the *reporting*: Denmark's 1891–92 wave will be labelled as
+**anticipated by prior work** wherever H1 and H3 counts are presented, and the
+two-thirds thresholds will also be reported with Denmark excluded, so a reader
+can see whether the result survives without it.
+
+**Had we seen results?** Not ours. We had seen their published classification
+of that one Danish episode, which is why this entry exists. We had not computed
+any age-specific excess from the Danish data when this was written, and still
+had not when it was committed.
+
+**What remains genuinely out of sample in Denmark**, and why this is a
+complement to their work rather than a duplication of it:
+
+- **They found no first wave.** In their words, "our method did not reveal
+  major excess mortality during the first 2 waves in winter 1889/90 and summer
+  1891." Their unit is a *crisis* passing a z > 3 threshold; ours is excess
+  measured in a pre-specified window whether or not it crosses a threshold. H2,
+  about infants in the first wave, is therefore untouched by their result.
+- **They do not mention 1893–94.** Our W4 is out of sample.
+- **They never compare waves.** Their only cross-episode comparison is that
+  1900 "was comparable to the 1891/92 pandemic."
+- **They report no age-specific rates per population at risk** — only each
+  band's share of excess and percent above baseline. Their single per-100,000
+  figure is all-ages. H1, which is about the *rate* tripling, is not answerable
+  from their output.
+- **Their age bands differ and are coarser**: infants-with-stillbirths, 1–14,
+  15–39, 40–60, 60+. `1–14` merges our 1–5 with most of 5–20, and `15–39`
+  straddles our 5–20/20–40 boundary, so their bands cannot be aligned with
+  London, Germany or Switzerland. Ours can.
+- **They pool stillbirths with age 0** because the parish records do not always
+  distinguish them. The published CSV does carry a separate `Stillborn`
+  column, and we exclude it — but their stated reason is about the *source*
+  records, so our infant counts may carry the same contamination. This is a
+  limitation we inherit, not one we have fixed, and it will be stated with the
+  H2 result.
+
+---
+
+## D2 — 2026-12-18: a pre-specified extension of H2 to infant-only cities
+
+**What happened.** Counting the city cells in the already-OCR'd KGA foreign
+weekly tables showed they carry about 25 European cities — London, Paris,
+Copenhagen, Vienna, St Petersburg, Amsterdam, Stockholm, Brussels, Budapest,
+Warsaw, Dublin, Rome, Moscow and others — weekly, across every wave.
+
+These fail inclusion rule 1, which demands deaths by **age group**: the foreign
+table gives total deaths, deaths **under 1 year**, and causes. Two age
+categories, not six. They are therefore correctly excluded from H1 and H3.
+
+**The extension.** H2 concerns infants alone, and "deaths under 1 year" is
+exactly its numerator. The same table prints weekly **live births**, from
+which an infant denominator can be built. So H2 — and only H2 — can be tested
+in roughly 25 cities instead of four.
+
+**Pre-specified now, before any of it is computed:**
+
+- This is **secondary**, reported separately from the primary H2 count over
+  the four full-schema populations. The primary test is unchanged.
+- Inclusion: a city must appear on at least 100 of the OCR'd foreign pages,
+  must have readable under-1 and birth columns, and must pass the same 90 %
+  arithmetic-check floor.
+- Denominator: the infant population approximated as the sum of live births
+  over the preceding 52 weeks, with the approximation stated and its effect
+  on wave-to-wave *ratios* argued to be second-order, since the same
+  approximation applies to both waves being compared.
+- Prediction, same as H2: first-wave infant excess below 20 per 10,000, and at
+  least double that in the highest later wave, in at least two thirds of
+  qualifying cities.
+- If the birth column proves too unreliable to OCR, this extension is dropped
+  entirely and reported as dropped, not replaced with a different denominator.
+
+**Had we seen results?** No. No excess of any kind has been computed from the
+foreign weekly tables. What had been looked at is which city names appear and
+on how many pages, which inclusion rule 1 and the protocol's "what counts as
+touching the data" both permit.
+
+---
+
+## D3 — 2026-12-22: Switzerland is a methods check, not a confirmatory population.
+
+**What happened.** Section 4 listed Switzerland as "expected to qualify". It
+does not. The 15-city age-specific series in Suter et al.'s repository starts
+on 29 December 1889, so it has **no pre-pandemic years**, and inclusion rule 2
+requires three. The protocol says the rules fix the list, not the expectation,
+so the rule wins.
+
+**What changes.** Switzerland is left out of every H1, H2 and H3 count. It
+keeps the job it was brought in for: checking that we implement Suter et al.'s
+method correctly, which we do (their published monthly values reproduce
+exactly). Any Swiss age-by-wave estimate will be reported separately, labelled
+as having no pre-pandemic baseline.
+
+**Knock-on.** D2 refers to "the four full-schema populations". That number
+was an expectation too. The count is whatever passes the section 4 rules.
+
+**Had we seen results?** No age-specific excess had been computed for
+Switzerland or for any other confirmatory population.
+
+---
+
+## D4 — 2026-12-22: Danish infant deaths change definition on 1 January 1892.
+
+**What happened.** The Danish file has a "No age" column. Its yearly total is
+steady near 2,800 through 1891 and drops to 623 in 1892. In the same step,
+deaths at age 0 rise from 6,411 to 8,653. The two together barely move
+(9,230 in 1891, 9,276 in 1892). So before 1892 most "No age" deaths appear to
+be infants, and from 1892 they are filed under age 0.
+
+**Why it matters.** Taken at face value, Danish infant mortality jumps by about
+a third between the first wave and the later ones. That would push H2 towards
+a false positive.
+
+**Disclosure.** To diagnose this we looked at raw Danish deaths by year
+(1878–1899) for ages 0, 1–4 and 60+, and at monthly totals and age-0 counts for
+October 1889 – April 1890 and July 1891 – June 1892. Those months include
+waves. No expected deaths, no excess and no wave dates were computed from
+them, but the choice below is not blind to the raw counts.
+
+**Decision (2026-12-22, agreed with Connor before any excess was computed).**
+Danish infants are "age 0" plus "No age", in every year. About 600 "No age"
+deaths a year after 1892 are probably not infants, and this puts them in the
+infant band throughout, so the definition is at least the same in every wave.
+H2 is also reported with Denmark left out, and with Danish age 0 alone.
+
+---
+
+## D5 — 2026-12-22: Dresden and Nuremberg are reported separately.
+
+**Dresden** has no age-specific census figure of its own: the 1890 table pools
+it with Leipzig and Chemnitz. It fails rule 3 as written. It is left out of the
+H1-H3 counts and reported separately, using the pooled age split.
+
+**Nuremberg** passes the rules on paper, but the source prints no 1890 table
+for it, so most of its first wave is missing and there is nothing to compare
+later waves with. It is left out of the H1-H3 counts, as non-analysable, not as
+a failure.
+
+**Had we seen results?** No excess had been computed for either.
+
+---
+
+## D6 — 2026-12-22: details the protocol left open, fixed before running.
+
+None of these had been tried on any confirmatory population when written.
+
+- **Populations in the count:** Berlin, Munich, Hamburg, Breslau, Denmark, so
+  long as each still passes rule 4 with its last pages in. With five, "two
+  thirds" means four. One that has no first wave, or no later wave, under
+  section 7 is non-analysable and the denominator shrinks.
+- **Resolution:** monthly for cities, weekly for Denmark.
+- **Offset:** log(population x days in the period), because months differ in
+  length. Monthly dates are placed on the 15th.
+- **City totals:** mid-year population from inverting the printed rates, using
+  whichever annualisation convention gives the lower scatter within the year,
+  interpolated linearly between years.
+- **City age split, 40-60 and 60+:** the city's own 1890 census shares, held
+  constant. H1 compares a city with itself, so the split cancels unless it
+  drifted.
+- **City 20-40 (H4 only):** the census gives 15-40; it is scaled by Berlin's
+  1890 ratio of 20-40 to 15-40 (0.814).
+- **City 1-5 and 5-20:** no usable denominator. Total population is the offset
+  and no rate is reported.
+- **City infants:** live births in the calendar year less 0.67 x infant
+  deaths in the same year (the usual person-years approximation for high
+  infant mortality), placed at mid-year and interpolated.
+- **Breslau 1891:** all-age deaths are the sum of the ages, not the printed
+  preliminary totals. Elsewhere all-age deaths are the printed total.
+- **Baseline:** exactly section 6. Every section 7 wave, including any before
+  October 1889, is removed with two periods either side.
+- **H1 when the first-wave 60+ excess is zero or negative:** the ratio is
+  undefined. It counts as met if the highest later rate is positive, and is
+  flagged.
+- **H2, "at least double":** highest later infant rate greater than
+  2 x max(first-wave rate, 0), and positive.
+- **H3:** 60+ excess over all-age excess, first wave against all later waves
+  pooled. If the first wave's all-age excess is not positive, non-analysable.
+- **Bootstrap:** 1,000 draws; each resamples the baseline rows, refits, and
+  draws negative-binomial counts around the refitted expectation.
+- **Fixed windows (sensitivity):** a month belongs if 15 or more of its days
+  fall inside the window.
+
+confirmatory.py sha256 at this point: 1e5ab6489ee388a2b0410fe7ac3c3e3892f462af2df9d67af1fe9d053b220bf9

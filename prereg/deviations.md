@@ -125,7 +125,7 @@ Switzerland or for any other confirmatory population.
 
 ---
 
-## D4 — 2026-12-22: Danish infant deaths change definition on 1 January 1892. DECISION PENDING.
+## D4 — 2026-12-22: Danish infant deaths change definition on 1 January 1892.
 
 **What happened.** The Danish file has a "No age" column. Its yearly total is
 steady near 2,800 through 1891 and drops to 623 in 1892. In the same step,
@@ -143,5 +143,65 @@ October 1889 – April 1890 and July 1891 – June 1892. Those months include
 waves. No expected deaths, no excess and no wave dates were computed from
 them, but the choice below is not blind to the raw counts.
 
-**Decision.** Not yet made. `ocr_harness/denmark_series.py` keeps "No age" in
-its own column so that nothing is decided by default.
+**Decision (2026-12-22, agreed with Connor before any excess was computed).**
+Danish infants are "age 0" plus "No age", in every year. About 600 "No age"
+deaths a year after 1892 are probably not infants, and this puts them in the
+infant band throughout, so the definition is at least the same in every wave.
+H2 is also reported with Denmark left out, and with Danish age 0 alone.
+
+---
+
+## D5 — 2026-12-22: Dresden and Nuremberg are reported separately.
+
+**Dresden** has no age-specific census figure of its own: the 1890 table pools
+it with Leipzig and Chemnitz. It fails rule 3 as written. It is left out of the
+H1-H3 counts and reported separately, using the pooled age split.
+
+**Nuremberg** passes the rules on paper, but the source prints no 1890 table
+for it, so most of its first wave is missing and there is nothing to compare
+later waves with. It is left out of the H1-H3 counts, as non-analysable, not as
+a failure.
+
+**Had we seen results?** No excess had been computed for either.
+
+---
+
+## D6 — 2026-12-22: details the protocol left open, fixed before running.
+
+None of these had been tried on any confirmatory population when written.
+
+- **Populations in the count:** Berlin, Munich, Hamburg, Breslau, Denmark, so
+  long as each still passes rule 4 with its last pages in. With five, "two
+  thirds" means four. One that has no first wave, or no later wave, under
+  section 7 is non-analysable and the denominator shrinks.
+- **Resolution:** monthly for cities, weekly for Denmark.
+- **Offset:** log(population x days in the period), because months differ in
+  length. Monthly dates are placed on the 15th.
+- **City totals:** mid-year population from inverting the printed rates, using
+  whichever annualisation convention gives the lower scatter within the year,
+  interpolated linearly between years.
+- **City age split, 40-60 and 60+:** the city's own 1890 census shares, held
+  constant. H1 compares a city with itself, so the split cancels unless it
+  drifted.
+- **City 20-40 (H4 only):** the census gives 15-40; it is scaled by Berlin's
+  1890 ratio of 20-40 to 15-40 (0.814).
+- **City 1-5 and 5-20:** no usable denominator. Total population is the offset
+  and no rate is reported.
+- **City infants:** live births in the calendar year less 0.67 x infant
+  deaths in the same year (the usual person-years approximation for high
+  infant mortality), placed at mid-year and interpolated.
+- **Breslau 1891:** all-age deaths are the sum of the ages, not the printed
+  preliminary totals. Elsewhere all-age deaths are the printed total.
+- **Baseline:** exactly section 6. Every section 7 wave, including any before
+  October 1889, is removed with two periods either side.
+- **H1 when the first-wave 60+ excess is zero or negative:** the ratio is
+  undefined. It counts as met if the highest later rate is positive, and is
+  flagged.
+- **H2, "at least double":** highest later infant rate greater than
+  2 x max(first-wave rate, 0), and positive.
+- **H3:** 60+ excess over all-age excess, first wave against all later waves
+  pooled. If the first wave's all-age excess is not positive, non-analysable.
+- **Bootstrap:** 1,000 draws; each resamples the baseline rows, refits, and
+  draws negative-binomial counts around the refitted expectation.
+- **Fixed windows (sensitivity):** a month belongs if 15 or more of its days
+  fall inside the window.
