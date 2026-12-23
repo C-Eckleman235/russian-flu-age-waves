@@ -75,7 +75,7 @@ So the all-cause series stop around 1891, while the **influenza-death and age ta
 
 Any OCR of Schmid's tables must sum to those. That's published ground truth without needing a full replication — a rare luxury.
 
-**But the better first OCR target is a KGA page**, for two reasons: it's the job we actually face at scale (35 dense two-page spreads), and it comes with *two* independent checks — the printed row and column totals on every page, and Connor's Chicago plain-text file, which is Google's OCR of the same volume and can be diffed against ours. Schmid's Tafel XVI is also a **graphical plate**, i.e. charts with rotated labels, which is the hardest possible OCR target and not representative. Schmid's in-text numeric tables in Chapter VIII are the fair test there.
+**But the better first OCR target is a KGA page**, for two reasons: it's the job we actually face at scale (35 dense two-page spreads), and it comes with *two* independent checks — the printed row and column totals on every page, and the Chicago plain-text file, which is Google's OCR of the same volume and can be diffed against ours. Schmid's Tafel XVI is also a **graphical plate**, i.e. charts with rotated labels, which is the hardest possible OCR target and not representative. Schmid's in-text numeric tables in Chapter VIII are the fair test there.
 
 ## New source this turn
 

@@ -1,0 +1,4 @@
+# Keep bytes exactly as committed, so the pre-registration hashes and timestamps verify on any system
+* text=auto eol=lf
+*.ots binary
+*.jpg binary

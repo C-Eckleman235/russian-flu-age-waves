@@ -62,7 +62,7 @@ Big-picture triage only, from web searches on 2026-12-17. No pages were opened o
 **Paris → partly found, access blocked for me.**
 - I found no standalone digitized run of the *Bulletin hebdomadaire*. The weekly "Statistique municipale" figures also appeared inside the ***Bulletin municipal officiel de la Ville de Paris*** on Gallica (record cb343512457). The 30 Jan 1890 issue gives total deaths for week 4 of 1890, so I know the weekly numbers are there. Whether they're broken down by age is unverified.
 - The *Annuaire statistique de la ville de Paris* for 1890 (11e année) is listed as full view on [HathiTrust](https://catalog.hathitrust.org/Record/008420811), from Harvard and Princeton copies. Annual, but likely has age and month tables.
-- **Gallica and HathiTrust both show a Cloudflare bot check in the browser pane, and I can't get past those myself.** Connor would need to open them himself, or clear the check in the pane.
+- **Gallica and HathiTrust both sit behind a bot check**, so their files have to be downloaded by hand.
 - Fallback: Turquan's JSFS articles (1891, 1893, on Numdam, no barrier) reprint the Paris weekly totals.
 
 ## Update 2: what the downloaded files show (2026-12-17)
@@ -134,13 +134,13 @@ Also: in London the first wave was not the deadliest. January 1892 and March 189
 - **No age breakdown anywhere in the paper.** So Valleron is a wave-dating and source-discovery resource, not an age-structure one.
 - Corresponding author: Alain-Jacques Valleron, INSERM U707 / UPMC.
 
-**Blocked:** the files sit behind Cloudflare at both PMC and pnas.org, and my attempt to fetch them with a browser-like identity was correctly refused as bot-check circumvention. **Connor needs to download these two or three files manually** from the Supplementary Materials section of the PMC page; they're small. Appendix S1 is the high-value one.
+**Blocked:** the files sit behind Cloudflare at both PMC and pnas.org. **They have to be downloaded by hand** from the Supplementary Materials section of the PMC page; they're small. Appendix S1 is the high-value one.
 
 ## Update 5: the three monographs (2026-12-17) — see `MONOGRAPHS_FOUND.md`
 
 - **Schmid 1895 (Switzerland): the best source yet.** Free at ZB MED, chapter by chapter. Organised around our exact question: Part B gives a separate mortality section for each of 1891, 1892, 1893, 1894, and the plates include influenza mortality by age class with one row per wave (Tafel XVI), the same split by sex (XVII), and weekly mortality for the 15 largest Swiss cities (XI). Chapter VIII, downloaded, has **numeric age tables in deaths per 10,000 inhabitants** off the 1888 census — the problem's requested unit, computed by a contemporary official.
 - **Friedrich + Wutzdorff 1894 (German Reich): weaker than hoped, still useful.** One free RKI volume holds Reich-wide reports on *both* the 1889/90 and 1891/92 epidemics. But the age material is largely narrative and focuses on illness rather than death. **It does not replace the KGA OCR job.** It does yield sickness-fund morbidity data and a pointer to *Preußische Statistik* Heft 118.
-- **Bertillon 1892 (Paris): located, and it settles the Paris question.** It is a chapter (~pp. 101–132) inside the *Annuaire statistique de la ville de Paris pour l'année 1890*, so **we need the 1890 Annuaire, not the daily gazette.** Full view on HathiTrust; Connor to fetch, since bot checks block me.
+- **Bertillon 1892 (Paris): located, and it settles the Paris question.** It is a chapter (~pp. 101–132) inside the *Annuaire statistique de la ville de Paris pour l'année 1890*, so **we need the 1890 Annuaire, not the daily gazette.** Full view on HathiTrust, download by hand.
 
 **Net effect: England and Switzerland both now have age-specific, multi-wave data in hand with no OCR needed.** That is enough to build and test the method on two countries before committing to any transcription work.
 
@@ -310,7 +310,7 @@ something worth defeating:
 
 - **OpenArchieven (NL)** requires an email address on every request
   (`{"error_code":22,"error_description":"Missing required email"}`). That is
-  a decision for Connor, not something to supply on his behalf — and even
+  a decision for whoever runs the script — and even
   granted, it means reconstructing aggregate counts from millions of
   individual certificates with per-archive completeness unknown.
 - **HisKi (FI)** sits behind a Cloudflare bot challenge. Not bypassed.

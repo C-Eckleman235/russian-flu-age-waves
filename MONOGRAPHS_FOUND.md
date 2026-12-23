@@ -56,7 +56,7 @@ The OCR'd Fraktur may also be hiding tables my bracket-matching missed, so the a
 
 "La grippe à Paris et dans quelques autres villes de France et de l'étranger en 1889–1890" is **not a standalone book**. It is a chapter in the ***Annuaire statistique de la ville de Paris pour l'année 1890*** (Imprimerie Municipale, Paris 1892), at roughly **pp. 101–132** (one citation says 97–131; some give the title as "grandes villes").
 
-That resolves the Paris problem: **we need the 1890 Annuaire, not the daily municipal gazette.** It's listed as full view on [HathiTrust](https://catalog.hathitrust.org/Record/008420811) from Harvard and Princeton copies. **Not downloaded** — HathiTrust blocks me with a bot check, so Connor needs to pull it.
+That resolves the Paris problem: **we need the 1890 Annuaire, not the daily municipal gazette.** It's listed as full view on [HathiTrust](https://catalog.hathitrust.org/Record/008420811) from Harvard and Princeton copies. **Not downloaded**: HathiTrust has a bot check, so it has to be fetched by hand.
 
 Note the title says "and some other cities of France and abroad," so this one chapter may carry several cities, and Bertillon had Paris's full age-of-death records behind him.
 
@@ -81,7 +81,7 @@ So Paris has age-specific excess for the first wave, in the right units, plus a 
 | **Schmid, Switzerland** | **all five** | **by age class, per 10,000** | **downloaded (part)** |
 | KGA weekly volumes | all | 10 brackets, monthly | indexed, needs OCR |
 | Friedrich + Wutzdorff, Germany | 1889/90 + 1891/92 | narrative, some figures | downloaded |
-| Bertillon, Paris | 1889–90 only | unknown, likely good | **Connor to fetch** |
+| Bertillon, Paris | 1889–90 only | unknown, likely good | **fetch by hand** |
 | Valleron S1, 96 cities | wave 1 only | none | downloaded |
 
 Two countries (England, Switzerland) now have age-specific multi-wave data in hand with no OCR required at all.

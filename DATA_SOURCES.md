@@ -1,8 +1,8 @@
 # Data sources and attribution
 
-Every source below is cited as its provider asks. **No third-party data is
-redistributed in this repository.** Everything we download lives in
-`Downloaded Sources/`, which is gitignored; the scripts fetch or read it from
+Every source below is cited as its provider asks. **No downloaded data file is
+redistributed in this repository**; it holds only our transcriptions and figures we worked out
+from the sources. Everything we download lives in `Downloaded Sources/`, which is gitignored; the scripts fetch or read it from
 the paths and URLs recorded here, so the analysis reproduces without us
 re-hosting anyone else's work.
 
@@ -38,7 +38,8 @@ account; the files are at
 > Hanlon WW (2023). *Weekly Mortality by Cause of Death in London, 1870–1939*.
 > UK Data Service. [10.5255/UKDA-SN-855064](https://reshare.ukdataservice.ac.uk/855064/)
 
-Open access, no registration required.
+CC BY 4.0, no registration required. `writeup/london_weekly.json` and `excess_london_*.json` are derived
+from it: weekly totals, and expected and excess deaths from our model.
 
 ## Suter, Devos, Matthes and Staub — Switzerland
 
@@ -63,6 +64,9 @@ Accompanies:
 > data. *Am J Epidemiol.* 2025;194(2):460–468.
 > [doi:10.1093/aje/kwae187](https://doi.org/10.1093/aje/kwae187)
 
+The repository states no licence, so we don't copy its files. To rerun Denmark, save its daily deaths file as
+`Downloaded Sources/pandemix/entire.csv` and run `python ocr_harness/denmark_series.py`.
+
 See [prereg/deviations.md](prereg/deviations.md) D1 for what their published
 results mean for the blindness of our Danish tests.
 
@@ -71,8 +75,9 @@ results mean for the blindness of our Danish tests.
 > *Veröffentlichungen des Kaiserlichen Gesundheitsamtes*, digitised by the
 > Bayerische Staatsbibliothek, [digitale-sammlungen.de](https://www.digitale-sammlungen.de/).
 
-Public domain scans, served over IIIF. Page images are fetched on demand by
-the OCR harness and are not committed; **our own OCR output is**, in
+The library marks the scans "no copyright, non-commercial use only"
+([NoC-NC 1.0](https://rightsstatements.org/vocab/NoC-NC/1.0/)). Page images are fetched on demand by
+the OCR harness and are not committed, apart from one cropped table in `writeup/`; **our own OCR output is**, in
 `ocr_harness/runs/`, since that is work we did.
 
 ## London County Council Medical Officer of Health — London denominators

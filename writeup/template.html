@@ -32,6 +32,9 @@ li{max-width:66ch;margin-bottom:.6em}ul{padding-left:20px}.src li{font-size:15px
 .d{display:grid;grid-template-columns:112px 1fr;gap:12px;align-items:center;height:28px;font-size:14px}.d div{position:relative;height:100%;border-left:1px solid var(--soft)}
 .d u{position:absolute;top:50%;height:2px;margin-top:-1px;background:var(--line)}.d i,.key{width:12px;height:12px;border-radius:50%;background:var(--sil)}.d i{position:absolute;top:50%;margin:-6px 0 0 -6px;box-shadow:0 0 0 2px var(--panel)}.key{display:inline-block;vertical-align:-1px}.d i.o,.hotk{background:var(--red)}
 .ax{height:22px}.ax div{border:0}.ax div span{position:absolute;transform:translateX(-50%);color:var(--soft)}
+details{border-top:1px solid var(--line);padding:4px 0}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:700;padding:12px 0;font-size:19px}summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.apx .r{grid-template-columns:112px 1fr 44px}.apx .t{border:0}.apx .t i{border-radius:0}.apx .t s{position:absolute;top:-6px;bottom:-6px;width:1px;background:var(--soft)}.apx .hot .t i{background:var(--red)}
+.fc .d{grid-template-columns:66px 1fr;height:24px}.fc .d div{border:0}.fc .d i{box-shadow:0 0 0 2px var(--bg)}.fc .d s{position:absolute;top:0;bottom:0;width:1px;background:var(--soft)}
 </style></head><body>
 <header class="band top"><div class="in">
 <h1>The pandemic that kept coming back</h1>
@@ -98,7 +101,7 @@ li{max-width:66ch;margin-bottom:.6em}ul{padding-left:20px}.src li{font-size:15px
 <div class="two"><p>Germany's Imperial Health Office published deaths by city every week, and by age every month for a smaller group of cities. The volumes are scanned and free to view, but the figures were locked in pictures of tables. We used text-recognition software to read hundreds of pages.</p>
 <p>Software misreads old print, so every row is checked. The clerks printed totals beside their figures, which means a wrong digit gives itself away. Here is Hamburg at the start of 1890.</p></div>
 <figure><div class="scroll"><img alt="Scanned table rows for Hamburg, January to April 1890, showing births, deaths and deaths by age" src="data:image/jpeg;base64,@@IMG@@"></div>
-<figcaption><p class="sum">January: 369 + 103 + 125 + 16 + 30 + 9 + 25 + 92 + 96 + 206 + 219 + 60 = 1,350 ✓</p><p class="cap">The twelve age columns add up to the printed total of 1,350 deaths. Scan: Bayerische Staatsbibliothek.</p></figcaption></figure>
+<figcaption><p class="sum">January: 369 + 103 + 125 + 16 + 30 + 9 + 25 + 92 + 96 + 206 + 219 + 60 = 1,350 ✓</p><p class="cap">The twelve age columns add up to the printed total of 1,350 deaths. Scan: Bayerische Staatsbibliothek, <a href="https://rightsstatements.org/vocab/NoC-NC/1.0/">no copyright, non-commercial use only</a>.</p></figcaption></figure>
 <div class="three"><div><h3>The printers slipped too</h3><p>In September 1890 the Berlin table prints 23 where the row and column totals both require 33. The typo has been there since 1891.</p></div>
 <div><h3>Denmark moved its babies</h3><p>On 1 January 1892 about 2,200 Danish deaths a year jump from "age unknown" to "under one". Missed, that would have made Denmark pass the babies prediction, which it really fails.</p></div>
 <div><h3>We checked the method</h3><p>A Swiss team studied this pandemic in 2024. Running their recipe on their data gave us all 1,152 of their published values, exactly.</p></div></div>
@@ -116,6 +119,12 @@ li{max-width:66ch;margin-bottom:.6em}ul{padding-left:20px}.src li{font-size:15px
 <li>Danish deaths: <a href="https://github.com/PandemiXCenter/SignatureFeatures19thCentury">PandemiX Center</a>, Roskilde University. The earlier study: Pedersen and others, <a href="https://doi.org/10.1093/aje/kwae187">American Journal of Epidemiology, 2025</a>.</li>
 <li>The question itself: <a href="https://historyproblems.com/p/russian-flu">historyproblems.com</a>.</li></ul>
 <p class="cap">A hobby project by Connor Eickelman, working with Claude.</p></div></div></div></section>
+<section class="band"><div class="in">
+<h2>Appendix: every place, every wave</h2>
+<p>Extra deaths for every 10,000 people of each age, as in the London chart. The wave dates come from our rule, so they differ from place to place.</p>
+<div id="apx"></div>
+<p class="cap" style="margin-top:16px">Thin lines show the 95% range. A bar to the left of the line means fewer deaths than expected. Each place has its own scale, so compare the numbers between places and not the bar lengths. The German cities' census tables don't split out ages 1 to 5 and 5 to 20, so those groups are missing there.</p>
+</div></section>
 <div id="tip"></div>
 <script>{
 const D=@@DATA@@,A=@@AGES@@;
@@ -126,6 +135,11 @@ const C=[["Denmark",[35,27,44],[222,211,233],"1891–92"],["Berlin",[51,35,67],[
 document.getElementById("cmp").innerHTML=C.map(c=>`<div><h3>${c[0]}</h3>${[["1889–90",c[1]],[c[3],c[2]]].map(([n,v],i)=>`<div class="r${i?" hot":""}"><span>${n}</span><div class="t"><i style="width:${v[0]/240*100}%"></i><u style="left:${v[1]/240*100}%;width:${(v[2]-v[1])/240*100}%"></u></div><b>${v[0]}</b></div>`).join("")}</div>`).join("");
 const Q=[["Stockholm", 24, 97], ["Paris", 23, 94], ["Brno", 47, 75], ["Amsterdam", 24, 72], ["Kraków", 41, 70], ["Oslo", 21, 54], ["Lyon", 14, 52], ["Budapest", 24, 51], ["St Petersburg", 14, 50], ["Dublin", 7, 49], ["Vienna", 6, 48], ["Liverpool", 13, 38], ["Edinburgh", 23, 34], ["Graz", 33, 34], ["Rome", 26, 18], ["Warsaw", 14, 18], ["Lviv", 23, 5]];
 document.getElementById("dots").innerHTML=Q.map(([n,a,b])=>`<div class="d" title="${n}: babies +${a}%, everyone older +${b}%"><span>${n}</span><div role="img" aria-label="babies up ${a}%, everyone older up ${b}%"><u style="left:${Math.min(a,b)}%;width:${Math.abs(a-b)}%"></u><i style="left:${a}%"></i><i class="o" style="left:${b}%"></i></div></div>`).join("")+`<div class="d ax"><span></span><div>${[0,25,50,75].map(v=>`<span style="left:${v}%">${v?"+":""}${v}%</span>`).join("")}</div></div>`;
+const AP=@@APX@@,FC=@@FOR@@;
+document.getElementById("apx").innerHTML=AP.map(p=>{const z=p.a.flatMap(a=>a[1].flat()),lo=Math.min(0,...z),hi=Math.max(...z),x=v=>(v-lo)/(hi-lo)*100;
+return `<details class="apx"><summary>${p.n}</summary>${p.note?`<p>${p.note}</p>`:""}<div class="ages">${p.a.map(([n,v])=>`<div class="${n=="Under 1"||n=="Over 60"?"hot":""}"><h3>${n}</h3>${v.map((e,i)=>`<div class="r"><span>${p.w[i]}</span><div class="t"><i style="left:${x(Math.min(0,e[0]))}%;width:${Math.abs(x(e[0])-x(0))}%"></i><s style="left:${x(0)}%"></s><u style="left:${x(e[1])}%;width:${x(e[2])-x(e[1])}%"></u></div><b>${e[0]<=-.5?"−":""}${Math.abs(e[0]).toFixed(0)}</b></div>`).join("")}</div>`).join("")}</div></details>`}).join("")
++(()=>{const z=FC.flatMap(c=>c[1].flatMap(w=>w.slice(1))),lo=Math.min(0,...z),hi=Math.max(...z),x=v=>(v-lo)/(hi-lo)*100,sg=v=>(v<0?"−":"+")+Math.abs(v)+"%",M="Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+return `<details class="fc"><summary>17 foreign cities, babies against everyone older</summary><p>These records only separate babies from everyone else. Each row is one wave, labelled by the month it began, and shows how far deaths rose above normal. This is the unplanned comparison from earlier, so the same caution applies.</p><p class="cap"><span class="key"></span> Babies under one &nbsp; <span class="key hotk"></span> Everyone older &nbsp; The upright line is no change; the scale runs from ${sg(lo)} to ${sg(hi)}.</p><div class="ages">${FC.map(([n,w])=>`<div><h3>${n}</h3>${w.map(([d,a,b])=>`<div class="d" title="Babies ${sg(a)}, everyone older ${sg(b)}"><span>${M[+d.slice(5)-1]} ${d.slice(0,4)}</span><div role="img" aria-label="babies ${sg(a)}, everyone older ${sg(b)}"><s style="left:${x(0)}%"></s><u style="left:${x(Math.min(a,b))}%;width:${x(Math.max(a,b))-x(Math.min(a,b))}%"></u><i style="left:${x(a)}%"></i><i class="o" style="left:${x(b)}%"></i></div></div>`).join("")}</div>`).join("")}</div></details>`})();
 const s=document.getElementById("sky"),tip=document.getElementById("tip"),T=D.map(d=>+new Date(d[0]+"T12:00"));let X,Y;
 const draw=()=>{const w=s.clientWidth,h=s.clientHeight,b=26,t0=T[0],t1=T[T.length-1];s.setAttribute("viewBox",`0 0 ${w} ${h}`);
 X=t=>(t-t0)/(t1-t0)*w;Y=v=>h-b-v/4100*(h-b-22);

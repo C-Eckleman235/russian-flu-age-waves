@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it, and cite the original sources in DATA_SOURCES.md."
+title: "Did the ages most at risk change between waves of the Russian flu, 1889-1895?"
+type: dataset
+authors:
+  - family-names: Eickelman
+    given-names: Connor
+repository-code: "https://github.com/C-Eckleman235/russian-flu-age-waves"
+date-released: 2026-12-22

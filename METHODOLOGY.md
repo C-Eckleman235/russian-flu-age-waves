@@ -1,5 +1,7 @@
 # Methodology: age-specific excess mortality by wave
 
+_Working notes from before the confirmatory run. For the outcome see [RESULTS.md](RESULTS.md)._
+
 Implemented in `excess_model.py`; tested on London (Hanlon), which needs no OCR.
 **London is exploratory.** Its answer was examined before anything was pre-registered, so it
 generates the hypothesis that the other cities will be used to test, not confirm.

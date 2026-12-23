@@ -94,7 +94,7 @@ Scoring held steady as more pages landed: **709/717 = 98.9%** at 11 pages.
 
 # OCRia-nano: fast, and genuinely impressive for its size — but not accurate enough
 
-Ran LiteParse 2.26.0 with `ocria-nano` on the Berlin 1890 page, on the laptop's CPU.
+Ran LiteParse 2.26.0 with `ocria-nano` on the Berlin 1890 page, on an ordinary laptop CPU.
 
 **Speed: 10.6 seconds.** Against 130 s/page for PaddleOCR-VL on a T4. That is **12× faster,
 on a CPU, from a model roughly 1/28th the size.** It even ships a table model
@@ -117,7 +117,7 @@ token count matches the colspan (recoverable by splitting), sometimes it doesn't
 **Verdict: a fun result, not the backbone.** 74.6% against PaddleOCR-VL's ~99% is not close,
 and the errors are exactly the kind that put a number in the wrong column. Worth revisiting
 if a later version improves cell segmentation, because the speed is remarkable — 10 s/page on
-CPU would put a thousand weekly pages at under three hours on the laptop, no GPU at all.
+CPU would put a thousand weekly pages at under three hours on a CPU, no GPU at all.
 
 One idea it does open: a **cheap-first cascade** — run OCRia-nano over everything, score with
 the arithmetic checks, and send only failing pages to PaddleOCR-VL. At a 2-in-3 page failure

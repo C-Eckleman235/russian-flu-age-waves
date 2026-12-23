@@ -70,8 +70,8 @@ Excess deaths per 10,000 of that age; 95% intervals in brackets.
 ## Reported separately (D5)
 
 **Dresden** goes the other way: 60+ excess 77 in the first wave, 32 in the
-later one (ratio 0.42), and H1, H2 and H3 are all unmet. **Nuremberg** has no 1890 table
-and is non-analysable.
+later one (ratio 0.42), and H1, H2 and H3 are all unmet. **Nuremberg** has no
+table of 1890 deaths and is non-analysable.
 
 ## Read after seeing the results (not pre-registered)
 

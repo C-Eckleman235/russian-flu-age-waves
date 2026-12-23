@@ -23,7 +23,7 @@ So the brackets are stable across *all* the pandemic years, which is exactly the
 ## Caveats
 
 - **City lists are not verified.** My subtitle parsing is unreliable: the subtitle runs across the two-page spread, and city names also appear as row-group labels inside the table. The recurring groups look like Berlin/Munich/Dresden/Hamburg, Breslau/Leipzig/Cologne/Nuremberg/Frankfurt/Elberfeld, and Aachen/Elberfeld/Vienna/Cologne, plus foreign cities (London, Moscow, Vienna, Trieste, Paris, Copenhagen, Stockholm, Christiania, Budapest, Brünn, Warsaw, Odessa). **Confirm by looking at the page images before relying on this.**
-- **The sweep may undercount.** It depends on BSB's Fraktur OCR matching one of five title spellings. Volumes 13,Erg and 18,b returned nothing, which may be real or may be a miss. Cross-check: for the 1891 volume, the sweep found 5 title pages and Connor's independently downloaded Chicago text also has 5 — encouraging but a single check.
+- **The sweep may undercount.** It depends on BSB's Fraktur OCR matching one of five title spellings. Volumes 13,Erg and 18,b returned nothing, which may be real or may be a miss. Cross-check: for the 1891 volume, the sweep found 5 title pages and an independently downloaded Chicago text also has 5 — encouraging but a single check.
 - **Bracket lists come from OCR** and carry its errors (one table reads "11-5" for "1-5"). Treat the per-table bracket column as indicative.
 - Page numbers are IIIF canvas numbers, which are scan positions, not the printed page numbers.
 

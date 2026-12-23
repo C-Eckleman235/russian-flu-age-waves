@@ -31,3 +31,15 @@ COMMENT_DRAFT.md
 ocr_harness/monthly_ok.json
 ocr_harness/monthly_failures.json
 ocr_harness/chain_offseason.log
+
+# Private planning, account names, machine paths and one-off set-up probes
+PUBLICATION_PLAN.md
+*.log
+kernel-metadata.json
+ocr_harness/chain_offseason.sh
+ocr_harness/colab_cell.py
+ocr_harness/modal_probe.py
+ocr_harness/modal_diag.py
+ocr_harness/modal_cpu_sweep.py
+# Superseded by data/foreign_weekly.csv
+ocr_harness/weekly_rows.json
