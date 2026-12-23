@@ -1,0 +1,364 @@
+{
+ "Hamburg|1890|5": {
+  "total": 1034,
+  "bands": [
+   325,
+   165,
+   75,
+   132,
+   147,
+   190
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ },
+ "Hamburg|1890|6": {
+  "total": 925,
+  "bands": [
+   332,
+   147,
+   58,
+   111,
+   136,
+   141
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ },
+ "Hamburg|1890|7": {
+  "total": 1009,
+  "bands": [
+   372,
+   188,
+   62,
+   111,
+   136,
+   140
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ },
+ "Hamburg|1890|8": {
+  "total": 1014,
+  "bands": [
+   443,
+   149,
+   52,
+   120,
+   108,
+   142
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ },
+ "Hamburg|1890|9": {
+  "total": 877,
+  "bands": [
+   336,
+   119,
+   50,
+   125,
+   114,
+   133
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ },
+ "Hamburg|1890|10": {
+  "total": 858,
+  "bands": [
+   300,
+   99,
+   49,
+   118,
+   129,
+   163
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ },
+ "Hamburg|1890|11": {
+  "total": 974,
+  "bands": [
+   359,
+   112,
+   61,
+   123,
+   136,
+   183
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ },
+ "Hamburg|1890|12": {
+  "total": 1032,
+  "bands": [
+   287,
+   145,
+   59,
+   138,
+   161,
+   242
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ },
+ "Hamburg|1891|10": {
+  "total": 1250,
+  "bands": [
+   565,
+   122,
+   51,
+   134,
+   152,
+   226
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ },
+ "Hamburg|1891|11": {
+  "total": 1427,
+  "bands": [
+   455,
+   171,
+   65,
+   155,
+   218,
+   363
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ },
+ "Hamburg|1891|12": {
+  "total": 1273,
+  "bands": [
+   452,
+   172,
+   62,
+   142,
+   183,
+   262
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ },
+ "Dresden|1891|9": {
+  "total": 461,
+  "bands": [
+   218,
+   40,
+   19,
+   47,
+   60,
+   77
+  ],
+  "unknown": 0,
+  "note": "keyed from scan",
+  "cells": [
+   173,
+   45,
+   36,
+   4,
+   10,
+   9,
+   24,
+   23,
+   60,
+   59,
+   18
+  ]
+ },
+ "Dresden|1891|10": {
+  "total": 439,
+  "bands": [
+   155,
+   51,
+   17,
+   43,
+   70,
+   103
+  ],
+  "unknown": 0,
+  "note": "keyed from scan",
+  "cells": [
+   122,
+   33,
+   46,
+   5,
+   10,
+   7,
+   19,
+   24,
+   70,
+   87,
+   16
+  ]
+ },
+ "Dresden|1891|11": {
+  "total": 430,
+  "bands": [
+   115,
+   61,
+   27,
+   67,
+   74,
+   86
+  ],
+  "unknown": 0,
+  "note": "keyed from scan",
+  "cells": [
+   91,
+   24,
+   61,
+   0,
+   19,
+   8,
+   30,
+   37,
+   74,
+   73,
+   13
+  ]
+ },
+ "Dresden|1891|12": {
+  "total": 473,
+  "bands": [
+   88,
+   56,
+   31,
+   74,
+   77,
+   147
+  ],
+  "unknown": 0,
+  "note": "keyed from scan",
+  "cells": [
+   69,
+   19,
+   52,
+   4,
+   23,
+   8,
+   29,
+   45,
+   77,
+   119,
+   28
+  ]
+ },
+ "Berlin|1889|1": {
+  "total": 2670,
+  "bands": [
+   841,
+   416,
+   127,
+   440,
+   400,
+   446
+  ],
+  "unknown": 0,
+  "note": "one cell corrected: row total and annual column total agree on the new value"
+ },
+ "Berlin|1890|9": {
+  "total": 2588,
+  "bands": [
+   1107,
+   371,
+   155,
+   318,
+   309,
+   328
+  ],
+  "unknown": 0,
+  "note": "one cell corrected: row total and annual column total agree on the new value"
+ },
+ "Berlin|1892|1": {
+  "total": 2987,
+  "bands": [
+   868,
+   419,
+   152,
+   429,
+   500,
+   619
+  ],
+  "unknown": 0,
+  "note": "one cell corrected: row total and annual column total agree on the new value"
+ },
+ "Aachen|1888|1": {
+  "total": 209,
+  "bands": [
+   46,
+   27,
+   7,
+   27,
+   31,
+   71
+  ],
+  "unknown": 0,
+  "note": "one cell corrected: row total and annual column total agree on the new value"
+ },
+ "Frankfurt|1895|1": {
+  "total": 301,
+  "bands": [
+   61,
+   38,
+   16,
+   53,
+   62,
+   71
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ },
+ "Nuernberg|1894|7": {
+  "total": 322,
+  "cells": [
+   121,
+   27,
+   45,
+   7,
+   12,
+   16,
+   24,
+   32,
+   35,
+   3
+  ],
+  "bands": [
+   148,
+   45,
+   19,
+   40,
+   32,
+   38
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ },
+ "Nuernberg|1894|12": {
+  "total": 264,
+  "cells": [
+   67,
+   34,
+   32,
+   6,
+   11,
+   15,
+   14,
+   36,
+   44,
+   5
+  ],
+  "bands": [
+   101,
+   32,
+   17,
+   29,
+   36,
+   49
+  ],
+  "unknown": 0,
+  "note": "keyed from scan"
+ }
+}

@@ -105,3 +105,25 @@ that is where a *Vorbemerkung* would sit.
 Practically this does not matter: the model is chosen per block by the data,
 and a block where neither fits (Nürnberg 1891, cv 2.2 % and 3.3 %) is flagged
 rather than silently given a wrong denominator.
+
+---
+
+## Misprints found while building the monthly city series (2026-12-22)
+
+Each was found because a row total and a column total disagree by the same amount.
+The corrected values live in `ocr_harness/monthly_series.py` and
+`ocr_harness/monthly_corrections.json`; the raw OCR is untouched. For the monthly cells we
+have not established whether the fault is the compositor's or a reading/scan fault.
+
+| City, period | Column | Read as | Should be |
+|---|---|---|---|
+| Berlin, Jan 1889 | 0–1 legitimate | 353 | 653 |
+| Berlin, Jan 1892 | 0–1 legitimate | 262 | 662 |
+| Aachen, Jan 1888 | 0–1 | 36 | 46 |
+| Vienna, Apr 1894 | 10–15 | 148 | 48 |
+| Breslau, year 1887 | 0–1 illegitimate | 761 | 766 |
+| Breslau, year 1888 | 0–1 illegitimate | 769 | 759 |
+| Dresden, year 1889 | 0–1 legitimate | 1516 | 1560 |
+
+Breslau 1891 is different: the page prints deaths from the preliminary return (9,878) beside
+ages from the final one (9,909), so 11 of its 12 months do not add up. The ages are used.

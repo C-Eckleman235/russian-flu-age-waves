@@ -1,0 +1,9 @@
+# 1 Dec 1890 census, persons present. Statistik des Deutschen Reichs N.F. 68 (1894), Tab. VI Anhang B, p. 134 (BSB bsb11459457, scan 254). Keyed by eye.
+# Each row is the only place of 100,000+ in its region, except dresden_leipzig_chemnitz, which the source pools. Muenchen includes Bogenhausen (1,570).
+city,total,m_0_15,f_0_15,m_15_40,f_15_40,m_40_60,f_40_60,m_60p,f_60p
+Berlin,1578794,214995,217964,378590,399851,135087,149796,30951,51560
+Breslau,335186,49310,49843,70020,82097,26621,35712,7747,13836
+Muenchen,350594,42771,43701,86163,84223,32115,36921,9626,15074
+Nuernberg,142590,21005,21315,34568,33493,11521,13052,2943,4693
+Hamburg,323923,45877,46030,82334,69525,30428,30997,7303,11429
+dresden_leipzig_chemnitz,710501,103233,104512,173649,171322,55185,64161,14579,23860

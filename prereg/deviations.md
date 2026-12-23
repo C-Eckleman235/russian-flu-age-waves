@@ -100,3 +100,48 @@ in roughly 25 cities instead of four.
 foreign weekly tables. What had been looked at is which city names appear and
 on how many pages, which inclusion rule 1 and the protocol's "what counts as
 touching the data" both permit.
+
+---
+
+## D3 — 2026-12-22: Switzerland is a methods check, not a confirmatory population.
+
+**What happened.** Section 4 listed Switzerland as "expected to qualify". It
+does not. The 15-city age-specific series in Suter et al.'s repository starts
+on 29 December 1889, so it has **no pre-pandemic years**, and inclusion rule 2
+requires three. The protocol says the rules fix the list, not the expectation,
+so the rule wins.
+
+**What changes.** Switzerland is left out of every H1, H2 and H3 count. It
+keeps the job it was brought in for: checking that we implement Suter et al.'s
+method correctly, which we do (their published monthly values reproduce
+exactly). Any Swiss age-by-wave estimate will be reported separately, labelled
+as having no pre-pandemic baseline.
+
+**Knock-on.** D2 refers to "the four full-schema populations". That number
+was an expectation too. The count is whatever passes the section 4 rules.
+
+**Had we seen results?** No age-specific excess had been computed for
+Switzerland or for any other confirmatory population.
+
+---
+
+## D4 — 2026-12-22: Danish infant deaths change definition on 1 January 1892. DECISION PENDING.
+
+**What happened.** The Danish file has a "No age" column. Its yearly total is
+steady near 2,800 through 1891 and drops to 623 in 1892. In the same step,
+deaths at age 0 rise from 6,411 to 8,653. The two together barely move
+(9,230 in 1891, 9,276 in 1892). So before 1892 most "No age" deaths appear to
+be infants, and from 1892 they are filed under age 0.
+
+**Why it matters.** Taken at face value, Danish infant mortality jumps by about
+a third between the first wave and the later ones. That would push H2 towards
+a false positive.
+
+**Disclosure.** To diagnose this we looked at raw Danish deaths by year
+(1878–1899) for ages 0, 1–4 and 60+, and at monthly totals and age-0 counts for
+October 1889 – April 1890 and July 1891 – June 1892. Those months include
+waves. No expected deaths, no excess and no wave dates were computed from
+them, but the choice below is not blind to the raw counts.
+
+**Decision.** Not yet made. `ocr_harness/denmark_series.py` keeps "No age" in
+its own column so that nothing is decided by default.
