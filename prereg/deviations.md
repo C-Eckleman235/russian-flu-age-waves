@@ -234,3 +234,49 @@ threshold, window, model or sample rule changed.
 **Had we seen results?** Yes, Berlin's, under both the rule-based and the fixed
 windows, plus the fixed-window wave dates for Munich. Berlin has no blank years, so the fix cannot change
 it, and we checked that its output is identical before and after.
+
+## D8 — 2026-12-22: working rules for the D2 infant extension, before running it.
+
+D2 fixed the inclusion bar, the denominator and the prediction. It left these open:
+
+**Data** (`ocr_harness/foreign_series.py` → `data/foreign_weekly.csv`)
+- *Dates.* A row's week is the one in the table's caption, unless the row says
+  "bis <date>", which gives its own week-ending date. Those rows are complete weeks
+  reported late, not part-weeks: their printed annual rates fit seven days as often as
+  the others do (95.2% against 94.2%).
+- *Repeated weeks.* The copy that passes the checks is kept. If a week is printed twice
+  with different counts and the following week never appears, the date is treated as a
+  slip and the later row moved on a week (9 rows; one is Vienna, 25 January 1890).
+- *The 90% check.* The printed rate must follow from deaths and any population printed
+  for that city within a year, because the journal updated the two at different times,
+  and under-1 deaths must not exceed all deaths. Blank rows are "not reported" and do
+  not count as failures. Failing rows are left out.
+- *"Readable under-1 and birth columns"* means at least 100 weeks with both.
+- *Misread cells.* Under-1 or birth counts more than three times above or below the median
+  of the surrounding eight weeks are treated as missing. All 14 foreign tables from
+  7 December 1889 to 8 March 1890 were compared with the scans by eye with no OCR
+  differences found. Of the other out-of-line under-1 counts outside June–September that
+  could be seen on the scans, two were OCR errors, now corrected (`FIX`).
+
+**Which cities.** 20 pass. London also passes but is never counted: section 4 already bars
+it, and its infants had been examined. Venice fails the checks (89.5%). Odessa, Moscow and
+Glasgow print no usable births or under-1 deaths. Vienna's suburbs have too few weeks.
+
+**Test** (`infant_extension.py`)
+- Waves are dated by the section 7 weekly rule on all-age deaths, with the frozen model
+  and `confirmatory.py`'s functions. All weeks from 1887 are used. For Vienna the
+  population and births are scaled for the suburbs annexed in 1891.
+- Infants = mean weekly births over the preceding 52 weeks × 52, needing 26 readable weeks.
+- A wave is estimated if at least 75% of its weeks are readable, and scaled up for the rest.
+  A city counts if its first wave and at least one later wave can be estimated.
+- H2's thresholds and refutation clause apply unchanged. Also reported: the fixed calendar
+  windows, and the count without Copenhagen, which overlaps with Denmark.
+
+**Known weakness, stated in advance.** The code was tried on London only. There the first-wave
+infant figure moved between about 0 and 34 per 10,000 depending on where the baseline starts and
+which weeks it leaves out, on the same deaths. The 20-per-10,000 line sits inside that range, so
+a single city's pass or fail is weak evidence. The journal also misprints London's under-1 deaths
+for the week ending 4 January 1890 (650; the English returns have 398).
+
+**Had we seen results?** No wave dated and no excess computed for any of the 20 cities. We had
+seen the primary results, London's infants, and the raw under-1 counts while checking scans.
