@@ -105,7 +105,7 @@ GROUPS = {
     ("Elberfeld", 1894): "221212",
     ("Elberfeld", 1895): "221212",
     ("Stockholm", 1885): "212112",
-    ("Stockholm", 1886): "112212",
+    ("Stockholm", 1886): "111112",
     ("Stockholm", 1887): "111112",
     ("Stockholm", 1889): "111112",
     ("Stockholm", 1890): "112112",
@@ -189,6 +189,12 @@ FIX = {("Wien", 1885, 11, 0): 382, ("Nuernberg", 1891, 2, 9): 9,
        ("Muenchen", 1891, 5, 8): 110, ("Muenchen", 1892, 5, 8): 107, ("Muenchen", 1892, 4, 10): 39,
        ("Wien", 1894, 4, 3): 48}     # single cells, from the scan
 
+# Pages the OCR never returned, keyed by eye (keyed_pages.py): same column check as above.
+import keyed_pages as K
+KEYED = {pg for pg in K.K}
+for _pg, _bl in K.K.items():
+    for _c, _b, _by, _r, _y in _bl: YEAR[_c, PAGES[_pg][0]] = _y.split(" ", 1)[1]
+
 def group(city, year, layout):
     g = GROUPS.get((city, year))
     if g == "x": return None
@@ -253,6 +259,7 @@ def by_columns(city, year, b, pat):
         if k < 4: k = next((k for k in range(5, len(v)) if all(isinstance(x, int) for x in v[k-2:k+1])
                             and v[k] == v[k-1] + v[k-2]), -1)
         if k < 4: k = 6 if len(v) > 6 else -1
+        if any((city, year) == (x[0], PAGES[pg][0]) for pg in KEYED for x in K.K[pg]): k = 6   # fixed layout
         if k < 0 and not c: return m, "no total"
         if c and c.get("cells"): out[i] = (c["total"], c["cells"]); continue
         t = v[k] if isinstance(v[k], int) else v[k-1] + v[k-2] if isinstance(v[k-1], int) and isinstance(v[k-2], int) else None
@@ -305,7 +312,7 @@ def build():
                 if col:
                     t, bands, left = col[MONTHS.index(m) + 1]
                     ok.append(dict(city=city, year=year, month=MONTHS.index(m) + 1, page=page, total=t,
-                                   bands=bands, unknown=left, how="columns")); continue
+                                   bands=bands, unknown=left, how="hand" if page in KEYED else "columns")); continue
                 rec = dict(city=city, year=year, month=MONTHS.index(m) + 1, page=page)
                 c = corr.get(f"{city}|{year}|{rec['month']}")
                 if c:

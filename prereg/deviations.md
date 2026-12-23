@@ -205,3 +205,16 @@ None of these had been tried on any confirmatory population when written.
   draws negative-binomial counts around the refitted expectation.
 - **Fixed windows (sensitivity):** a month belongs if 15 or more of its days
   fall inside the window.
+
+## Data note, 2026-12-22: six monthly pages keyed by eye instead of by OCR.
+
+The last OCR run hung and returned nothing. The 15 city-years on those six pages
+(`ocr_harness/keyed_pages.py`) were read from the scans instead, for every city on
+the pages and not only the ones that were short. All 15 blocks pass the same test as
+the rest: every age column adds up to its printed year total. Rows that fall short
+do so by 1–3 deaths; for Vienna 1886 (12) and Breslau 1892 (2) the footnotes give the
+same number as deaths of unknown age. No rule or threshold changed. Breslau
+now meets the 90% bar (91.7%), so all five counted populations are in.
+
+**Had we seen results?** No waves had been dated and no excess computed for any
+of these cities when this was written and committed.
