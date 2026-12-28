@@ -205,6 +205,32 @@ Nine yearly tables, read by eye after the rules were frozen; 1,547 of 1,547 chec
 **Noticed afterwards, not pre-registered:** the two clear passes are Nordic countries and the two failures are German cities. In
 Norway's towns the rise is as strong as in its countryside, so city against country doesn't obviously explain it.
 
+## Yearly ages in eight countries (prereg 04; run 2026-12-28)
+
+**Weaker evidence, kept apart from the counts above.** Yearly deaths can't separate the waves, so this compares 1891–92 with 1889–90. No deviations.
+Figures are changes in the log death rate, so +0.10 is roughly 10%. A star means larger than 95% of placebo values.
+
+| Country | Over-60s change (Y2) | Ages 20–59 change | Tilt towards the old (Y1) |
+|---|---|---|---|
+| Finland | +0.114* | +0.009 | +0.106* |
+| Netherlands | +0.110* | +0.036 | +0.074 |
+| Belgium | +0.094* | +0.064 | +0.030 |
+| France | +0.097* | +0.034 | +0.063 |
+| Italy | +0.071 | +0.050 | +0.021 |
+| Switzerland | −0.026 | −0.067 | +0.041 |
+| England and Wales | +0.110* | +0.062 | +0.049 |
+| Scotland | +0.129* | +0.070 | +0.059 |
+
+- **Y1, the main prediction: not supported.** The tilt is above zero in 8 of 8 but clear only in Finland (1 of 8; 3 were needed). Both alternative checks agree.
+- **Y2: supported, but it depends on the comparison.** Over-60s death rates rose in 7 of 8, clearly in 6. With 1890 alone as the first wave only 2 are clear and
+  the verdict becomes **not supported**. 1891–92 also holds two waves against one, so a rise may only mean more influenza.
+- **Without England and Wales:** the same verdicts (Y1 up in 7 of 7, clear in 1; Y2 up in 6 of 7, clear in 5).
+- **False alarms:** the full rule wrongly said "supported" in 2 of 11 placebo years for Y1 and 0 of 11 for Y2. Eleven years is a thin check.
+- **Don't lean on "8 of 8"** (looked at afterwards): every country with data also tilted the same way in 3 of the 11 placebo years, because neighbours share bad winters.
+
+**In plain words:** 1891–92 was worse than 1889–90 for old people in most of these countries, but it was often worse for working-age adults too. Only Finland shows
+a clear shift in *who* was at risk. Like Denmark and Norway, it is a Nordic country, a pattern we had already noticed before this test but did not predict.
+
 ## Correction: Brussels (D10)
 
 Brussels was left out of the infant extension by a name-matching bug. It has no first wave by the rule, so 6 of 17 stands. On calendar

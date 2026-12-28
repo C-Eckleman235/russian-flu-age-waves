@@ -24,7 +24,9 @@ Compare each year's over-60s death rate with a normal year, then compare 1890 wi
 
 **Use:** whole countries only, reported as weaker evidence, and with rules frozen first. No transcription is needed: the [Human Mortality Database](https://www.mortality.org)
 has yearly deaths by single year of age for Finland (from 1878), Sweden, the Netherlands, Belgium, France, Italy, Switzerland, England and Wales, Scotland and Iceland.
-**We haven't looked at 1890s deaths by age for these countries** (only for Swiss cities, and London within England), so a pre-registered test is still possible.
+
+The pre-registered test on eight of these countries has since been run: see [RESULTS.md](RESULTS.md#yearly-ages-in-eight-countries-prereg-04-run-2026-12-28).
+It used a better measure than the one above, chosen with placebo years.
 
 ## Idea 2: deaths certified as influenza, by age
 

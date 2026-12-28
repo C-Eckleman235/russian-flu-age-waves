@@ -379,3 +379,29 @@ Not every year was opened for the last three, so a one-off table in another volu
 Earlier entries say Stockholm needs a research application. **That is out of date.** SwedPop version 4 (March 2026) gives historical data to
 anyone who registers, and includes the Swedish Death Index (deaths, 1830–2024) as well as Stockholm's Rotemannen database. The
 [terms](https://swedpop.se/terms-and-conditions/) forbid passing the data on. Completeness around 1890 is not checked.
+
+## Beyond Europe, and Europe again (2026-12-28)
+
+What we need: deaths by **age crossed with month or week**, before 1889 and through 1892 or later.
+
+| Source | Covers | Detail | Effort | Verdict |
+|---|---|---|---|---|
+| **[Statistical Register of Victoria](https://archive.org/details/statistical-register-of-the-colony-1890)**, Australia (about 1.1 million people) | Age-by-month table found in 1882, 1885, 1888, 1890–95, 1897 and 1898; listed in the contents for 1884, 1886, 1887, 1889 and 1896; 1883 unclear | Every month, by sex, about 25 age groups up to 80+, with totals to check against | One page a year. Free scans; some pages are sideways, and the text layer is poor | **Best lead anywhere outside Europe** |
+| [Madrid](https://pubmed.ncbi.nlm.nih.gov/29336941/) (Ramiro and colleagues) | July 1888 to December 1892 | 77,169 individual deaths with age and date | Already transcribed; ask the authors | **Strong.** Short baseline, and it stops before 1893 |
+| [Bern and Switzerland](https://pmc.ncbi.nlm.nih.gov/articles/PMC5051959/) (Zürcher and colleagues) | 1888–1894 | Influenza and lung deaths by age and *year*; months without ages | Spreadsheet to download | Same kind of evidence as Ireland's certificates |
+| [Mexico City](https://vtechworks.lib.vt.edu/server/api/core/bitstreams/b21beb46-da19-42f9-93b5-3cc45ae48be7/content) | Early 1890 | Civil registers give age, cause and address for each death | Handwritten registers, by hand | Possible, but a big job |
+| [New York City](https://books.google.com/books?id=470_AQAAMAAJ&pg=PA180) | 1871–1890 in one table | Month by month, but only under 5 and over 5 | Free scan | No good for the over-60s |
+| US Census of 1890 | June 1889 to May 1890 | Months and ages for certain diseases in cities | Free scan | First wave only |
+| Massachusetts vital statistics | 1890, 1892 and 1893 checked | Influenza by month; no age-by-month table found by text search | Free scans | Unlikely |
+| Buenos Aires | First yearbook, 1891 | Its index lists no age-by-month table. The 1900 yearbook has one ("según edades y meses") | The monthly bulletins aren't checked | Open question |
+| New South Wales, South Australia, Queensland | 1890–1893, some years | No age-by-month table found by text search. Queensland prints causes by month | Free scans | Unlikely |
+| New Zealand | 1893 yearbook | Yearly tables only | | Main volumes not checked |
+| Japan | | A [researcher has estimated](https://www.nippon.com/en/articles/-/12848) extra deaths for 1889–91 from Tokyo and Kanagawa records | Japanese yearbooks, not opened | Ages by month unknown |
+| Budapest | A volume on 1886–1890 exists | Unknown | No scan found | Needs a library |
+| Uruguay, India, Hong Kong, Barcelona, Lisbon, Prague | | | | Searched only lightly; nothing found |
+
+"Not found by text search" is weak evidence: Victoria's own table is missed that way in several years because the page was scanned sideways.
+
+**Blindness for a Victoria test:** we have seen the full 1890 table (the first wave). Later years were checked only for whether the table exists, with the figures hidden.
+**Watch for:** Victoria's seasons are reversed, influenza arrived around March 1890 and returned in spring 1891, and its over-60s population was changing fast
+(gold-rush settlers ageing, then people leaving in the 1890s slump), so the 1881, 1891 and 1901 censuses all matter.

@@ -22,6 +22,9 @@ One pattern did hold up. After the planned tests we noticed that in the first wa
 older ages. We wrote that down as a [new prediction](prereg/02-infant-gap-first-wave.md) and tested it on German cities we hadn't
 analysed: it held in 37 of 40 (42 of 46 on fixed calendar dates). Infants weren't spared, but their deaths rose about half as much.
 
+A blunter pre-registered check used yearly deaths in eight more countries. Deaths over 60 were higher in 1891–92 than in 1889–90 in seven of them, but usually
+higher at working ages too. Only Finland showed a clear shift towards the old, so that check [didn't support the idea either](RESULTS.md#yearly-ages-in-eight-countries-prereg-04-run-2026-12-28).
+
 **Limits.** Five places is a small test. Excess depends on the model of a normal year, and the intervals
 don't cover that choice. London is where the idea came from, so it never counts as evidence for it.
 
@@ -54,10 +57,13 @@ These can't answer the question as far as we could find, so you can skip them or
 | Vienna | The 1893 city yearbook gives ages for the whole year only |
 | Hamburg, Breslau, Elberfeld | Ages by month exist, but our rule finds no first wave to compare with (Elberfeld: no waves) |
 | Nuremberg | No printed table of its 1890 deaths by age |
+| New York City | Its month-by-month table (1871–1890) only splits deaths at age 5 |
 
 [SOURCE_TRIAGE.md](SOURCE_TRIAGE.md) has the volumes and links.
 
 **Worth trying next:** [SwedPop](https://swedpop.se) offers individual records of deaths in Sweden, 1830–2024, free after registration. We haven't used it yet.
+Outside Europe, the [Statistical Registers of Victoria](https://archive.org/details/statistical-register-of-the-colony-1890), Australia, print deaths by age for every month
+through all the waves.
 
 ## Pre-registration
 
@@ -79,12 +85,13 @@ python infant_exploratory.py                  # infants against everyone older (
 python infant_gap.py                          # infants against everyone older, German cities
 python added_cities.py                        # the main test for Dresden and Elberfeld
 python norway.py                              # the main test for Norway
+python yearly_test.py                         # yearly ages, eight countries
 python code/norway_build.py                   # recheck Norway's printed totals
 python ocr_harness/foreign_series.py          # rebuild foreign_weekly.csv from the page text
 python ocr_harness/keyed_weekly.py            # recheck the pages read by eye
 ```
 
-`confirmatory.py` runs the main tests. It also needs two files we can't redistribute, for Denmark, and `norway.py` needs one: see
+`confirmatory.py` runs the main tests. It also needs two files we can't redistribute, for Denmark, and `norway.py` and `yearly_test.py` need Human Mortality Database files: see
 [DATA_SOURCES.md](DATA_SOURCES.md) for where they come from and where to put them.
 
 ## Working notes

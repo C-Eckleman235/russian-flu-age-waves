@@ -36,6 +36,9 @@ account; the files are at
 
 For Norway, save the file unchanged as `Downloaded Sources/hmd/NOR_Exposures_1x1.txt`, where `norway.py` looks for it.
 
+For the yearly test, download `Deaths_1x1` and `Exposures_1x1` for FIN, NLD, BEL, FRATNP, ITA, CHE, GBRTENW and GBR_SCO. Add up the Total column for ages 20–59 and
+60+ in each year from 1850 to 1913, and save `Downloaded Sources/hmd/annual_bands.csv` with the columns `country,y,d20,d60,e20,e60`.
+
 ## Statistics Norway — deaths by month and birth year
 
 > Det statistiske Centralbureau. *Tabeller vedkommende Folkemængdens Bevægelse*, 1886–1894. Norges officielle
