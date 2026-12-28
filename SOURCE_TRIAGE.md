@@ -414,7 +414,7 @@ What we need: deaths by **age crossed with month or week**, before 1889 and thro
 | 1891 | [Google Books, second run of pages, from p. 272](https://books.google.com/books?id=lX0aAAAAMAAJ&pg=PA278) | Yes, ages legible |
 | 1892 | [HathiTrust](https://hdl.handle.net/2027/uiug.30112054700791) | Yes, ages legible. **Also deaths by month, sex and twelve ages, pp. 314–315** |
 | 1893 | Not found yet | |
-| 1894 | [Google Books](https://books.google.com/books?id=rYkUR7d-ULwC) | Fold-out found by text search |
+| 1894 | [Google Books](https://books.google.com/books?id=rYkUR7d-ULwC) | Yes, fold-out legible (file p. 136) |
 | 1895 | [Google Books, from p. 103](https://books.google.com/books?id=GvcvwjFZcjIC&pg=PA103) | Fold-out seen, small print |
 | 1886–1888 | Not found yet. Under and over 5 by month is in the [1871–1890 table](https://books.google.com/books?id=470_AQAAMAAJ&pg=PA180) | |
 
@@ -425,11 +425,17 @@ The bands can't be cut at 60, so a New York test would have to use 65 and over.
 **The gaps may be fillable from the city's gazette**, *The City Record* ([city portal](https://a860-gpp.nyc.gov); it refuses scripts, so issues have to be downloaded by hand).
 
 - **Weekly.** The issue of [26 April 1888](https://a860-gpp.nyc.gov/concern/nyc_government_publications/rf55zc815) prints deaths for the week ending 7 April: under 1 month, 1 month to 5 years, 65 and over, and total.
-- **"Ages of Decedents"** matches many issues from 1885 to 1890, by text search. Their layout isn't checked.
-- **Quarterly reports.** "Deaths by age and sex" matches issues of 15 June and 16 September 1893, 3 February and 13 March 1894, which may cover 1893. Not opened.
+- **Weekly, with full ages.** The issue of [18 January 1887](https://a860-gpp.nyc.gov/concern/nyc_government_publications/zc77sv17q) has the best table yet: one week's deaths under 1, then every five-year
+  band to 65–70, and 70 and over. The same heading, "Ages of Decedents", matches at least 65 issues from 1885, 50 from 1886, 32 from 1887 (to September), 22 from 1889 and 30 from 1890 (first-wave weeks included).
+- **1888 is weak.** The 20 April issue gives only under 1, 2 and 5, and 70 and over; the 26 April one gives 65 and over but not under 1. We found no issues from November 1888 on the portal.
+- **1893 is still missing.** The 150-page supplement of 3 February 1894 is the 1892 report again. "Deaths by age and sex" also matches 15 June and 16 September 1893 and 13 March 1894, probably quarterly
+  reports. Not opened.
+
+**Can New York be tested?** Not yet. Our rules need three ordinary years before the pandemic on the same ages, and we have only 1889 complete. 1885–1887 would do it, from bound volumes of the
+*City Record* if a library has scanned them, or from a sample of weekly issues.
 
 **Blindness for a New York test:** we have seen 1892 weekly ages for January to mid-March and monthly for January to May, the 1891 weekly ages for January to mid-March and monthly for May to December,
-the 1889 weekly ages for July to September, one week of April 1888, and yearly ages for 1890 to 1894.
+the 1889 weekly ages for July to September, the 1894 weekly ages for about January to March, single weeks of 1887 and 1888, and yearly ages for 1890 to 1894.
 
 **Mexico City.** *El Municipio Libre* printed a named list of the dead every day, with ages. At about 285 deaths a week that is roughly 15,000 a year, or over 100,000 entries for 1886–1894.
 It is printed, so text recognition could read it, but nothing would check the result, as the lists have no age totals. **It also stopped during the two worst weeks of the first wave**

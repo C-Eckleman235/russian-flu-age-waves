@@ -68,7 +68,7 @@ These can't answer the question as far as we could find, so you can skip them or
 
 **Worth trying next:** [SwedPop](https://swedpop.se) offers individual records of deaths in Sweden, 1830–2024, free after registration. We haven't used it yet.
 New York City's health reports print **weekly** deaths under one month, under 1, under 5 and at 65 and over. We found scans for 1889–1892, 1894 and 1895, listed in
-[SOURCE_TRIAGE.md](SOURCE_TRIAGE.md#new-york-mexico-and-other-us-places-2026-12-28). 1886–1888 and 1893 may be recoverable from the city's gazette.
+[SOURCE_TRIAGE.md](SOURCE_TRIAGE.md#new-york-mexico-and-other-us-places-2026-12-28). Earlier years may be recoverable from the city's gazette, which printed full weekly ages in the 1880s.
 
 ## Pre-registration
 
