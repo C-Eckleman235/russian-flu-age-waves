@@ -49,6 +49,7 @@ Same protocol as the Dollars per Vote project, reusing its scripts.
 | ID | Name | Tag | Commit | SHA-256 of file | Frozen (UTC) |
 |---|---|---|---|---|---|
 | 01 | age-shift-across-waves | `prereg-age-shift-across-waves-v1` | see tag | `28c9ba710ea263fee880a71885688a1ee7cecd2586778dd078355cbdbf79f770` | 2026-12-18T17:36:34Z |
+| 02 | infant-gap-first-wave | `prereg-infant-gap-first-wave-v1` | `7e4e1d0e29` | `8b388f5cd943b6c8e224e1c6f88b90ccd7650a526c1ec56efbb21b169a0370d6` | 2026-12-28T18:12:59Z |
 
 Before the repository went public, private planning and account files were removed from its history. That
 changed the commit IDs. Commit dates, tags, the file hash above and the timestamp proof are unchanged.
