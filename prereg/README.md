@@ -52,6 +52,7 @@ Same protocol as the Dollars per Vote project, reusing its scripts.
 | 02 | infant-gap-first-wave | `prereg-infant-gap-first-wave-v1` | `7e4e1d0e29` | `8b388f5cd943b6c8e224e1c6f88b90ccd7650a526c1ec56efbb21b169a0370d6` | 2026-12-28T18:12:59Z |
 | 03 | norway | `prereg-norway-v1` | `902efe802e` | `b1b22236fd9a589e30a9802e38a98dbeca1c73fbab5702d123ce22ed8fe6b6d1` | 2026-12-28T18:55:04Z |
 | 04 | yearly-ages | `prereg-yearly-ages-v1` | `bc96420321` | `200f9372b2814c1d3e1ff51c65f13aa91d8ac32a823be5c086c5f44ddf5f691a` | 2026-12-28T19:33:21Z |
+| 05 | victoria | `prereg-victoria-v1` | `547737dfcb` | `5dc55c8a1938d15b1b212b9985aa4d9156d6cf0ab75d261cd2f7403a79362833` | 2026-12-28T20:07:13Z |
 
 Before the repository went public, private planning and account files were removed from its history. That
 changed the commit IDs. Commit dates, tags, the file hash above and the timestamp proof are unchanged.
