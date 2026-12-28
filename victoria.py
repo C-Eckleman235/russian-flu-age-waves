@@ -1,4 +1,4 @@
-"""Prereg 05: H1 to H4 for Victoria, Australia. Usage: python victoria.py [--windows fixed] [--boot N] [--dates-only]"""
+"""Prereg 05: H1 to H4 for Victoria, Australia. Usage: python victoria.py [--windows fixed|text] [--boot N] [--dates-only]"""
 import argparse, calendar, json, os
 import numpy as np, pandas as pd
 import confirmatory as C
@@ -31,6 +31,9 @@ def frame(d=None, pop=None):
 def waves(x, windows):
     mid = lambda a, b: x.date[a] + (x.date[b] - x.date[a]) / 2
     if windows == "fixed": return [(a, b, mid(a, b)) for a, b in ((x.index[x.step == p[0] * 12 + p[1]][0], x.index[x.step == q[0] * 12 + q[1]][0]) for p, q in FIXED)]
+    if windows == "text":     # D12: prereg 05 point 4.2 as worded, which the frozen code doesn't quite do
+        return [(a, b, pd.Timestamp("1889-09-30") if pd.Timestamp("1889-10-01") <= m < pd.Timestamp("1890-03-01") else m) for a, b, m in C.detect(x, True, skip=())[0]
+                if m.month not in (12, 1, 2) or pd.Timestamp("1889-10-01") <= m < pd.Timestamp("1890-03-01")]
     W = C.detect(x, True, skip=(12, 1, 2))[0]     # southern summer
     return [w if not pd.Timestamp("1889-10-01") <= w[2] < pd.Timestamp("1890-03-01") else (w[0], w[1], pd.Timestamp("1889-09-30")) for w in W]   # before influenza arrived: kept out of the baseline, not counted as a wave
 

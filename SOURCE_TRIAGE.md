@@ -386,11 +386,11 @@ What we need: deaths by **age crossed with month or week**, before 1889 and thro
 
 | Source | Covers | Detail | Effort | Verdict |
 |---|---|---|---|---|
-| **[Statistical Register of Victoria](https://archive.org/details/statistical-register-of-the-colony-1890)**, Australia (about 1.1 million people) | Age-by-month table found in 1882, 1885, 1888, 1890–95, 1897 and 1898; listed in the contents for 1884, 1886, 1887, 1889 and 1896; 1883 unclear | Every month, by sex, about 25 age groups up to 80+, with totals to check against | One page a year. Free scans; some pages are sideways, and the text layer is poor | **Best lead anywhere outside Europe** |
+| **[Statistical Register of Victoria](https://archive.org/details/statistical-register-of-the-colony-1890)**, Australia (about 1.1 million people) | Age-by-month table found in 1882, 1885, 1888, 1890–95, 1897 and 1898; listed in the contents for 1884, 1886, 1887, 1889 and 1896; 1883 unclear | Every month, by sex, about 25 age groups up to 80+, with totals to check against | One page a year. Free scans; some pages are sideways, and the text layer is poor | **Done**: see RESULTS.md, prereg 05 |
 | [Madrid](https://pubmed.ncbi.nlm.nih.gov/29336941/) (Ramiro and colleagues) | July 1888 to December 1892 | 77,169 individual deaths with age and date | Already transcribed; ask the authors | **Strong.** Short baseline, and it stops before 1893 |
 | [Bern and Switzerland](https://pmc.ncbi.nlm.nih.gov/articles/PMC5051959/) (Zürcher and colleagues) | 1888–1894 | Influenza and lung deaths by age and *year*; months without ages | Spreadsheet to download | Same kind of evidence as Ireland's certificates |
 | [Mexico City](https://vtechworks.lib.vt.edu/server/api/core/bitstreams/b21beb46-da19-42f9-93b5-3cc45ae48be7/content) | Early 1890 | Civil registers give age, cause and address for each death | Handwritten registers, by hand | Possible, but a big job |
-| [New York City](https://books.google.com/books?id=470_AQAAMAAJ&pg=PA180) | 1871–1890 in one table | Month by month, but only under 5 and over 5 | Free scan | No good for the over-60s |
+| [New York City](https://books.google.com/books?id=470_AQAAMAAJ&pg=PA180) | 1871–1890 in one table | Month by month, but only under 5 and over 5 | Free scan | **Superseded:** a better weekly table exists, see below |
 | US Census of 1890 | June 1889 to May 1890 | Months and ages for certain diseases in cities | Free scan | First wave only |
 | Massachusetts vital statistics | 1890, 1892 and 1893 checked | Influenza by month; no age-by-month table found by text search | Free scans | Unlikely |
 | Buenos Aires | First yearbook, 1891 | Its index lists no age-by-month table. The 1900 yearbook has one ("según edades y meses") | The monthly bulletins aren't checked | Open question |
@@ -402,6 +402,39 @@ What we need: deaths by **age crossed with month or week**, before 1889 and thro
 
 "Not found by text search" is weak evidence: Victoria's own table is missed that way in several years because the page was scanned sideways.
 
-**Blindness for a Victoria test:** we have seen the full 1890 table (the first wave). Later years were checked only for whether the table exists, with the figures hidden.
+### New York, Mexico and other US places (2026-12-28)
+
+**New York City is the best lead left.** The Board of Health's yearly report has a table, "Weekly Mortality from the Principal Causes of Death, with Ages of Decedents": deaths each week
+**under one month, one month to a year, total under 5, and 65 and over**, with the total. A monthly version sits beside it.
+
+| Year | Where | Seen? |
+|---|---|---|
+| 1889 | [Google Books, from p. 47](https://books.google.com/books?id=6n8at1WRtzkC&pg=PA54) | Yes, ages legible |
+| 1890 | [Google Books, from p. 147](https://books.google.com/books?id=470_AQAAMAAJ&pg=PA147) | Table found by text search |
+| 1891 | [Google Books, second run of pages, from p. 272](https://books.google.com/books?id=lX0aAAAAMAAJ&pg=PA278) | Yes, ages legible |
+| 1892 | [HathiTrust](https://hdl.handle.net/2027/uiug.30112054700791) | Listed as full view, not opened |
+| 1893 | Not found yet | |
+| 1894 | [Google Books](https://books.google.com/books?id=rYkUR7d-ULwC) | Fold-out found by text search |
+| 1895 | [Google Books, from p. 103](https://books.google.com/books?id=GvcvwjFZcjIC&pg=PA103) | Fold-out seen, small print |
+| 1886–1888 | Not found yet. Under and over 5 by month is in the [1871–1890 table](https://books.google.com/books?id=470_AQAAMAAJ&pg=PA180) | |
+
+The gaps matter: without 1886–1888 the normal year rests on 1889, 1893–95 and summers. The city's gazette, *The City Record*, is [online by issue](https://a860-gpp.nyc.gov/catalog?q=City+Record+1888&locale=en),
+1888 included, and may carry the weekly statements. That isn't checked.
+**Blindness for a New York test:** we have seen the 1891 weekly ages for January to mid-March and monthly for May to December, the 1889 weekly ages for July to September, and yearly ages for 1893 and 1894.
+
+**Mexico City.** *El Municipio Libre* printed a named list of the dead every day, with ages. At about 285 deaths a week that is roughly 15,000 a year, or over 100,000 entries for 1886–1894.
+It is printed, so text recognition could read it, but nothing would check the result, as the lists have no age totals. **It also stopped during the two worst weeks of the first wave**
+([Ewing](https://vtechworks.lib.vt.edu/server/api/core/bitstreams/b21beb46-da19-42f9-93b5-3cc45ae48be7/content)). The civil registers fill that hole but are handwritten.
+
+| Other US place | What it has | Verdict |
+|---|---|---|
+| [Indiana](https://pmc.ncbi.nlm.nih.gov/articles/PMC6468139/) | Yearly influenza and lung death rates by age, 1888–1892; influenza by month without ages | Published already. Same kind of evidence as Ireland |
+| New York State | Yearly reports 1889–1894; 1889 gives the share of deaths under 5 by month | Weaker than the city. Later years not confirmed |
+| New York and Brooklyn, [federal study](https://archive.org/details/0225232.nlm.nih.gov) | Six years to May 1890, under-5 death rates by month as averages | Useful for a normal year, not for waves |
+| Massachusetts | Influenza by month; no age-by-month table found by text search | Unlikely |
+| Maine | Deaths by age and month, but registration began in 1892 | Too late |
+| Connecticut | Influenza deaths by town and age, 1890–1892 | Labelled causes only |
+
+**Blindness for a Victoria test (written before it was run):** we have seen the full 1890 table (the first wave). Later years were checked only for whether the table exists, with the figures hidden.
 **Watch for:** Victoria's seasons are reversed, influenza arrived around March 1890 and returned in spring 1891, and its over-60s population was changing fast
 (gold-rush settlers ageing, then people leaving in the 1890s slump), so the 1881, 1891 and 1901 censuses all matter.

@@ -339,3 +339,12 @@ after. The primary tests use the monthly tables, which are read by other code.
 | both fixed (reported) | 37 of 40 | 42 of 46 | 34 of 38 | 36 of 46 |
 
 The first run's output is kept in `data/results_gap_rule_as_frozen.json` and `results_gap_fixed_as_frozen.json`.
+
+## D12 — 2026-12-28: prereg 05's words and its code disagree about the summer before Victoria's first wave.
+
+**What happened.** The text says a run of high deaths centred between October 1889 and February 1890 is kept out of the baseline but not counted as a wave. The frozen code
+drops runs centred December to February first, so the one run this applied to (November 1889 to May 1890, centred in mid-February) stayed *in* the baseline.
+
+**What we did.** The frozen code's result is the one reported. `victoria.py --windows text` does what the words say, and is reported beside it.
+
+**Had we seen results?** Yes. The clash was found while writing up the first run. It can't change the verdict: neither reading gives Victoria a first wave.

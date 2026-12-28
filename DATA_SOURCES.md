@@ -47,6 +47,14 @@ For the yearly test, download `Deaths_1x1` and `Exposures_1x1` for FIN, NLD, BEL
 Table 14 (1886–1890) or 13 (1891–1894) of each volume, read by eye into `data/norway_printed.txt` and rebuilt as
 `data/norway_monthly.csv` by `code/norway_build.py`. All 1,547 checks against printed totals pass.
 
+## Victoria, Australia — deaths by month, sex and age
+
+> Government Statist. *Statistical Register of the Colony of Victoria*, 1884–1895. Scans: Internet Archive, items `statistical-register-of-the-colony-YYYY`.
+
+"Ages at Death: Summary by Months", page images n102 (1884), n108, n109, n458, n464, n578 (1889), n460 (1890), n516, n437, n410, n424, n391 (1895). Read by eye into
+`data/victoria_printed.txt` and rebuilt as `data/victoria_monthly.csv` by `code/victoria_build.py`. All 1,032 checks against printed totals pass. The full-size 1891 image is damaged
+on the server, but the half-size one (`_w1600`) is fine. Population and births are from the 1884 and 1895 registers, age shares from the *Census of Victoria 1901*, table XXIX.
+
 ## Registrar-General for Ireland — influenza deaths by age
 
 Detailed annual reports for 1890–1895, table XI (1890) or XII (1891–1895), scanned by [NISRA](https://www.nisra.gov.uk).

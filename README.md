@@ -3,7 +3,8 @@
 The "Russian flu" of 1889 kept coming back for about five years. In London, the later waves
 hit people over 60 far harder than the first. This project wrote down in advance what we would
 expect to see if that held elsewhere, then tested it on newly transcribed records from German
-cities, a published Danish series, Norway's national tables and 21 other cities in Europe.
+cities, a published Danish series, Norway's national tables, Victoria in Australia
+and 21 other cities in Europe.
 
 **[Read the illustrated write-up](https://c-eckleman235.github.io/russian-flu-age-waves/)**,
 or go straight to the [full results](RESULTS.md).
@@ -22,6 +23,9 @@ One pattern did hold up. After the planned tests we noticed that in the first wa
 older ages. We wrote that down as a [new prediction](prereg/02-infant-gap-first-wave.md) and tested it on German cities we hadn't
 analysed: it held in 37 of 40 (42 of 46 on fixed calendar dates). Infants weren't spared, but their deaths rose about half as much.
 
+**Outside Europe,** we transcribed twelve years of monthly deaths by age for Victoria, Australia. Our rule for spotting waves couldn't separate its first wave from a deadly summer
+just before it, so Victoria [doesn't count in the table above](RESULTS.md#victoria-australia-prereg-05-run-2026-12-28). On calendar dates fixed in advance it looks like London: over-60s' excess was 3.3 times higher in 1891 than in 1890.
+
 A blunter pre-registered check used yearly deaths in eight more countries. Deaths over 60 were higher in 1891–92 than in 1889–90 in seven of them, but usually
 higher at working ages too. Only Finland showed a clear shift towards the old, so that check [didn't support the idea either](RESULTS.md#yearly-ages-in-eight-countries-prereg-04-run-2026-12-28).
 
@@ -39,6 +43,8 @@ don't cover that choice. London is where the idea came from, so it never counts 
 | [`data/city_age_1890.csv`](data/city_age_1890.csv) | Ages by city, 1890 census |
 | [`data/city_population.csv`](data/city_population.csv) | Yearly population and infants, worked out from printed rates and births |
 | [`data/norway_monthly.csv`](data/norway_monthly.csv) | Monthly deaths by age, Norway 1886–1894: whole country, towns, countryside |
+| [`data/victoria_monthly.csv`](data/victoria_monthly.csv) | Monthly deaths by age and sex, Victoria, Australia, 1884–1895 |
+| [`data/victoria_population.csv`](data/victoria_population.csv) | Population, births and census age shares for Victoria |
 | [`data/ireland_influenza_by_age.csv`](data/ireland_influenza_by_age.csv) | Deaths certified as influenza by age, Ireland, yearly 1890–1895 |
 | [`ocr_harness/runs/`](ocr_harness/runs) | The raw text-recognition output, over 1,000 page files |
 
@@ -57,13 +63,12 @@ These can't answer the question as far as we could find, so you can skip them or
 | Vienna | The 1893 city yearbook gives ages for the whole year only |
 | Hamburg, Breslau, Elberfeld | Ages by month exist, but our rule finds no first wave to compare with (Elberfeld: no waves) |
 | Nuremberg | No printed table of its 1890 deaths by age |
-| New York City | Its month-by-month table (1871–1890) only splits deaths at age 5 |
 
 [SOURCE_TRIAGE.md](SOURCE_TRIAGE.md) has the volumes and links.
 
 **Worth trying next:** [SwedPop](https://swedpop.se) offers individual records of deaths in Sweden, 1830–2024, free after registration. We haven't used it yet.
-Outside Europe, the [Statistical Registers of Victoria](https://archive.org/details/statistical-register-of-the-colony-1890), Australia, print deaths by age for every month
-through all the waves.
+New York City's health reports print **weekly** deaths under one month, under 1, under 5 and at 65 and over. We found scans for 1889–1892, 1894 and 1895, listed in
+[SOURCE_TRIAGE.md](SOURCE_TRIAGE.md#new-york-mexico-and-other-us-places-2026-12-28). 1886–1888 and 1893 are still missing.
 
 ## Pre-registration
 
@@ -85,6 +90,8 @@ python infant_exploratory.py                  # infants against everyone older (
 python infant_gap.py                          # infants against everyone older, German cities
 python added_cities.py                        # the main test for Dresden and Elberfeld
 python norway.py                              # the main test for Norway
+python victoria.py                            # the main test for Victoria (also --windows fixed, --windows text)
+python code/victoria_build.py                 # recheck Victoria's printed totals
 python yearly_test.py                         # yearly ages, eight countries
 python code/norway_build.py                   # recheck Norway's printed totals
 python ocr_harness/foreign_series.py          # rebuild foreign_weekly.csv from the page text

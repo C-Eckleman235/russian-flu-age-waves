@@ -205,6 +205,33 @@ Nine yearly tables, read by eye after the rules were frozen; 1,547 of 1,547 chec
 **Noticed afterwards, not pre-registered:** the two clear passes are Nordic countries and the two failures are German cities. In
 Norway's towns the rise is as strong as in its countryside, so city against country doesn't obviously explain it.
 
+## Victoria, Australia (prereg 05; run 2026-12-28)
+
+Twelve yearly tables, 1884–1895, read by eye after the rules were frozen; 1,032 of 1,032 checks against printed totals pass. One deviation, D12.
+
+**By the wave rule, Victoria can't be tested**, because the rule finds no first wave. So the main count stays at **3 of 5**.
+
+March, April and May 1890 were each above the rule's limit. But so was every month from November 1889, a bad summer before influenza arrived. The rule joins them into one
+run centred in February, and runs centred in summer are ignored. A more careful rule would have started the wave at influenza's arrival. We aren't changing it after seeing the answer.
+
+The calendar windows, fixed in advance as the sensitivity check, do have a first wave:
+
+| | Mar–May 1890 | Sep–Nov 1891 |
+|---|---|---|
+| 60+ excess per 10,000 | 33 (18 to 49) | 110 (93 to 126) |
+| 60+ deaths above expected | +23% | +77% |
+| infant excess per 10,000 | 31 (−33 to 89) | 72 (19 to 116) |
+| infant deaths above expected | +10% | +32% |
+| 20–40 excess per 10,000 | 6.3 (3.5 to 8.5) | 5.3 (3.0 to 7.3) |
+| 60+ share of excess | 19% | 42% |
+
+- **H1** ratio 3.3, met: **5 of 9** on calendar windows. **H3** met, change in share 0.01 to 0.41: 5 of 8. **H2** not met (first-wave infant excess is over 20). **H4** met.
+- **H5:** over-60s went from 6.1% to 6.3% of the population between the two windows, far too little to explain it.
+- **The first window is shaky.** 1889 and the summer after it were unusually deadly in Victoria before any influenza. Some of the "excess" of March to May 1890 may belong to that, and
+  leaving that year in the baseline pushes the other way.
+- **The 1891 wave is solid.** Under the rule (September to December) the 60+ excess is 117 per 10,000 (98 to 136), +61%. October 1891 had nearly twice the expected deaths.
+- **1893:** the third run (July to September) was a children's epidemic, +146% at ages 1–4 and nothing over 20, so probably not influenza.
+
 ## Yearly ages in eight countries (prereg 04; run 2026-12-28)
 
 **Weaker evidence, kept apart from the counts above.** Yearly deaths can't separate the waves, so this compares 1891–92 with 1889–90. No deviations.
