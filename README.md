@@ -14,13 +14,13 @@ It takes up an open question from [historyproblems.com](https://historyproblems.
 
 | Prediction, written before the test | Result |
 |---|---|
-| Over-60s die at more than 1.5 times the first wave's excess rate in the worst later wave | Threshold met in 2 of 3 places, but fragile: it fails without Denmark, or with fixed calendar dates |
+| Over-60s die at more than 1.5 times the first wave's excess rate in the worst later wave | Not confirmed: 2 of 3 places at first, 2 of 4 once Dresden was added |
 | Infants are largely spared in the first wave and hit later | Failed: 0 of 3 places, then 6 of 17 in a second set of cities |
 | Over-60s make up a growing share of the excess | Not supported: up in all 3, clear only in Denmark |
 
-One lead, noticed only after the planned tests: in the first wave, infant deaths rose by a median
-23% and deaths at age 1 and over by 50%, across 17 cities. In later waves the two were about equal. It
-needs testing on data we haven't seen.
+One pattern did hold up. After the planned tests we noticed that in the first wave infant deaths had risen less than deaths at
+older ages. We wrote that down as a [new prediction](prereg/02-infant-gap-first-wave.md) and tested it on German cities we hadn't
+analysed: it held in 37 of 40 (42 of 46 on fixed calendar dates). Infants weren't spared, but their deaths rose about half as much.
 
 **Limits.** Three places is a small test. Excess depends on the model of a normal year, and the intervals
 don't cover that choice. London is where the idea came from, so it never counts as evidence for it.
@@ -31,6 +31,7 @@ don't cover that choice. London is where the idea came from, so it never counts 
 |---|---|
 | [`data/city_age_monthly.csv`](data/city_age_monthly.csv) | Monthly deaths by age, German cities |
 | [`data/foreign_weekly.csv`](data/foreign_weekly.csv) | Weekly deaths, deaths under 1 and births: 22 cities, 1887–1896 |
+| [`data/german_weekly.csv`](data/german_weekly.csv) | Weekly deaths, deaths under 1 and births: 63 German cities, 1887–1894 |
 | [`data/german_weekly_keyed.csv`](data/german_weekly_keyed.csv) | Five weekly German tables read by eye |
 | [`data/city_age_1890.csv`](data/city_age_1890.csv) | Ages by city, 1890 census |
 | [`data/city_population.csv`](data/city_population.csv) | Yearly population and infants, worked out from printed rates and births |
@@ -58,6 +59,8 @@ pip install -r requirements.txt
 python infant_extension.py                    # the 21 foreign cities
 python infant_extension.py --windows fixed    # the same on calendar dates
 python infant_exploratory.py                  # infants against everyone older (unplanned)
+python infant_gap.py                          # infants against everyone older, German cities
+python added_cities.py                        # the main test for Dresden and Elberfeld
 python ocr_harness/foreign_series.py          # rebuild foreign_weekly.csv from the page text
 python ocr_harness/keyed_weekly.py            # recheck the pages read by eye
 ```

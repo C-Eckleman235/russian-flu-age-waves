@@ -144,3 +144,44 @@ runs from about 0 to 34 per 10,000 depending on which years and weeks count as n
 With the German cities' wide intervals as well, "London differs from Germany" is suggested by
 these data, not shown. London and Denmark look alike for the over-60s, but not clearly for
 infants (Denmark 37, 3 to 70).
+
+## Infants against everyone older: 46 German cities (prereg 02; run 2026-12-28)
+
+The unplanned lead above, tested on cities whose infant deaths we had not analysed. Rules:
+[prereg 02](prereg/02-infant-gap-first-wave.md), frozen before the run. Code: `infant_gap.py`. *Gap* is percent excess at age 1
+and over minus percent excess under 1.
+
+| | waves by the detection rule | calendar windows | verdict |
+|---|---|---|---|
+| **L1** older people's deaths rose more than infants' in the first wave | 37 of 40 (92%) | 42 of 46 (91%) | **supported** |
+| **L2** that gap was larger than in the city's later waves | 34 of 38 (89%) | 36 of 46 (78%) | **supported** |
+| median rise in the first wave, infants and older | 40% and 84% | 6% and 31% | |
+| median gap in points, resampling cities | 48 (32 to 57) | 23 (18 to 30) | |
+
+- **Infants were not spared.** Their deaths rose too, by a median of 40% during the detected waves. They rose about half as much as
+  everyone else's.
+- **Two reading errors were found and fixed after the first run** (deviation D11). The verdicts were the same before the fix, though L2 on
+  calendar windows then passed by a single city (31 of 46).
+- The cities shared one epidemic and one journal, so this is not 46 separate confirmations, and the intervals ignore that.
+- Late or missing registration of infant deaths could produce the same pattern.
+
+## Two more cities for the main test (D9; run 2026-12-28)
+
+Dresden and Elberfeld now have their own 1890 census ages (`added_cities.py`).
+
+- **Dresden:** 60+ excess 64 per 10,000 in the first wave and 27 in the later one. H1, H2 and H3 are not met; H4 is.
+- **Elberfeld:** the monthly rule finds no waves, so it can't be tested. On calendar windows its 60+ excess is 120 in
+  the first wave and 65 in the highest later one, so H1 is not met.
+
+| H1, over-60s | published | with the two added |
+|---|---|---|
+| waves by rule | 2 of 3 | **2 of 4** |
+| calendar windows | 3 of 5 | **3 of 7** |
+
+**With more places, the over-60s prediction no longer reaches its two-thirds threshold.** With Dresden added, H2 stands at 0 of 4,
+H3 at 3 of 4 and H4 at 3 of 4.
+
+## Correction: Brussels (D10)
+
+Brussels was left out of the infant extension by a name-matching bug. It has no first wave by the rule, so 6 of 17 stands. On calendar
+windows it meets the prediction, which makes that count 7 of 17 (it was 6 of 16), with first-wave excess over 20 in 7 of 17.

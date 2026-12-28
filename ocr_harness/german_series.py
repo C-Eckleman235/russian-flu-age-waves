@@ -52,6 +52,13 @@ if __name__ == "__main__":
     P, lost, T, stat = F.build(); print("tables", len(P), "undated", lost, dict(stat))
     weeks = {p[3] for p in P if p[3]}; full = {dt.date(1887, 1, 1) + dt.timedelta(7 * i) for i in range(471)}
     print("weeks with no table, by year", dict(sorted(collections.Counter(d.year for d in full - weeks).items())))
+    # D11: a footnote mark run into the population ("9) 261 105" read as 9261105). Blank it; no other field is touched.
+    fixed = 0
+    for c, S in T.items():
+        m = st.median([v[2].population for v in S.values() if v[2].population] or [0])
+        for v in S.values():
+            if v[2].population and not m / 3 <= v[2].population <= 3 * m: v[2].population = None; fixed += 1
+    print("absurd populations blanked:", fixed)
     out = []; print(f"{'city':18}{'weeks':>6}{'blank':>6}{'checked%':>9}{'u1+births':>10}{'Nov89-Feb90':>12}  verdict")
     for c in sorted(T, key=lambda c: -len(T[c])):
         S = T[c]

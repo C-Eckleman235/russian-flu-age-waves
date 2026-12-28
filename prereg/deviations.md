@@ -314,3 +314,28 @@ before and after. `infant_extension.py` and `infant_exploratory.py` are rerun wi
 wave, so it can't be tested. Part of Prague's record ("Prag u. Vororte", 89 rows) is still not matched and is left alone.
 
 **Had we seen results?** All the other cities', yes. Brussels' and New York's, no.
+
+## D11 — 2026-12-28: two reading errors fixed in the German weekly table, after the first run of prereg 02.
+
+**What happened.** The first run gave infant excesses of +508% in Cologne and +849% in Leipzig, which can't be right. Both causes were
+footnote marks read as digits.
+
+1. *Population.* "9) 261 105" was read as 9,261,105. That is 27 rows in six cities, mostly January to March 1889. The printed-rate check missed
+   it because D8 lets the rate match any population printed within a year. Populations more than three times above or below the city's
+   median are now blanked.
+2. *Infant deaths.* "46" with note 4 was read as "464". An old repair step split that correctly into 46 and 4, but took the 4 for
+   the under-1 count, overwriting the real one (6), which was read properly from its own cell. It hit 1,391 rows as parsed, in ten German
+   cities, chiefly Bremen, Dresden, Breslau, Freiburg, Halle and Potsdam. The note number is now thrown away.
+
+**What it doesn't touch.** No foreign rows were affected by the second error, and the foreign data file is identical before and
+after. The primary tests use the monthly tables, which are read by other code.
+
+**Had we seen results?** Yes, the whole first run. No rule, threshold, window or city list changed. All versions reach the same verdicts:
+
+| | L1, waves by rule | L1, calendar | L2, waves by rule | L2, calendar |
+|---|---|---|---|---|
+| as frozen | 34 of 39 | 39 of 46 | 30 of 37 | 31 of 46 |
+| population fixed | 37 of 40 | 42 of 46 | 33 of 38 | 34 of 46 |
+| both fixed (reported) | 37 of 40 | 42 of 46 | 34 of 38 | 36 of 46 |
+
+The first run's output is kept in `data/results_gap_rule_as_frozen.json` and `results_gap_fixed_as_frozen.json`.

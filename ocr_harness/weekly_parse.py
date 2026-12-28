@@ -110,11 +110,11 @@ class WeekRow:
     cause_subset: tuple = ()   # "of which" columns, excluded from the sum
 
 def repair_merged_deaths(r):
-    """Some rows merge the deaths total and the under-1 count into one cell.
+    """A footnote mark gets read into the deaths total: 46 with note 4 comes back as "464".
 
-    Dresden prints 127 deaths of which 5 under 1; the OCR returns '1275'.
-    The printed rate pins the true total, so the split point is not a guess:
-    try every split and keep the one whose left part reproduces the rate.
+    The printed rate pins the true total, so try every split and keep the one whose left part reproduces
+    the rate. The right part is the note number and is thrown away. (Until 2026-12-28 it was taken for the
+    under-1 count, which is printed in its own cell. See deviation D11.)
     Only ever applied when the cell as read is impossible against the rate.
     """
     if not (r.population and r.deaths and r.rate): return False
@@ -124,7 +124,7 @@ def repair_merged_deaths(r):
     for k in range(1, len(d)):
         left, right = int(d[:k]), int(d[k:])
         if abs(left - want) <= max(1.5, 0.02 * want) and right <= left:
-            r.deaths, r.deaths_u1, r.repaired = left, right, True
+            r.deaths, r.repaired = left, True
             return True
     return False
 

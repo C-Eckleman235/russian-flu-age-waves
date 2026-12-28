@@ -455,6 +455,8 @@ those cities into one label per date, and would have biased their counts
 downward if read as full weeks. Now stripped into a `partial_note` field so
 such rows can be excluded or adjusted deliberately.
 
+> **Correction, 2026-12-28:** point 4 below is wrong. The extra digit is a footnote mark, not the under-1 count. See deviation D11.
+
 **4. The deaths total and the under-1 count are sometimes merged into one
 cell.** Dresden printing 127 deaths of which 5 under 1 comes back as `1275`.
 This hit whole cities systematically — Bremen 77 % of rows, Dresden 76 %,

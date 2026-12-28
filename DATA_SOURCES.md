@@ -93,3 +93,10 @@ Freely available and fully transcribed by the Wellcome Library.
 > 1 December 1890). Bayerische Staatsbibliothek, bsb11459457, scan 254.
 
 Keyed by eye into `data/city_age_1890.csv`; every row sums exactly.
+
+Ages for Dresden and Elberfeld come from a second book:
+
+> Neefe M (ed.). *Statistisches Jahrbuch Deutscher Städte* 3. Breslau: Korn, 1893, pp. 276–279.
+> [archive.org/details/bub_gb_VWszAQAAMAAJ](https://archive.org/details/bub_gb_VWszAQAAMAAJ)
+
+Keyed by eye into `data/city_age_1890_added.csv`.
