@@ -127,3 +127,8 @@ have not established whether the fault is the compositor's or a reading/scan fau
 
 Breslau 1891 is different: the page prints deaths from the preliminary return (9,878) beside
 ages from the final one (9,909), so 11 of its 12 months do not add up. The ages are used.
+
+## Norway
+
+The 1891 volume (no. 211, table 13) labels its oldest group "1830 og tidligere", where the sequence of the other years requires 1831.
+Read as a misprint; no figures are affected.

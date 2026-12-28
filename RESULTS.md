@@ -181,6 +181,30 @@ Dresden and Elberfeld now have their own 1890 census ages (`added_cities.py`).
 **With more places, the over-60s prediction no longer reaches its two-thirds threshold.** With Dresden added, H2 stands at 0 of 4,
 H3 at 3 of 4 and H4 at 3 of 4.
 
+## Norway (prereg 03; run 2026-12-28)
+
+Nine yearly tables, read by eye after the rules were frozen; 1,547 of 1,547 checks against printed totals pass. No deviations.
+
+| | waves by rule | calendar windows |
+|---|---|---|
+| 60+ excess per 10,000, first wave | 25 (10 to 40) | 18 (6 to 30) |
+| 60+ excess, worst later wave (1891–92) | 83 (72 to 97) | 73 (62 to 84) |
+| ratio (H1 needs more than 1.5) | **3.4, met** | **4.0, met** |
+| 60+ share of excess, first to later | 16% to 52% | 20% to 63% |
+| change in share, 95% interval | 0.25 to 0.49 | 0.24 to 0.64 |
+
+- **H1 now stands at 3 of 5** (4 of 8 on calendar windows). That is still under two thirds, so it stays **not confirmed**.
+- **H3 now rises in 4 of 5**, clearly in 2 (Denmark and Norway). Most are still flat within their intervals, so by the
+  stricter reading it stays **not supported**. Calendar windows: 4 of 7.
+- **H3 in towns and countryside separately** (not counted): the share rises clearly in both, on both sets of windows.
+- **H5:** holds. Over-60s went from 11.39% to 11.51% of the population between the first and last waves (+1.1%), while their share of
+  the excess more than tripled.
+- **15–29 and 30–59, no verdict:** the 15–29 excess was highest in the first wave (7.0 per 10,000, then 2.0 to 2.9). For 30–59 the
+  first wave and 1891–92 were about equal (9.7 and 8.8).
+
+**Noticed afterwards, not pre-registered:** the two clear passes are Nordic countries and the two failures are German cities. In
+Norway's towns the rise is as strong as in its countryside, so city against country doesn't obviously explain it.
+
 ## Correction: Brussels (D10)
 
 Brussels was left out of the infant extension by a name-matching bug. It has no first wave by the rule, so 6 of 17 stands. On calendar

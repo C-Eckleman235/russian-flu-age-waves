@@ -3,7 +3,7 @@
 The "Russian flu" of 1889 kept coming back for about five years. In London, the later waves
 hit people over 60 far harder than the first. This project wrote down in advance what we would
 expect to see if that held elsewhere, then tested it on newly transcribed records from German
-cities, a published Danish series and 21 other cities in Europe.
+cities, a published Danish series, Norway's national tables and 21 other cities in Europe.
 
 **[Read the illustrated write-up](https://c-eckleman235.github.io/russian-flu-age-waves/)**,
 or go straight to the [full results](RESULTS.md).
@@ -14,15 +14,15 @@ It takes up an open question from [historyproblems.com](https://historyproblems.
 
 | Prediction, written before the test | Result |
 |---|---|
-| Over-60s die at more than 1.5 times the first wave's excess rate in the worst later wave | Not confirmed: 2 of 3 places at first, 2 of 4 once Dresden was added |
+| Over-60s die at more than 1.5 times the first wave's excess rate in the worst later wave | Not confirmed: 2 of 3 places at first, 3 of 5 with Dresden and Norway added |
 | Infants are largely spared in the first wave and hit later | Failed: 0 of 3 places, then 6 of 17 in a second set of cities |
-| Over-60s make up a growing share of the excess | Not supported: up in all 3, clear only in Denmark |
+| Over-60s make up a growing share of the excess | Not supported: up in 4 of 5, clear only in Denmark and Norway |
 
 One pattern did hold up. After the planned tests we noticed that in the first wave infant deaths had risen less than deaths at
 older ages. We wrote that down as a [new prediction](prereg/02-infant-gap-first-wave.md) and tested it on German cities we hadn't
 analysed: it held in 37 of 40 (42 of 46 on fixed calendar dates). Infants weren't spared, but their deaths rose about half as much.
 
-**Limits.** Four places is a small test. Excess depends on the model of a normal year, and the intervals
+**Limits.** Five places is a small test. Excess depends on the model of a normal year, and the intervals
 don't cover that choice. London is where the idea came from, so it never counts as evidence for it.
 
 ## The data
@@ -35,12 +35,27 @@ don't cover that choice. London is where the idea came from, so it never counts 
 | [`data/german_weekly_keyed.csv`](data/german_weekly_keyed.csv) | Five weekly German tables read by eye |
 | [`data/city_age_1890.csv`](data/city_age_1890.csv) | Ages by city, 1890 census |
 | [`data/city_population.csv`](data/city_population.csv) | Yearly population and infants, worked out from printed rates and births |
+| [`data/norway_monthly.csv`](data/norway_monthly.csv) | Monthly deaths by age, Norway 1886–1894: whole country, towns, countryside |
 | [`ocr_harness/runs/`](ocr_harness/runs) | The raw text-recognition output, over 1,000 page files |
 
 The city tables come from the *Veröffentlichungen des Kaiserlichen Gesundheitsamtes*. The journal prints totals
 and death rates beside its figures, and every row was checked against them. Rows that fail are
 flagged or left out. Some errors will remain: check the scan (page numbers are in every row) before leaning on
 a single cell. Mistakes in the originals are listed in [ERRATA.md](ERRATA.md).
+
+## Where not to look
+
+These can't answer the question as far as we could find, so you can skip them or start from what's missing.
+
+| Place | What's missing |
+|---|---|
+| Italy, Finland, Ireland | The yearly volumes we sampled don't cross age with month |
+| Vienna | The 1893 city yearbook gives ages for the whole year only |
+| Hamburg, Breslau, Elberfeld | Ages by month exist, but our rule finds no first wave to compare with (Elberfeld: no waves) |
+| Nuremberg | No printed table of its 1890 deaths by age |
+| Stockholm | Individual records exist, but need a research application. Not tried yet |
+
+[SOURCE_TRIAGE.md](SOURCE_TRIAGE.md) has the volumes and links.
 
 ## Pre-registration
 
@@ -61,11 +76,13 @@ python infant_extension.py --windows fixed    # the same on calendar dates
 python infant_exploratory.py                  # infants against everyone older (unplanned)
 python infant_gap.py                          # infants against everyone older, German cities
 python added_cities.py                        # the main test for Dresden and Elberfeld
+python norway.py                              # the main test for Norway
+python code/norway_build.py                   # recheck Norway's printed totals
 python ocr_harness/foreign_series.py          # rebuild foreign_weekly.csv from the page text
 python ocr_harness/keyed_weekly.py            # recheck the pages read by eye
 ```
 
-`confirmatory.py` runs the main tests. It also needs two files we can't redistribute, for Denmark: see
+`confirmatory.py` runs the main tests. It also needs two files we can't redistribute, for Denmark, and `norway.py` needs one: see
 [DATA_SOURCES.md](DATA_SOURCES.md) for where they come from and where to put them.
 
 ## Working notes

@@ -27,11 +27,22 @@ risk, person-years, by single year of age), for
 | `CHE` | Switzerland | 1876–2025 |
 | `GBRTENW` | England & Wales, total population | 1841–2022 |
 | `NLD` | Netherlands | 1850–2024 |
+| `NOR` | Norway, fetched 2026-12-28 | from 1846 |
 
 Collapsed to the six pre-registered bands for 1884–1896 and kept locally as
 `Downloaded Sources/hmd/exposures_bands_1884_1896.csv`. Requires a free
 account; the files are at
 `https://www.mortality.org/File/GetDocument/hmd.v6/<CODE>/STATS/Exposures_1x1.txt`.
+
+For Norway, save the file unchanged as `Downloaded Sources/hmd/NOR_Exposures_1x1.txt`, where `norway.py` looks for it.
+
+## Statistics Norway — deaths by month and birth year
+
+> Det statistiske Centralbureau. *Tabeller vedkommende Folkemængdens Bevægelse*, 1886–1894. Norges officielle
+> Statistik, third series, nos. 100, 110, 131, 155, 167, 211, 234, 280 and 302; five-year volume, no. 276.
+
+Table 14 (1886–1890) or 13 (1891–1894) of each volume, read by eye into `data/norway_printed.txt` and rebuilt as
+`data/norway_monthly.csv` by `code/norway_build.py`. All 1,547 checks against printed totals pass.
 
 ## Hanlon — weekly London mortality
 

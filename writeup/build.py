@@ -24,6 +24,9 @@ for k, n, note in PL:
     o = X if k == "Dresden" else F[k]; ages = AG if k == "Denmark" else [a for a in AG if a[0] not in ("1_5", "5_20")]
     AP.append(dict(n=n, note=note, w=[span(*w) for w in o["waves"]],
                    a=[[l, [[round(e["rate"], 1)] + [round(c if k == "Dresden" else c * e["rate"] / e["excess"], 1) for c in e["ci"]] for e in o["excess"][b]]] for b, l in ages]))
+NO = json.load(open(os.path.join(R, "data", "results_norway_country_rule.json")))
+AP.insert(3, dict(n="Norway", note="Added after the first round. Norway's tables use their own age groups, and babies are inside the youngest one.", w=[span(*w) for w in NO["waves"]],
+                  a=[[l, [[round(v, 2) for v in (e["rate"], *e["ci"])] for e in NO["excess"][b]]] for b, l in (("0_4", "Under 5"), ("5_14", "5 to 14"), ("15_29", "15 to 29"), ("30_59", "30 to 59"), ("60p", "Over 60"))]))
 EN = {"Rom": "Rome", "Wien": "Vienna", "Warschau": "Warsaw", "Krakau": "Kraków", "Lemberg": "Lviv", "Brünn": "Brno", "Christiania": "Oslo"}
 FC = [[EN.get(o["city"], o["city"]), [[o["start"][:7], round(o["infants_pct"]), round(o["rest_pct"])]] + [[s[:7], round(a), round(b)] for s, a, b in o["later"]]]
       for o in json.load(open(os.path.join(R, "data", "exploratory_infants_vs_rest.json"), encoding="utf-8")) if o["city"] != "London"]
