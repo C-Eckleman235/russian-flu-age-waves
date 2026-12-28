@@ -433,7 +433,8 @@ The bands can't be cut at 60, so a New York test would have to use 65 and over.
 
 **Can New York be tested?** Not yet. Our rules need three ordinary years before the pandemic on the same ages, and we have only 1889 complete. 1885–1887 would do it.
 HathiTrust has bound volumes of the *City Record* ([record 012407959](https://catalog.hathitrust.org/Record/012407959)), full view: 1885 parts 2–3, 1886 parts 2–4, 1887 part 3, 1888 parts 1 and 4, 1889 parts 1–4,
-1890 parts 1–2, 1894 part 3. Parts are probably quarters. Not opened yet. Single issues on the city portal could fill some of the holes.
+1890 parts 1–2, 1894 part 3. 1886 part 4 has the full weekly age table for all 14 weeks from 11 September to 11 December 1886.
+HathiTrust's text finds the pages (`ocr_harness/city_record_pages.py`), but it scrambles the figures, so they have to be read from the scans. The other parts aren't opened yet. Single issues on the city portal could fill some of the holes.
 
 **Blindness for a New York test:** we have seen 1892 weekly ages for January to mid-March and monthly for January to May, the 1891 weekly ages for January to mid-March and monthly for May to December,
 the 1889 weekly ages for July to September, the 1894 weekly ages for about January to March, single weeks of 1887 and 1888, and yearly ages for 1890 to 1894.
