@@ -44,6 +44,11 @@ For Norway, save the file unchanged as `Downloaded Sources/hmd/NOR_Exposures_1x1
 Table 14 (1886–1890) or 13 (1891–1894) of each volume, read by eye into `data/norway_printed.txt` and rebuilt as
 `data/norway_monthly.csv` by `code/norway_build.py`. All 1,547 checks against printed totals pass.
 
+## Registrar-General for Ireland — influenza deaths by age
+
+Detailed annual reports for 1890–1895, table XI (1890) or XII (1891–1895), scanned by [NISRA](https://www.nisra.gov.uk).
+Read by eye into `data/ireland_influenza_by_age.csv`; every year adds up to its printed total.
+
 ## Hanlon — weekly London mortality
 
 > Hanlon WW (2023). *Weekly Mortality by Cause of Death in London, 1870–1939*.

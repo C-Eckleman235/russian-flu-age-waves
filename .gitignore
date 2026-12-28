@@ -17,6 +17,7 @@ verify*.log
 # Private correspondence: a draft email and a third party's address.
 # Kept out of a repo that is meant to become public.
 EMAIL_DRAFT_STAUB.md
+STOCKHOLM_APPLICATION.md
 
 # Working notes about *our* machines and cloud accounts, not about the history.
 # Kept locally; they say nothing a reader of the analysis needs, and they

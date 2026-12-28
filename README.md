@@ -36,6 +36,7 @@ don't cover that choice. London is where the idea came from, so it never counts 
 | [`data/city_age_1890.csv`](data/city_age_1890.csv) | Ages by city, 1890 census |
 | [`data/city_population.csv`](data/city_population.csv) | Yearly population and infants, worked out from printed rates and births |
 | [`data/norway_monthly.csv`](data/norway_monthly.csv) | Monthly deaths by age, Norway 1886–1894: whole country, towns, countryside |
+| [`data/ireland_influenza_by_age.csv`](data/ireland_influenza_by_age.csv) | Deaths certified as influenza by age, Ireland, yearly 1890–1895 |
 | [`ocr_harness/runs/`](ocr_harness/runs) | The raw text-recognition output, over 1,000 page files |
 
 The city tables come from the *Veröffentlichungen des Kaiserlichen Gesundheitsamtes*. The journal prints totals
@@ -49,13 +50,14 @@ These can't answer the question as far as we could find, so you can skip them or
 
 | Place | What's missing |
 |---|---|
-| Italy, Finland, Ireland | The yearly volumes we sampled don't cross age with month |
+| Italy, Finland, Ireland | The yearly volumes we sampled don't cross age with month. Yearly ages can still hint at an answer: see [YEARLY_DATA.md](YEARLY_DATA.md) |
 | Vienna | The 1893 city yearbook gives ages for the whole year only |
 | Hamburg, Breslau, Elberfeld | Ages by month exist, but our rule finds no first wave to compare with (Elberfeld: no waves) |
 | Nuremberg | No printed table of its 1890 deaths by age |
-| Stockholm | Individual records exist, but need a research application. Not tried yet |
 
 [SOURCE_TRIAGE.md](SOURCE_TRIAGE.md) has the volumes and links.
+
+**Worth trying next:** [SwedPop](https://swedpop.se) offers individual records of deaths in Sweden, 1830–2024, free after registration. We haven't used it yet.
 
 ## Pre-registration
 

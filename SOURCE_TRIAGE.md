@@ -373,3 +373,9 @@ Not every year was opened for the last three, so a one-off table in another volu
 - Denominators: Human Mortality Database, country code NOR (not downloaded yet).
 - **Seen so far:** the 1891 table, the pooled 1886–90 table and all-age monthly totals for 1886–90. No 1889 or 1890
   deaths by age and month, and no excess or wave dates. The other volumes' numbers were cropped off when checking labels.
+
+## Sweden: no application needed (2026-12-28)
+
+Earlier entries say Stockholm needs a research application. **That is out of date.** SwedPop version 4 (March 2026) gives historical data to
+anyone who registers, and includes the Swedish Death Index (deaths, 1830–2024) as well as Stockholm's Rotemannen database. The
+[terms](https://swedpop.se/terms-and-conditions/) forbid passing the data on. Completeness around 1890 is not checked.
