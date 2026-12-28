@@ -343,3 +343,33 @@ weekly **live births**, which gives a usable infant denominator. See
 national series. Amsterdam arrives free; Finland would be the only genuinely
 new population, and it would cost a digitised-volume hunt plus an OCR run for
 one more country when we already have four populations on the full schema.
+
+---
+
+## Italy, Finland, Ireland and Norway, checked in the volumes (2026-12-28)
+
+The test: does a printed table cross **age** with **month** of death, for years on both sides of 1889–90?
+
+| Country | What the volumes print | Age by month? | Verdict |
+|---|---|---|---|
+| **Norway** | *Tabeller vedkommende Folkemængdens Bevægelse*, one volume a year. "Dødsfald, fordelte efter Maaneder og Fødselsaar": deaths by month and **birth year**, for the whole country, towns and countryside | **Yes, 1886–1894** | **Use it** |
+| Italy | *Movimento dello stato civile* (1890, 1893 opened): deaths by month and marital status; age by province and year. *Cause di morte* (1888–94 opened): deaths by month and cause for 69 cities | No | Not usable for our question |
+| Finland | *Väkiluvunmuutokset* 1890 and 1891: deaths by month, ages by year | No | Not usable |
+| Ireland | Registrar General's annual reports 1889 and 1890: deaths by quarter and district, ages by year | No | Not usable. The Dublin weekly returns may have ages, but no scans found |
+
+Not every year was opened for the last three, so a one-off table in another volume is possible.
+
+### Norway in detail
+
+- Volumes: NOS third series nos. [100](https://www.ssb.no/a/histstat/nos/nos_iii_100.pdf) (1886), 110 (1887), 131 (1888), 155 (1889),
+  167 (1890), [211](https://www.ssb.no/a/histstat/nos/nos_iii_211.pdf) (1891), 234 (1892), 280 (1893), 302 (1894).
+  One page each. The table is no. 14 to 1890 and no. 13 after. 1884, 1885 and 1895 not found yet.
+- Groups, by birth year subtracted from death year: 0–4, 5–14, 15–29, 30–59, 60 and over. The labels match in every volume checked.
+- Checks: row and column totals on every page, country = towns + countryside, and the five-year volume
+  ([no. 276](https://www.ssb.no/a/histstat/nos/nos_iii_276.pdf), table 23) prints 1886–90 sums for every cell.
+- **It can test** the over-60s predictions (H1, H3). H4 would need 15–29 or 30–59 in place of 20–40.
+- **It can't test** the infant predictions, because babies are inside 0–4.
+- Baseline: 1886 to autumn 1889, which meets prereg 01's three-year rule.
+- Denominators: Human Mortality Database, country code NOR (not downloaded yet).
+- **Seen so far:** the 1891 table, the pooled 1886–90 table and all-age monthly totals for 1886–90. No 1889 or 1890
+  deaths by age and month, and no excess or wave dates. The other volumes' numbers were cropped off when checking labels.
