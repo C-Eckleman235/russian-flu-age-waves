@@ -431,8 +431,9 @@ The bands can't be cut at 60, so a New York test would have to use 65 and over.
 - **1893 is still missing.** The 150-page supplement of 3 February 1894 is the 1892 report again. "Deaths by age and sex" also matches 15 June and 16 September 1893 and 13 March 1894, probably quarterly
   reports. Not opened.
 
-**Can New York be tested?** Not yet. Our rules need three ordinary years before the pandemic on the same ages, and we have only 1889 complete. 1885–1887 would do it, from bound volumes of the
-*City Record* if a library has scanned them, or from a sample of weekly issues.
+**Can New York be tested?** Not yet. Our rules need three ordinary years before the pandemic on the same ages, and we have only 1889 complete. 1885–1887 would do it.
+HathiTrust has bound volumes of the *City Record* ([record 012407959](https://catalog.hathitrust.org/Record/012407959)), full view: 1885 parts 2–3, 1886 parts 2–4, 1887 part 3, 1888 parts 1 and 4, 1889 parts 1–4,
+1890 parts 1–2, 1894 part 3. Parts are probably quarters. Not opened yet. Single issues on the city portal could fill some of the holes.
 
 **Blindness for a New York test:** we have seen 1892 weekly ages for January to mid-March and monthly for January to May, the 1891 weekly ages for January to mid-March and monthly for May to December,
 the 1889 weekly ages for July to September, the 1894 weekly ages for about January to March, single weeks of 1887 and 1888, and yearly ages for 1890 to 1894.
