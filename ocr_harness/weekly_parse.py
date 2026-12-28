@@ -55,6 +55,12 @@ UNMATCHED = __import__("collections").Counter()
 CANON = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
                                     "cities.json"), encoding="utf-8"))
 
+# cities.json was keyed with a space where an umlaut lost its dots ("ko ln"), so every umlaut city missed its
+# key. SQUASH ignores spaces; ALIAS holds label variants of the same city seen in the OCR.
+SQUASH = {k.replace(" ", ""): v for k, v in CANON.items() if v not in ("Mu Hlhausen I E", "M Gladdbach")}
+ALIAS = {"kaffel": "Kassel", "mgladdbach": "M.Gladbach", "mgladdach": "M.Gladbach", "mglabbach": "M.Gladbach",
+         "darmstadtbess": "Darmstadt", "muhlhausenie": "Mülhausen i.E."}
+
 PARTIAL = re.compile(r"\s+\bbis\b\s+(.{0,24})$", re.I)
 
 def canon_city(raw, unmatched=None):
@@ -76,7 +82,11 @@ def canon_city(raw, unmatched=None):
     if m: s = s[:m.start()]
     low = ascii_fold(s)
     if len(low) < 3 or re.search(r"im gan|zusammen|summe|namen", low): return None, note
-    hit = CANON.get(low)
+    sq = low.replace(" ", "")
+    hit = ALIAS.get(sq) or CANON.get(low) or SQUASH.get(sq)
+    if hit is None and len(sq) >= 7:           # one misread letter in a long name
+        cands = {v for k, v in SQUASH.items() if len(k) == len(sq) and sum(x != y for x, y in zip(k, sq)) == 1}
+        hit = cands.pop() if len(cands) == 1 else None
     if hit is None:
         cands = {v for k, v in CANON.items() if abs(len(k) - len(low)) <= 1
                  and len(k) >= 5 and sum(x != y for x, y in zip(k, low)) <= 1}

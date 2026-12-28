@@ -19,7 +19,7 @@ TAG="prereg-$NAME-v$V"
 
 # 1. Commit the preregistration exactly as frozen
 git add "$FILE"
-git diff --cached --quiet || git commit -q -m "Prereg $ID: freeze $NAME ($TAG)"
+git diff --cached --quiet || git commit -q -m "Prereg $ID: freeze $NAME ($TAG)" -m "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 COMMIT="$(git rev-parse HEAD)"
 SHA="$(sha256sum "$FILE" | cut -d' ' -f1)"
 UTC="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
@@ -53,7 +53,7 @@ PY
 
 # 5. Commit the proof and register row, push everything
 git add "$FILE.ots" prereg/README.md
-git commit -q -m "Prereg $ID: OpenTimestamps proof + register entry for $TAG" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -q -m "Prereg $ID: OpenTimestamps proof + register entry for $TAG" -m "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 git push -q origin HEAD
 git push -q origin "$TAG"
 

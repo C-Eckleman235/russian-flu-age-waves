@@ -1,0 +1,4 @@
+# Second source for 1890 ages by city: M. Neefe (ed.), Statistisches Jahrbuch Deutscher Staedte 3 (Breslau 1893), Tab. II a 1, pp. 276-279 (archive.org bub_gb_VWszAQAAMAAJ, leaves 286-289). Keyed by eye. Totals leave out people of unknown age.
+city,total,m_0_15,f_0_15,m_15_40,f_15_40,m_40_60,f_40_60,m_60p,f_60p
+Dresden,276475,35688,36132,67902,68708,22317,27837,6496,11395
+Elberfeld,125893,22923,23004,25434,27872,9861,10619,2474,3706

@@ -290,3 +290,27 @@ code already gave 21, and all 21 were run.
 The five weekly pages lost in the hung run (`ocr_harness/keyed_weekly.py`) were read from the
 scans: 294 rows across five weeks, May–September. 290 of the 291 with figures agree with the printed
 death rate; Stettin, May 1889, is off by 0.1. No pre-registered test uses them.
+
+## D9 — 2026-12-28: Elberfeld and Dresden now have their own 1890 ages.
+
+**What happened.** Both failed only rule 3 of section 4, for want of a city age table. Neefe's *Statistisches
+Jahrbuch Deutscher Städte* 3 (1893), pp. 276–279, prints the 1890 census in five-year groups for 47 cities. The figures for
+both were read by eye (`data/city_age_1890_added.csv`); with people of unknown age they add up to 276,522 and 125,899.
+
+**What changes.** Under section 4 both now qualify, so H1–H4 are run for them by `added_cities.py`, with nothing else
+changed. The published verdicts stay as they are. The count with these two added is reported beside them, not in place of them.
+
+**Had we seen results?** Dresden, yes: it was reported separately with a pooled age split, and H1, H2 and H3
+were all unmet. Including it can only count against us. Elberfeld, no: no wave dated and no excess computed. Elberfeld's infants
+are also in prereg 02, frozen the same day before either was run.
+
+## D10 — 2026-12-28: Brussels was wrongly left out of the infant extension.
+
+**What happened.** A bug in matching city names dropped every city spelled with an umlaut. In the foreign table that hid
+Brussels ("Brüssel"), and a hyphen hid New York. Both pass D8's rules and should have been run on 22 December.
+
+**What changes.** The name matching is fixed (`ocr_harness/weekly_parse.py`). The rows for the 22 cities already in the file are identical
+before and after. `infant_extension.py` and `infant_exploratory.py` are rerun with the two cities added. New York's series starts after the first
+wave, so it can't be tested. Part of Prague's record ("Prag u. Vororte", 89 rows) is still not matched and is left alone.
+
+**Had we seen results?** All the other cities', yes. Brussels' and New York's, no.
