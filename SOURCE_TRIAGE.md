@@ -431,13 +431,16 @@ The bands can't be cut at 60, so a New York test would have to use 65 and over.
 - **1893 is still missing.** The 150-page supplement of 3 February 1894 is the 1892 report again. "Deaths by age and sex" also matches 15 June and 16 September 1893 and 13 March 1894, probably quarterly
   reports. Not opened.
 
-**Can New York be tested?** Not yet. Our rules need three ordinary years before the pandemic on the same ages, and we have only 1889 complete. 1885–1887 would do it.
-HathiTrust has bound volumes of the *City Record* ([record 012407959](https://catalog.hathitrust.org/Record/012407959)), full view: 1885 parts 2–3, 1886 parts 2–4, 1887 part 3, 1888 parts 1 and 4, 1889 parts 1–4,
-1890 parts 1–2, 1894 part 3. 1886 part 4 has the full weekly age table for all 14 weeks from 11 September to 11 December 1886.
-HathiTrust's text finds the pages (`ocr_harness/city_record_pages.py`), but it scrambles the figures, so they have to be read from the scans. The other parts aren't opened yet. Single issues on the city portal could fill some of the holes.
+**Can New York be tested?** Probably. HathiTrust has 14 bound volumes of the *City Record* for 1885–1890 ([record 012407959](https://catalog.hathitrust.org/Record/012407959)), and 183 weeks in them have deaths by age:
+
+- **Early layout**, to 10 March 1888: five-year ages, deaths that week. 21 March–12 September 1885, 20 March–11 December 1886, 11 June–10 September 1887, 17 December 1887–10 March 1888.
+- **Late layout**, every week from 22 September 1888 to 14 June 1890, so all of the first wave: under 1 month, under 1, 1–2, 2–5, 5–15, 15–25, 25–45, 45–65, 65 and over. It counts deaths *registered* that week, not deaths that happened in it.
+
+Both layouts, and the monthly tables from 1891, can be added up to the same ages: under 1, 1–4, 5–14, 15–24, 25–44, 45–64, 65 and over. 155 of the weeks are before December 1889, 2.97 years' worth, and with holes: few winters are complete. Our rules ask for three years, so a New York protocol has to settle that before any test.
+HathiTrust's text finds the pages (`ocr_harness/city_record_pages.py`) but scrambles the figures, so they have to be read from the scans. The text of 1888–1890 was checked for headings only. We haven't seen the scans.
 
 **Blindness for a New York test:** we have seen 1892 weekly ages for January to mid-March and monthly for January to May, the 1891 weekly ages for January to mid-March and monthly for May to December,
-the 1889 weekly ages for July to September, the 1894 weekly ages for about January to March, single weeks of 1887 and 1888, and yearly ages for 1890 to 1894.
+the 1889 weekly ages for July to September, the 1894 weekly ages for about January to March, single weeks of 1886, 1887 and 1888, the week ending 4 January 1890, and yearly ages for 1890 to 1894.
 
 **Mexico City.** *El Municipio Libre* printed a named list of the dead every day, with ages. At about 285 deaths a week that is roughly 15,000 a year, or over 100,000 entries for 1886–1894.
 It is printed, so text recognition could read it, but nothing would check the result, as the lists have no age totals. **It also stopped during the two worst weeks of the first wave**
