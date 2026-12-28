@@ -13,21 +13,27 @@ def span(a, b):
     M = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(); y, m = a[:4], M[int(a[5:7]) - 1]; z, n = b[:4], M[int(b[5:7]) - 1]
     return f"{m} {y}" if (y, m) == (z, n) else f"{m}–{n} {z}" if y == z else f"{m} {y[2:]}–{n} {z[2:]}"
 F = json.load(open(os.path.join(R, "data", "results_rule.json")))
+X = json.load(open(os.path.join(R, "data", "results_added_rule.json")))["Dresden"]  # its intervals are already rates
 PL = [("Berlin", "Berlin", ""), ("Muenchen", "Munich", ""), ("Denmark", "Denmark", ""), ("Hamburg", "Hamburg", "No first wave under our rule, so it couldn't be tested."),
       ("Breslau", "Breslau (now Wrocław)", "No first wave under our rule, so it couldn't be tested."),
-      ("Dresden", "Dresden", "Shown for interest, not counted: its age figures are pooled with two other cities."),
+      ("Dresden", "Dresden", "Added after the first round, using its own census ages from an 1893 yearbook."),
       ("Nuernberg", "Nuremberg", "Not counted: the journal printed no table of its 1890 deaths, which covers most of the first wave.")]
 AG = [("0_1", "Under 1"), ("1_5", "1 to 5"), ("5_20", "5 to 20"), ("20_40", "20 to 40"), ("40_60", "40 to 60"), ("60p", "Over 60")]
 AP = []
 for k, n, note in PL:
-    o = F[k]; ages = AG if k == "Denmark" else [a for a in AG if a[0] not in ("1_5", "5_20")]
+    o = X if k == "Dresden" else F[k]; ages = AG if k == "Denmark" else [a for a in AG if a[0] not in ("1_5", "5_20")]
     AP.append(dict(n=n, note=note, w=[span(*w) for w in o["waves"]],
-                   a=[[l, [[round(e["rate"], 1)] + [round(c * e["rate"] / e["excess"], 1) for c in e["ci"]] for e in o["excess"][b]]] for b, l in ages]))
+                   a=[[l, [[round(e["rate"], 1)] + [round(c if k == "Dresden" else c * e["rate"] / e["excess"], 1) for c in e["ci"]] for e in o["excess"][b]]] for b, l in ages]))
 EN = {"Rom": "Rome", "Wien": "Vienna", "Warschau": "Warsaw", "Krakau": "Kraków", "Lemberg": "Lviv", "Brünn": "Brno", "Christiania": "Oslo"}
 FC = [[EN.get(o["city"], o["city"]), [[o["start"][:7], round(o["infants_pct"]), round(o["rest_pct"])]] + [[s[:7], round(a), round(b)] for s, a, b in o["later"]]]
       for o in json.load(open(os.path.join(R, "data", "exploratory_infants_vs_rest.json"), encoding="utf-8")) if o["city"] != "London"]
 FC.sort(key=lambda c: c[0])
+DE = {"Köln": "Cologne", "Hannover": "Hanover", "Danzig": "Gdańsk", "Stettin": "Szczecin", "Posen": "Poznań", "Königsberg i.Pr.": "Kaliningrad", "Straßburg i.E.": "Strasbourg", "Mülhausen i.E.": "Mulhouse",
+      "M.Gladbach": "Mönchengladbach", "Frankfurt a.M.": "Frankfurt (Main)", "Frankfurt a.O.": "Frankfurt (Oder)", "Freiburg i.B.": "Freiburg", "Halle a.S.": "Halle", "Plauen i.V.": "Plauen"}
+GC = sorted([DE.get(o["city"], o["city"]), [[w["start"][:7], round(w["infants"]), round(w["older"])] for w in o["est"]]]
+            for o in json.load(open(os.path.join(R, "data", "results_gap_rule.json"), encoding="utf-8")) if "L1" in o)
+print("German cities", len(GC), "older rose more", sum(w[0][2] > w[0][1] for _, w in GC))
 v = [x for c in FC for w in c[1] for x in w[1:]]; print("foreign range", min(v), max(v)); print([(p["n"], p["w"]) for p in AP])
 t = open(os.path.join(H, "template.html"), encoding="utf-8").read()
-t = t.replace("@@APX@@", json.dumps(AP, ensure_ascii=False)).replace("@@FOR@@", json.dumps(FC, ensure_ascii=False)).replace("@@DATA@@", open(sys.argv[1]).read()).replace("@@AGES@@", json.dumps(A)).replace("@@IMG@@", base64.b64encode(open(sys.argv[2], "rb").read()).decode())
+t = t.replace("@@GER@@", json.dumps(GC, ensure_ascii=False)).replace("@@APX@@", json.dumps(AP, ensure_ascii=False)).replace("@@FOR@@", json.dumps(FC, ensure_ascii=False)).replace("@@DATA@@", open(sys.argv[1]).read()).replace("@@AGES@@", json.dumps(A)).replace("@@IMG@@", base64.b64encode(open(sys.argv[2], "rb").read()).decode())
 open(os.path.join(H, "index.html"), "w", encoding="utf-8", newline="\n").write(t); print(len(t))

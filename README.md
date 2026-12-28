@@ -22,7 +22,7 @@ One pattern did hold up. After the planned tests we noticed that in the first wa
 older ages. We wrote that down as a [new prediction](prereg/02-infant-gap-first-wave.md) and tested it on German cities we hadn't
 analysed: it held in 37 of 40 (42 of 46 on fixed calendar dates). Infants weren't spared, but their deaths rose about half as much.
 
-**Limits.** Three places is a small test. Excess depends on the model of a normal year, and the intervals
+**Limits.** Four places is a small test. Excess depends on the model of a normal year, and the intervals
 don't cover that choice. London is where the idea came from, so it never counts as evidence for it.
 
 ## The data
