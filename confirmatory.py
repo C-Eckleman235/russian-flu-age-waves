@@ -60,7 +60,7 @@ def fit(y, X, off, keep, alpha=None):
         r = sm.GLM(y[keep], X[keep], family=sm.families.NegativeBinomial(alpha=alpha), offset=off[keep]).fit(start_params=None)
     return np.exp(X @ r.params + off), alpha
 
-def detect(x, monthly):
+def detect(x, monthly, skip=(6, 7, 8, 9)):
     """Section 7. Gaps in the record break a run."""
     X, y, off = design(x.date), x["all"].values, np.log(x.pop_all.values * x.days.values)
     marked = np.zeros(len(x), bool)
@@ -81,7 +81,7 @@ def detect(x, monthly):
         a, b = r[0], r[-1]
         if st[b] - st[a] + 1 < need: continue
         mid = x.date[a] + (x.date[b] - x.date[a]) / 2
-        if 6 <= mid.month <= 9: continue
+        if mid.month in skip: continue
         W.append((a, b, mid))
     return W, mu, hi
 
