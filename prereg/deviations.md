@@ -348,3 +348,13 @@ drops runs centred December to February first, so the one run this applied to (N
 **What we did.** The frozen code's result is the one reported. `victoria.py --windows text` does what the words say, and is reported beside it.
 
 **Had we seen results?** Yes. The clash was found while writing up the first run. It can't change the verdict: neither reading gives Victoria a first wave.
+
+## D13 — 2026-12-29: prereg 06 doesn't say what to do when the *City Record* disagrees with itself.
+
+**What happened.** For 1888–1890, a week's figures appear in its own issue and again in the next seven. In four weeks the two differ (20 October 1888; 27 July, 19 October and 2 November 1889).
+In two of them the reprints clearly have the wrong number: "one month to one year" holds everyone from one month to five years.
+
+**What we did.** The week's own table is used if its ages add up to its printed totals, otherwise the reprints. That means the own table for the three 1889 weeks and the reprints for 1888.
+The Board of Health's 1889 report agrees with the own table in all three. `ocr_harness/newyork_series.py --reprints` shows the other choice.
+
+**Had we seen results?** No. The weekly figures had been read, but no expected deaths, excess or wave dates had been worked out. This was committed before the test was run.
