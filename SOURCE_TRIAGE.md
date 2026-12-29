@@ -431,7 +431,7 @@ The bands can't be cut at 60, so a New York test would have to use 65 and over.
 - **1893 is still missing.** The 150-page supplement of 3 February 1894 is the 1892 report again. "Deaths by age and sex" also matches 15 June and 16 September 1893 and 13 March 1894, probably quarterly
   reports. Not opened.
 
-**Can New York be tested?** Probably. HathiTrust has 14 bound volumes of the *City Record* for 1885–1890 ([record 012407959](https://catalog.hathitrust.org/Record/012407959)), and 183 weeks in them have deaths by age:
+**Can New York be tested?** Yes, under [prereg 06](prereg/06-new-york.md). HathiTrust has 14 bound volumes of the *City Record* for 1885–1890 ([record 012407959](https://catalog.hathitrust.org/Record/012407959)), and 183 weeks in them have deaths by age:
 
 - **Early layout**, to 10 March 1888: five-year ages, deaths that week. 21 March–12 September 1885, 20 March–11 December 1886, 11 June–10 September 1887, 17 December 1887–10 March 1888.
 - **Late layout**, every week from 22 September 1888 to 14 June 1890, so all of the first wave: under 1 month, under 1, 1–2, 2–5, 5–15, 15–25, 25–45, 45–65, 65 and over. It counts deaths *registered* that week, not deaths that happened in it.
@@ -439,7 +439,7 @@ The bands can't be cut at 60, so a New York test would have to use 65 and over.
 Both layouts, and the monthly tables from 1891, can be added up to the same ages: under 1, 1–4, 5–14, 15–24, 25–44, 45–64, 65 and over. 155 of the weeks are before December 1889.
 The late layout also reprints under 1 month, under 1, under 5 and 65 and over for the seven weeks before. The first issue therefore adds 4 August–15 September 1888, making 162 weeks, **3.10 years' worth, just over the three our rules ask for**.
 They have holes: 1885–1887 have no January to mid-March. The year-earlier column doesn't fill them, because in the 1888–89 issues we checked (4 of 40) it is blank for infants and over-65s.
-HathiTrust's text finds the pages (`ocr_harness/city_record_pages.py`) but scrambles the figures, so they have to be read from the scans. The scans for 1888 part 4 to 1890 part 2 are complete and sharp, and the ages in the one issue we read (4 January 1890) add up to its printed total.
+HathiTrust's text finds the pages (`ocr_harness/city_record_pages.py`) but scrambles the figures, so they have to be read from the scans. The scans are complete and sharp, except 1890 part 2, where we only have the week ending 22 March (the yearly report covers the rest), and the ages in the one issue we read (4 January 1890) add up to its printed total.
 
 **Blindness for a New York test:** we have seen 1892 weekly ages for January to mid-March and monthly for January to May, the 1891 weekly ages for January to mid-March and monthly for May to December,
 the 1889 weekly ages for July to September, the 1894 weekly ages for about January to March, single weeks of 1886, 1887 and 1888, the week ending 12 January 1889, the week ending 4 January 1890 with the infants, under-fives and over-65s of the seven weeks before it, and yearly ages for 1890 to 1894.

@@ -1,0 +1,15 @@
+# New York City (before the 1898 merger). total: people counted. count: people of each known age, used only for shares.
+# 1880: federal census, as printed in the Board of Health report for 1890, p. 170. 1890 total: police census of October 1890, Board of Health report for 1895, p. 128.
+# 1890 ages: federal census of June 1890, Population part II, table 8, p. 126. 1895: police census of April 1895, Board of Health report for 1895, census pp. 10-11.
+kind,date,age,value
+total,1880-06-01,all,1206299
+total,1890-10-01,all,1710715
+total,1895-04-15,all,1851060
+count,1890-06-01,known,1511683
+count,1890-06-01,0_1,37076
+count,1890-06-01,1_5,127610
+count,1890-06-01,65p,38629
+count,1895-04-15,known,1846999
+count,1895-04-15,0_1,51977
+count,1895-04-15,1_5,158546
+count,1895-04-15,65p,44846
