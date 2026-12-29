@@ -404,7 +404,7 @@ What we need: deaths by **age crossed with month or week**, before 1889 and thro
 
 ### New York, Mexico and other US places (2026-12-28)
 
-**New York City is the best lead left.** The Board of Health's yearly report has a table, "Weekly Mortality from the Principal Causes of Death, with Ages of Decedents": deaths each week
+**New York City: done** ([result](RESULTS.md#new-york-city-prereg-06-run-2026-12-29), 2026-12-29). The notes below were written before the test. The Board of Health's yearly report has a table, "Weekly Mortality from the Principal Causes of Death, with Ages of Decedents": deaths each week
 **under one month, one month to a year, total under 5, and 65 and over**, with the total. A monthly version sits beside it.
 
 | Year | Where | Seen? |

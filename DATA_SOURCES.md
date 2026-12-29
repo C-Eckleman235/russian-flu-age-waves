@@ -19,7 +19,7 @@ what terms. The printed originals are from the 1880s and 1890s, apart from Londo
 | Victoria's Statistical Register, Internet Archive | The uploads are marked [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): non-commercial, no altered versions | Figures only, no images or page text. `data/victoria_*`: CC BY 4.0, same note |
 | Statistics Norway | [CC BY 4.0](https://www.ssb.no/en/diverse/lisens) for its website | `data/norway_*`: CC BY 4.0 |
 | Ireland, scans from NISRA | [Open Government Licence](https://www.nisra.gov.uk/crown-copyright), Crown copyright | `data/ireland_influenza_by_age.csv`: CC BY 4.0, crediting NISRA |
-| New York's Board of Health reports and census | Printed before 1931, so public domain in the US. Google asks that its scans and their OCR not be redistributed | Figures only (`data/newyork_population.csv`): CC BY 4.0. No scans or page text |
+| New York's Board of Health reports and census | Printed before 1931, so public domain in the US. Google asks that its scans and their OCR not be redistributed | Figures only (`data/newyork_*.csv`): CC BY 4.0. No scans or page text |
 | Hanlon, London | CC BY 4.0 | Weekly totals and model output, crediting Hanlon |
 | Human Mortality Database | CC BY 4.0, asks people to link rather than copy | No data files |
 | Suter and colleagues, Switzerland | No licence stated | No data files |
@@ -77,6 +77,14 @@ Table 14 (1886–1890) or 13 (1891–1894) of each volume, read by eye into `dat
 "Ages at Death: Summary by Months", page images n102 (1884), n108, n109, n458, n464, n578 (1889), n460 (1890), n516, n437, n410, n424, n391 (1895). Read by eye into
 `data/victoria_printed.txt` and rebuilt as `data/victoria_monthly.csv` by `code/victoria_build.py`. All 1,032 checks against printed totals pass. The full-size 1891 image is damaged
 on the server, but the half-size one (`_w1600`) is fine. Population and births are from the 1884 and 1895 registers, age shares from the *Census of Victoria 1901*, table XXIX.
+
+## New York City — weekly deaths by age
+
+> *The City Record*, 1885–1890, bound volumes on [HathiTrust](https://catalog.hathitrust.org/Record/012407959). Board of Health, yearly reports for 1889–1892, 1894 and 1895
+> (links in [SOURCE_TRIAGE.md](SOURCE_TRIAGE.md#new-york-mexico-and-other-us-places-2026-12-28)).
+
+Read by PaddleOCR-VL, then by eye where a printed sum failed, into `data/newyork_transcribed.csv`. `ocr_harness/newyork_series.py` checks it and builds `data/newyork_weekly.csv`.
+To 10 March 1888 the tables count deaths that happened in the week; from 4 August 1888, deaths registered in it. The page text isn't shared, because Google asks that it not be.
 
 ## Registrar-General for Ireland — influenza deaths by age
 

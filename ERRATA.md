@@ -132,3 +132,28 @@ ages from the final one (9,909), so 11 of its 12 months do not add up. The ages 
 
 The 1891 volume (no. 211, table 13) labels its oldest group "1830 og tidligere", where the sequence of the other years requires 1831.
 Read as a misprint; no figures are affected.
+
+## New York City
+
+Cells where the scan is clear but the page doesn't agree with itself. We keep what is printed.
+
+| Week ending | Printed | What the sums need |
+|---|---|---|
+| 6 Jun 1885 | 31 deaths at 35–40 | 30 by cause |
+| 5 Sep 1885 | 0 at 10–15 | 9 |
+| 10 Apr 1886 | 43 at 55–60 | 33 |
+| 1 May 1886 | 33 at 3–4 | 23 |
+| 26 Jun 1886 | 26 at 5–10, 10 at 10–15 | 27 and 9 by cause |
+| 14 Aug 1886 | 412 males | 404 by cause |
+| 28 Aug 1886 | 18 zymotic deaths at 3–4 | 8 |
+| 6 Nov 1886 | 39 at 45–50 | 29 |
+| 27 Aug 1887 | 11 at 4–5 | 9 by cause |
+| 17 Dec 1887 | 42 at 45–50 | 43 by cause |
+| 3 Mar 1888 | 47 at 70 and over | 45 (**used in the test as printed**) |
+| 20 Oct 1888 | 249 under five | 247, as later issues print (247 used) |
+| 13 Apr 1889 | ages add to 863 | 861 |
+| 1 Jun 1889 | 229 females | 299 |
+| 1895 | 4,601 deaths at 65 and over in the year | weeks add to 4,602 |
+
+- Reprints of the weeks ending 19 October and 2 November 1889 give 183 and 140 deaths at "one month to one year". Those are everyone from one month to five years. The weeks' own tables have 99 and 79.
+- The week ending 11 January 1890 has 61 deaths under one month and 328 under five in the *City Record*, 60 and 327 in the yearly report.

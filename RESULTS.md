@@ -232,6 +232,43 @@ The calendar windows, fixed in advance as the sensitivity check, do have a first
 - **The 1891 wave is solid.** Under the rule (September to December) the 60+ excess is 117 per 10,000 (98 to 136), +61%. October 1891 had nearly twice the expected deaths.
 - **1893:** the third run (July to September) was a children's epidemic, +146% at ages 1–4 and nothing over 20, so probably not influenza.
 
+## New York City (prereg 06; run 2026-12-29)
+
+426 weeks between March 1885 and December 1895, 162 of them before December 1889; 1893 is missing. Machine-read, with doubtful cells read by eye. 5,772 of 5,821 checks against
+printed sums and reprints pass (99.2%), and two separate publications agree on 308 of 310 figures. One deviation, D13, logged before the run; choosing the other way changes no verdict.
+
+**New York meets all three predictions that could be tested there.** H1 is now met in **4 of 6** places. As we wrote before the test, that isn't called "confirmed",
+because we keep adding places and looking at the count. H2 is met in 1 of 5 and H3 in 5 of 6.
+
+Waves by the rule; excess deaths per 10,000 of that age, with 95% intervals. Oldest group is 65 and over, not 60.
+
+| | first wave, to 18 Jan 1890 (3 weeks) | Apr–May 1891 (7 weeks) | Dec 1891–Jan 1892 (5 weeks) |
+|---|---|---|---|
+| 65+ | 47 (36 to 57) | 128 (112 to 144) | 49 (34 to 62) |
+| 65+ deaths above expected | +77% | +97% | +50% |
+| 5–64 | 8.2 (7.4 to 9.1) | 6.9 (5.6 to 8.3) | 2.1 (0.9 to 3.1) |
+| 5–64 deaths above expected | +100% | +38% | +16% |
+| infants | 19 (−10 to 47) | 111 (64 to 151) | 19 (−15 to 52) |
+
+| | by the rule | calendar windows | registered deaths only | both |
+|---|---|---|---|---|
+| **H1** ratio, needs 1.5 | 2.74, met | 2.49, met | 2.77, met | 2.28, met |
+| **H2** first-wave infants, needs under 20 | 19.3, met | −28.5, met | 21.2, **not met** | −26.3, met |
+| **H3** 65+ share of excess | 14% to 16%, met | 32% to 39%, met | 14% to 19%, met | 28% to 40%, met |
+
+- **H1 is solid here.** It holds in every version, and the interval for the difference stays well above zero.
+- **H2 is a hair's breadth.** 19.3 against a limit of 20, and it fails without the early tables.
+- **H3 is met but not clear.** The interval for the change includes zero in every version.
+- **H5:** over-65s were 2.56% of the population at the first wave and 2.53% in spring 1891, so ageing can't explain it.
+- **On calendar windows**, H1 is now met in 6 of 10 places and H3 in 6 of 9.
+
+**Noticed afterwards, not pre-registered:**
+
+- **Much of the rise is length.** Per week, over-65s' excess was 16 per 10,000 in the first wave and 18 in spring 1891. The second wave lasted more than twice as long. What did change
+  is working ages: their deaths doubled in the first wave and rose 38% in the second.
+- **It is one wave, not all later ones.** In winter 1891–92 over-65s' excess was about the same as in the first wave.
+- The rule also finds runs in autumn 1891, spring 1892 and spring 1895, with little or no clear excess over 65. They may not be influenza.
+
 ## Yearly ages in eight countries (prereg 04; run 2026-12-28)
 
 **Weaker evidence, kept apart from the counts above.** Yearly deaths can't separate the waves, so this compares 1891–92 with 1889–90. No deviations.
