@@ -436,13 +436,13 @@ The bands can't be cut at 60, so a New York test would have to use 65 and over.
 - **Early layout**, to 10 March 1888: five-year ages, deaths that week. 21 March–12 September 1885, 20 March–11 December 1886, 11 June–10 September 1887, 17 December 1887–10 March 1888.
 - **Late layout**, every week from 22 September 1888 to 14 June 1890, so all of the first wave: under 1 month, under 1, 1–2, 2–5, 5–15, 15–25, 25–45, 45–65, 65 and over. It counts deaths *registered* that week, not deaths that happened in it.
 
-Both layouts, and the monthly tables from 1891, can be added up to the same ages: under 1, 1–4, 5–14, 15–24, 25–44, 45–64, 65 and over. 155 of the weeks are before December 1889, 2.97 years' worth, and with holes: few winters are complete. Our rules ask for three years, so a New York protocol has to settle that before any test.
-The late layout also prints under 1 month, under 1, under 5 and 65 and over for the eight latest weeks and for the same week a year earlier. If the 1888–89 issues all have that column, it fills 40 missing weeks
-from September 1887 and March–September 1888 for those ages, making 195 weeks (3.7 years). Seen in one issue so far, not checked in the others.
-HathiTrust's text finds the pages (`ocr_harness/city_record_pages.py`) but scrambles the figures, so they have to be read from the scans. The 1890 part 1 scans are sharp, and the ages in the one issue we read (4 January 1890) add up to its printed total.
+Both layouts, and the monthly tables from 1891, can be added up to the same ages: under 1, 1–4, 5–14, 15–24, 25–44, 45–64, 65 and over. 155 of the weeks are before December 1889.
+The late layout also reprints under 1 month, under 1, under 5 and 65 and over for the seven weeks before. The first issue therefore adds 4 August–15 September 1888, making 162 weeks, **3.10 years' worth, just over the three our rules ask for**.
+They have holes: 1885–1887 have no January to mid-March. The year-earlier column doesn't fill them, because in the 1888–89 issues we checked (4 of 40) it is blank for infants and over-65s.
+HathiTrust's text finds the pages (`ocr_harness/city_record_pages.py`) but scrambles the figures, so they have to be read from the scans. The scans for 1888 part 4 to 1890 part 2 are complete and sharp, and the ages in the one issue we read (4 January 1890) add up to its printed total.
 
 **Blindness for a New York test:** we have seen 1892 weekly ages for January to mid-March and monthly for January to May, the 1891 weekly ages for January to mid-March and monthly for May to December,
-the 1889 weekly ages for July to September, the 1894 weekly ages for about January to March, single weeks of 1886, 1887 and 1888, the week ending 4 January 1890 with the infants, under-fives and over-65s of the seven weeks before it, and yearly ages for 1890 to 1894.
+the 1889 weekly ages for July to September, the 1894 weekly ages for about January to March, single weeks of 1886, 1887 and 1888, the week ending 12 January 1889, the week ending 4 January 1890 with the infants, under-fives and over-65s of the seven weeks before it, and yearly ages for 1890 to 1894.
 
 **Mexico City.** *El Municipio Libre* printed a named list of the dead every day, with ages. At about 285 deaths a week that is roughly 15,000 a year, or over 100,000 entries for 1886–1894.
 It is printed, so text recognition could read it, but nothing would check the result, as the lists have no age totals. **It also stopped during the two worst weeks of the first wave**
