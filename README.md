@@ -112,10 +112,12 @@ Written along the way and kept as they were, so parts are out of date. `RESULTS.
 ## Reuse
 
 - **Code:** [MIT](LICENSE).
-- **Our transcriptions, results and writing:** [CC BY 4.0](LICENSE-DATA).
-- **Not covered:** the scan of the Hamburg table in the write-up (`writeup/hamburg_1890.jpg`) belongs with the
-  Bayerische Staatsbibliothek's scans, marked [no copyright, non-commercial use only](https://rightsstatements.org/vocab/NoC-NC/1.0/).
-  The library puts that mark on the volumes we transcribed from too, so check its terms before any commercial use.
+- **Our tables, results and writing:** [CC BY 4.0](LICENSE-DATA).
+- **Raw machine-read page text** (`ocr_harness/runs/`): [CC BY-NC 4.0](ocr_harness/runs/LICENSE.md), non-commercial use only, because the library that made the scans asks for that.
+- **Not ours to license:** the scan of the Hamburg table in the write-up (`writeup/hamburg_1890.jpg`), which the Bayerische Staatsbibliothek marks
+  [no copyright, non-commercial use only](https://rightsstatements.org/vocab/NoC-NC/1.0/).
+
+[Terms at a glance](DATA_SOURCES.md#terms-at-a-glance) lists every source, its terms and what we share from it.
 
 Please also credit the [original sources](DATA_SOURCES.md).
 

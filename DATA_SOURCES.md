@@ -6,6 +6,29 @@ from the sources. Everything we download lives in `Downloaded Sources/`, which i
 the paths and URLs recorded here, so the analysis reproduces without us
 re-hosting anyone else's work.
 
+## Terms at a glance
+
+"Source's terms" is what the holder of the scans or data states, checked on 28 December 2026. "In this repo" is what we share, and on
+what terms. The printed originals are from the 1880s and 1890s, apart from London's 1900 report and Victoria's 1901 census.
+
+| Source | Source's terms | In this repo |
+|---|---|---|
+| Imperial Health Office journal, scans from the Bayerische Staatsbibliothek (BSB) | [No copyright, non-commercial use only](https://rightsstatements.org/vocab/NoC-NC/1.0/) | Raw page text in `ocr_harness/runs/`: [CC BY-NC 4.0](ocr_harness/runs/LICENSE.md). Tables of figures (`data/german_weekly*.csv`, `data/foreign_weekly.csv`, `data/city_age_monthly.csv`, `data/city_population.csv`): CC BY 4.0 for our work, but see the note below. Image `writeup/hamburg_1890.jpg`: the library's terms, not ours |
+| 1890 German census, BSB scan | The same mark | `data/city_age_1890.csv`: CC BY 4.0, same note |
+| Neefe's city yearbook, Internet Archive | [Public domain mark](https://creativecommons.org/publicdomain/mark/1.0/) | `data/city_age_1890_added.csv`: CC BY 4.0 |
+| Victoria's Statistical Register, Internet Archive | The uploads are marked [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): non-commercial, no altered versions | Figures only, no images or page text. `data/victoria_*`: CC BY 4.0, same note |
+| Statistics Norway | [CC BY 4.0](https://www.ssb.no/en/diverse/lisens) for its website | `data/norway_*`: CC BY 4.0 |
+| Ireland, scans from NISRA | [Open Government Licence](https://www.nisra.gov.uk/crown-copyright), Crown copyright | `data/ireland_influenza_by_age.csv`: CC BY 4.0, crediting NISRA |
+| New York's Board of Health reports and census | Printed before 1931, so public domain in the US. Google asks that its scans and their OCR not be redistributed | Figures only (`data/newyork_population.csv`): CC BY 4.0. No scans or page text |
+| Hanlon, London | CC BY 4.0 | Weekly totals and model output, crediting Hanlon |
+| Human Mortality Database | CC BY 4.0, asks people to link rather than copy | No data files |
+| Suter and colleagues, Switzerland | No licence stated | No data files |
+| PandemiX Center, Denmark | No licence stated | No data files |
+| London County Council report, Wellcome Library | Not checked | A few population figures, cited |
+
+**Note on figures from restricted scans.** Death counts are facts, and the books they come from are out of copyright, so we think sharing our own tables of them
+is fine. That is our reading, not legal advice or something the libraries have confirmed. If you plan commercial use, check with the library first.
+
 ---
 
 ## Human Mortality Database — age denominators
@@ -104,8 +127,8 @@ results mean for the blindness of our Danish tests.
 
 The library marks the scans "no copyright, non-commercial use only"
 ([NoC-NC 1.0](https://rightsstatements.org/vocab/NoC-NC/1.0/)). Page images are fetched on demand by
-the OCR harness and are not committed, apart from one cropped table in `writeup/`; **our own OCR output is**, in
-`ocr_harness/runs/`, since that is work we did.
+the OCR harness and are not committed, apart from one cropped table in `writeup/`. Our raw OCR text of them is in
+`ocr_harness/runs/`, under [CC BY-NC 4.0](ocr_harness/runs/LICENSE.md) to match the library's condition.
 
 ## London County Council Medical Officer of Health — London denominators
 
