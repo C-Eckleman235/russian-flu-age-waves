@@ -15,7 +15,7 @@ It takes up an open question from [historyproblems.com](https://historyproblems.
 
 | Prediction, written before the test | Result |
 |---|---|
-| Over-60s die at more than 1.5 times the first wave's excess rate in the worst later wave | Leaning yes, not confirmed: 2 of 3 places at first, 4 of 6 with Dresden, Norway and New York added |
+| Over-60s die at more than 1.5 times the first wave's excess rate in the worst later wave | Mixed, not confirmed: 2 of 3 places at first, 4 of 6 with Dresden, Norway and New York added |
 | Infants are largely spared in the first wave and hit later | Failed: 0 of 3 places at first, 1 of 5 now, and 6 of 17 in a second set of cities |
 | Over-60s make up a growing share of the excess | Not supported: up in 5 of 6, clear only in Denmark and Norway |
 
