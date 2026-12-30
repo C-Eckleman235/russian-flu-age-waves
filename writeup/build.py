@@ -27,6 +27,12 @@ for k, n, note in PL:
 NO = json.load(open(os.path.join(R, "data", "results_norway_country_rule.json")))
 AP.insert(3, dict(n="Norway", note="Added after the first round. Norway's tables use their own age groups, and babies are inside the youngest one.", w=[span(*w) for w in NO["waves"]],
                   a=[[l, [[round(v, 2) for v in (e["rate"], *e["ci"])] for e in NO["excess"][b]]] for b, l in (("0_4", "Under 5"), ("5_14", "5 to 14"), ("15_29", "15 to 29"), ("30_59", "30 to 59"), ("60p", "Over 60"))]))
+def more(f, n, note, ages):
+    o = json.load(open(os.path.join(R, "data", f)))
+    return dict(n=n, note=note, w=[span(*w[:2]) for w in o["waves"]], a=[[l, [[round(v, 2) for v in (e["rate"], *e["ci"])] for e in o["excess"][b]]] for b, l in ages])
+AP.insert(4, more("results_newyork_rule.json", "New York City", "Added after the first round. The autumn 1891, spring 1892 and spring 1895 waves show little or no clear excess over 65, so they may not be influenza. No data for 1893.",
+                  [("0_1", "Under 1"), ("1_5", "1 to 5"), ("5_64", "5 to 64"), ("65p", "65 and over")]))
+AP.append(more("results_victoria_fixed.json", "Victoria, Australia", "Not counted: our rule finds no first wave, so these are the calendar dates we fixed in advance. The first one follows an unusually deadly summer.", AG))
 EN = {"Rom": "Rome", "Wien": "Vienna", "Warschau": "Warsaw", "Krakau": "Kraków", "Lemberg": "Lviv", "Brünn": "Brno", "Christiania": "Oslo"}
 FC = [[EN.get(o["city"], o["city"]), [[o["start"][:7], round(o["infants_pct"]), round(o["rest_pct"])]] + [[s[:7], round(a), round(b)] for s, a, b in o["later"]]]
       for o in json.load(open(os.path.join(R, "data", "exploratory_infants_vs_rest.json"), encoding="utf-8")) if o["city"] != "London"]
